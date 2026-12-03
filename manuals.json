@@ -1,0 +1,1661 @@
+{
+  "version": "0.4.8",
+  "edition": "2026-12-03",
+  "origin": "https://app.cineq-walkie-a.duckdns.org",
+  "roles": {
+    "member": {
+      "en": "Member handbook",
+      "el": "Οδηγός μέλους",
+      "cats": [
+        "start",
+        "member"
+      ]
+    },
+    "lead": {
+      "en": "Team lead handbook",
+      "el": "Οδηγός υπευθύνου ομάδας",
+      "cats": [
+        "start",
+        "member",
+        "lead"
+      ]
+    },
+    "operator": {
+      "en": "Operator handbook",
+      "el": "Οδηγός χειριστή",
+      "cats": [
+        "start",
+        "member",
+        "lead",
+        "operator"
+      ]
+    },
+    "admin": {
+      "en": "Administrator handbook",
+      "el": "Οδηγός διαχειριστή",
+      "cats": [
+        "start",
+        "member",
+        "lead",
+        "operator",
+        "admin"
+      ]
+    },
+    "owner": {
+      "en": "Complete administrator and owner handbook",
+      "el": "Πλήρης οδηγός διαχειριστή και υπευθύνου",
+      "cats": [
+        "start",
+        "member",
+        "lead",
+        "operator",
+        "admin",
+        "owner"
+      ]
+    }
+  },
+  "categories": {
+    "start": {
+      "en": "Install and get access",
+      "el": "Εγκατάσταση και πρόσβαση"
+    },
+    "member": {
+      "en": "Everyday communication and your account",
+      "el": "Καθημερινή επικοινωνία και λογαριασμός"
+    },
+    "lead": {
+      "en": "Coordinate your team",
+      "el": "Συντονισμός ομάδας"
+    },
+    "operator": {
+      "en": "Operate the Desk",
+      "el": "Χειρισμός Desk"
+    },
+    "admin": {
+      "en": "Manage people and access",
+      "el": "Διαχείριση ατόμων και πρόσβασης"
+    },
+    "owner": {
+      "en": "Ownership and operational handover",
+      "el": "Ευθύνη λειτουργίας και παράδοση"
+    }
+  },
+  "articles": [
+    {
+      "id": "read-first",
+      "cat": "start",
+      "title": {
+        "en": "Choose the right guide and understand roles",
+        "el": "Επιλέξτε οδηγό και κατανοήστε τους ρόλους"
+      },
+      "intro": {
+        "en": "UniAI Walkie supports recurring coordination and events. One person has one profile, possibly several installations. Android, Windows and the browser share that person’s identity and permissions.",
+        "el": "Το UniAI Walkie χρησιμοποιείται στην καθημερινή συνεργασία και σε εκδηλώσεις. Κάθε άτομο έχει ένα προφίλ και μπορεί να έχει πολλές εγκαταστάσεις. Android, Windows και περιηγητής μοιράζονται την ταυτότητα και τα δικαιώματά του."
+      },
+      "steps": {
+        "en": [
+          "Member: use permitted contacts, calls, messages and personal preferences. Lead: coordinate and manage the team controls granted by the organization. Operator: handle operational queues, calls and alerts. Administrator: configure people, roles, permissions and device admission.",
+          "The owner handbook includes every role’s procedures plus operational responsibilities. “Owner” is an audience for this handbook, not a separate, more powerful app role. The app’s access levels are member, lead, operator and admin.",
+          "Use the contents links to jump to a task. Each task gives the starting screen, actions, expected result and relevant limits. If a button is absent, check the signed-in person and granted permissions; do not assume every role sees the administrator’s screen."
+        ],
+        "el": [
+          "Μέλος: επιτρεπόμενες επαφές, κλήσεις, μηνύματα και προσωπικές προτιμήσεις. Υπεύθυνος ομάδας: συντονισμός και διαχείριση της ομάδας σύμφωνα με τα δικαιώματα. Χειριστής: λειτουργικές ουρές, κλήσεις και ειδοποιήσεις. Διαχειριστής: άτομα, ρόλοι, δικαιώματα και εγκρίσεις συσκευών.",
+          "Ο πλήρης οδηγός περιλαμβάνει τις διαδικασίες όλων των ρόλων και τις ευθύνες λειτουργίας. Ο «υπεύθυνος» του οδηγού δεν είναι επιπλέον ισχυρότερος ρόλος στην εφαρμογή. Τα επίπεδα πρόσβασης είναι member, lead, operator και admin.",
+          "Χρησιμοποιήστε τα περιεχόμενα για μετάβαση σε εργασία. Κάθε ενότητα δίνει αφετηρία, βήματα, αναμενόμενο αποτέλεσμα και περιορισμούς. Αν λείπει ένα κουμπί, ελέγξτε το συνδεδεμένο άτομο και τα δικαιώματά του. Δεν εμφανίζεται η ίδια διαχείριση σε όλους."
+        ]
+      },
+      "result": {
+        "en": "You know which procedures apply to you and which require an administrator.",
+        "el": "Γνωρίζετε ποιες διαδικασίες σας αφορούν και ποιες απαιτούν διαχειριστή."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "windows-install",
+      "cat": "start",
+      "title": {
+        "en": "Install or update on Windows",
+        "el": "Εγκατάσταση ή ενημέρωση στα Windows"
+      },
+      "intro": {
+        "en": "Use the official download page for Windows 10/11, 64-bit. Setup.exe is the recommended installer; the portable ZIP is an alternative.",
+        "el": "Χρησιμοποιήστε την επίσημη σελίδα λήψης για Windows 10/11, 64-bit. Προτείνεται το Setup.exe. Το φορητό ZIP είναι εναλλακτική επιλογή."
+      },
+      "steps": {
+        "en": [
+          "Close UniAI Desk before an update. Open the download page, choose Windows Setup.exe and run the completed download. Install for your own Windows user; Windows administrator rights are not required.",
+          "Search Windows Start for “UniAI Desk” and open the shortcut. Accept the privacy notice and choose account sign-in. If the server address is requested, use the public app address shown on the official download page.",
+          "For the ZIP alternative, extract the entire archive and run Install.cmd inside the extracted UniAI Desk folder. Do not copy only the executable: it needs the accompanying files.",
+          "For later updates, install over the existing installation. Saved sign-in is retained. Use Windows Settings → Apps → Installed apps to uninstall; removing saved profile data or signing out is a separate action."
+        ],
+        "el": [
+          "Κλείστε το UniAI Desk πριν την ενημέρωση. Στη σελίδα λήψης επιλέξτε το Windows Setup.exe και εκτελέστε το ολοκληρωμένο αρχείο. Η εγκατάσταση αφορά τον δικό σας χρήστη Windows και δεν απαιτεί δικαιώματα διαχειριστή Windows.",
+          "Αναζητήστε «UniAI Desk» στην Έναρξη και ανοίξτε τη συντόμευση. Αποδεχτείτε την ενημέρωση απορρήτου και επιλέξτε σύνδεση λογαριασμού. Αν ζητηθεί διακομιστής, χρησιμοποιήστε τη δημόσια διεύθυνση εφαρμογής της επίσημης σελίδας.",
+          "Για το ZIP, αποσυμπιέστε ολόκληρο το αρχείο και ανοίξτε το Install.cmd στον φάκελο UniAI Desk. Μην αντιγράψετε μόνο το εκτελέσιμο, γιατί χρειάζεται τα συνοδευτικά αρχεία.",
+          "Στις επόμενες ενημερώσεις εγκαταστήστε πάνω από την υπάρχουσα εγκατάσταση. Η σύνδεση διατηρείται. Η απεγκατάσταση γίνεται από Ρυθμίσεις Windows → Εφαρμογές. Η αφαίρεση αποθηκευμένου προφίλ ή η αποσύνδεση είναι ξεχωριστή ενέργεια."
+        ]
+      },
+      "result": {
+        "en": "Desk opens and offers sign-in or restores your existing registration. The installer does not launch voice or play a sound.",
+        "el": "Το Desk ανοίγει στη σύνδεση ή επαναφέρει την υπάρχουσα εγγραφή. Το πρόγραμμα εγκατάστασης δεν ενεργοποιεί φωνή και δεν παίζει ήχο."
+      },
+      "note": {
+        "en": "The Windows installer is currently unsigned. Obtain it from the official HTTPS page and compare the published SHA-256 if Windows displays a publisher warning. Never use an unrelated download.",
+        "el": "Το πρόγραμμα εγκατάστασης Windows δεν διαθέτει ακόμη ψηφιακή υπογραφή. Προμηθευτείτε το από την επίσημη σελίδα HTTPS και συγκρίνετε το δημοσιευμένο SHA-256 αν εμφανιστεί προειδοποίηση εκδότη."
+      }
+    },
+    {
+      "id": "android-install",
+      "cat": "start",
+      "title": {
+        "en": "Install or update on Android",
+        "el": "Εγκατάσταση ή ενημέρωση στο Android"
+      },
+      "intro": {
+        "en": "The signed APK supports Android phones and tablets running Android 8 or later. The same account can be used on your permitted installations.",
+        "el": "Το υπογεγραμμένο APK υποστηρίζει τηλέφωνα και tablet με Android 8 ή νεότερο. Ο ίδιος λογαριασμός χρησιμοποιείται στις επιτρεπόμενες εγκαταστάσεις σας."
+      },
+      "steps": {
+        "en": [
+          "Open the official download page on the Android device, download the APK and open it when the download finishes.",
+          "If Android requires permission to install from this browser, review the source and allow installation for that browser. Follow the system’s installation screen. If a security warning cannot be resolved confidently, ask the organizer rather than using another APK source.",
+          "Open UniAI Walkie, accept the privacy notice and choose Continue in browser for Google or UniAI credentials. Enter the device name and description in the sign-in page.",
+          "Update by installing the newer signed APK over the existing app. Do not uninstall or clear app data as a routine update step; that loses the locally remembered registration.",
+          "Microphone permission is needed when you choose to use voice. Administration and account review can be used without opening a microphone. Review notification, Bluetooth and background/battery prompts according to your intended use."
+        ],
+        "el": [
+          "Ανοίξτε την επίσημη σελίδα λήψης στην Android συσκευή, κατεβάστε το APK και ανοίξτε το όταν ολοκληρωθεί η λήψη.",
+          "Αν ζητηθεί άδεια εγκατάστασης από αυτόν τον περιηγητή, ελέγξτε την προέλευση και επιτρέψτε την εγκατάσταση για τον συγκεκριμένο περιηγητή. Ακολουθήστε την οθόνη εγκατάστασης του συστήματος. Αν δεν είστε βέβαιοι για προειδοποίηση ασφαλείας, ρωτήστε τον υπεύθυνο αντί να αναζητήσετε άλλο APK.",
+          "Ανοίξτε το UniAI Walkie, αποδεχτείτε την ενημέρωση απορρήτου και επιλέξτε Συνέχεια στον περιηγητή για Google ή στοιχεία UniAI. Στη σελίδα σύνδεσης συμπληρώστε όνομα και περιγραφή συσκευής.",
+          "Ενημερώστε εγκαθιστώντας το νεότερο υπογεγραμμένο APK πάνω από την υπάρχουσα εφαρμογή. Μην κάνετε απεγκατάσταση ή εκκαθάριση δεδομένων ως συνηθισμένο βήμα ενημέρωσης, γιατί χάνεται η τοπικά αποθηκευμένη εγγραφή.",
+          "Η άδεια μικροφώνου χρειάζεται όταν επιλέγετε φωνητική χρήση. Η διαχείριση και οι εγκρίσεις δεν ανοίγουν μικρόφωνο. Εξετάστε τις προτροπές για ειδοποιήσεις, Bluetooth και λειτουργία παρασκηνίου ανάλογα με τη χρήση σας."
+        ]
+      },
+      "result": {
+        "en": "The app is installed and the sign-in page opens. An update keeps the existing account when app data is retained.",
+        "el": "Η εφαρμογή εγκαθίσταται και ανοίγει η σύνδεση. Η ενημέρωση διατηρεί τον λογαριασμό όταν διατηρούνται τα δεδομένα της εφαρμογής."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "apple-browser",
+      "cat": "start",
+      "title": {
+        "en": "Use iPhone, iPad or a browser",
+        "el": "Χρήση σε iPhone, iPad ή περιηγητή"
+      },
+      "intro": {
+        "en": "The HTTPS web app is the Apple-device route. An APK cannot be installed on iOS. Browser operation is intentionally foreground-only.",
+        "el": "Η εφαρμογή HTTPS στον περιηγητή είναι η λύση για συσκευές Apple. Το APK δεν εγκαθίσταται στο iOS. Η φωνητική λειτουργία του περιηγητή περιορίζεται στο προσκήνιο."
+      },
+      "steps": {
+        "en": [
+          "Open the official web-app link. On iPhone/iPad use Safari. If you want an icon, choose Share → Add to Home Screen; opening the icon still uses the browser implementation.",
+          "Sign in with your existing account, provide the device description when registering this installation, and wait for approval if required.",
+          "Keep the page visible. Choose Go on duty yourself when ready to communicate. Allow the microphone only for the app’s trusted HTTPS address.",
+          "If the browser blocks incoming playback, use its explicit Enable sound/listening control. That control permits playback; it does not remotely open anyone’s microphone.",
+          "Before switching apps or locking the screen, expect browser duty and media to stop. Return and explicitly go on duty again. Do not rely on an iPhone browser for native background walkie behavior."
+        ],
+        "el": [
+          "Ανοίξτε τον επίσημο σύνδεσμο της διαδικτυακής εφαρμογής. Σε iPhone/iPad χρησιμοποιήστε Safari. Για εικονίδιο επιλέξτε Κοινή χρήση → Προσθήκη στην οθόνη αφετηρίας. Το εικονίδιο εξακολουθεί να χρησιμοποιεί τη διαδικτυακή υλοποίηση.",
+          "Συνδεθείτε με τον υπάρχοντα λογαριασμό σας, περιγράψτε τη νέα εγκατάσταση και περιμένετε έγκριση όπου απαιτείται.",
+          "Κρατήστε τη σελίδα ορατή. Επιλέξτε εσείς Έναρξη υπηρεσίας όταν είστε έτοιμοι. Επιτρέψτε το μικρόφωνο μόνο για την έμπιστη διεύθυνση HTTPS της εφαρμογής.",
+          "Αν ο περιηγητής μπλοκάρει την ακρόαση, χρησιμοποιήστε το ρητό κουμπί ενεργοποίησης ήχου. Επιτρέπει αναπαραγωγή και δεν ανοίγει απομακρυσμένα μικρόφωνο.",
+          "Με αλλαγή εφαρμογής ή κλείδωμα αναμένεται να σταματήσουν η υπηρεσία και η φωνή του περιηγητή. Επιστρέψτε και ξεκινήστε ξανά ρητά την υπηρεσία. Μη βασίζεστε στον περιηγητή iPhone για εγγενή λειτουργία walkie στο παρασκήνιο."
+        ]
+      },
+      "result": {
+        "en": "The browser offers the permitted communication and management screens while visible.",
+        "el": "Ο περιηγητής παρέχει τις επιτρεπόμενες οθόνες επικοινωνίας και διαχείρισης όσο παραμένει ορατός."
+      },
+      "note": {
+        "en": "Real Safari/Home Screen microphone, headset, interruptions and physical-device behavior require device UAT. Browser/device emulation does not prove those hardware paths.",
+        "el": "Μικρόφωνο, ακουστικά, διακοπές και πραγματική συμπεριφορά Safari/οθόνης αφετηρίας απαιτούν δοκιμή σε συσκευή. Η προσομοίωση περιηγητή δεν αποδεικνύει τη λειτουργία του υλικού."
+      }
+    },
+    {
+      "id": "first-registration",
+      "cat": "start",
+      "title": {
+        "en": "Register a person and request a device",
+        "el": "Εγγραφή ατόμου και αίτημα συσκευής"
+      },
+      "intro": {
+        "en": "The account identifies you; the person profile carries your role and team; each installation occupies its own device slot. A matching name is not automatic approval.",
+        "el": "Ο λογαριασμός σας ταυτοποιεί, το προφίλ ατόμου κρατά ρόλο και ομάδα και κάθε εγκατάσταση καταλαμβάνει δική της θέση συσκευής. Το ίδιο όνομα δεν σημαίνει αυτόματη έγκριση."
+      },
+      "steps": {
+        "en": [
+          "Choose account sign-in. For a first Google registration select Continue with Google. For independent UniAI credentials choose Create account, enter your name, username, email and a strong password, then complete email verification.",
+          "Before continuing, give the installation a useful name, such as “Personal phone” or “Welcome-desk tablet”. Add a description explaining ownership or purpose. Do not put passwords, invitation codes or private information in that description.",
+          "Return to UniAI Walkie and keep it open. Tell the administrator the name/account you used and which device request is yours.",
+          "The administrator uses People & access → Requests, assigns the correct existing profile or creates one, then approves the account and device together. The app completes the original sign-in and shows your assigned profile.",
+          "Login requests expire after 10 minutes. If approval was not completed in time, start sign-in again; do not create a duplicate account. The verified account can still be found by the administrator under Registrations."
+        ],
+        "el": [
+          "Επιλέξτε σύνδεση λογαριασμού. Για πρώτη εγγραφή Google επιλέξτε Συνέχεια με Google. Για ανεξάρτητα στοιχεία UniAI επιλέξτε Δημιουργία λογαριασμού, συμπληρώστε όνομα, όνομα χρήστη, email και ισχυρό κωδικό και ολοκληρώστε την επιβεβαίωση email.",
+          "Πριν συνεχίσετε, δώστε χρήσιμο όνομα στην εγκατάσταση, όπως «Προσωπικό τηλέφωνο» ή «Tablet υποδοχής». Περιγράψτε σε ποιον ανήκει ή τη χρήση της. Μην γράφετε κωδικούς, προσκλήσεις ή ιδιωτικά στοιχεία στην περιγραφή.",
+          "Επιστρέψτε στο UniAI Walkie και κρατήστε το ανοιχτό. Ενημερώστε τον διαχειριστή ποιο όνομα/λογαριασμό χρησιμοποιήσατε και ποιο αίτημα συσκευής είναι δικό σας.",
+          "Ο διαχειριστής ανοίγει Άτομα και πρόσβαση → Αιτήματα, επιλέγει το σωστό υπάρχον προφίλ ή δημιουργεί νέο και εγκρίνει λογαριασμό και συσκευή μαζί. Η εφαρμογή ολοκληρώνει την αρχική σύνδεση και εμφανίζει το προφίλ σας.",
+          "Τα αιτήματα σύνδεσης λήγουν μετά από 10 λεπτά. Αν δεν ολοκληρωθεί η έγκριση, ξεκινήστε ξανά σύνδεση χωρίς να δημιουργήσετε δεύτερο λογαριασμό. Ο επιβεβαιωμένος λογαριασμός παραμένει στις Εγγραφές του διαχειριστή."
+        ]
+      },
+      "result": {
+        "en": "You enter under one assigned person profile and the exact device approved by the administrator.",
+        "el": "Εισέρχεστε με ένα αντιστοιχισμένο προφίλ και τη συγκεκριμένη συσκευή που ενέκρινε ο διαχειριστής."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "returning-login",
+      "cat": "start",
+      "title": {
+        "en": "Return, add a device or switch people",
+        "el": "Επιστροφή, νέα συσκευή ή αλλαγή ατόμου"
+      },
+      "intro": {
+        "en": "Use one account across your allowed devices. Two devices of the same person are not two independent participants.",
+        "el": "Χρησιμοποιήστε έναν λογαριασμό στις επιτρεπόμενες συσκευές σας. Δύο συσκευές του ίδιου ατόμου δεν είναι δύο ανεξάρτητοι συνομιλητές."
+      },
+      "steps": {
+        "en": [
+          "On your existing installation, sign in with the same Google or UniAI account. Its remembered registration can be reused while it remains approved and valid.",
+          "On an additional phone, tablet, PC or browser installation, sign in with that same account. Describe the new device and wait for its own approval when required.",
+          "If the allowance is full, open My account → My devices from an existing permitted installation and remove a genuinely obsolete device, or ask the administrator to review your allowance. Pending devices also use slots.",
+          "To let a different person use this installation, sign out, then choose Sign in as a different person. Ordinary sign-out remembers the previous person’s installation; it does not transfer it to another Google account.",
+          "Use different approved person accounts for a two-participant voice test. Signing into the same profile on both devices does not create another selectable person in the directory."
+        ],
+        "el": [
+          "Στην υπάρχουσα εγκατάσταση συνδεθείτε με τον ίδιο λογαριασμό Google ή UniAI. Η αποθηκευμένη εγγραφή επαναχρησιμοποιείται όσο παραμένει εγκεκριμένη και έγκυρη.",
+          "Σε επιπλέον τηλέφωνο, tablet, PC ή περιηγητή συνδεθείτε με τον ίδιο λογαριασμό. Περιγράψτε τη νέα συσκευή και περιμένετε τη δική της έγκριση όπου απαιτείται.",
+          "Αν συμπληρώθηκε το όριο, από υπάρχουσα επιτρεπόμενη εγκατάσταση ανοίξτε Ο λογαριασμός μου → Οι συσκευές μου και αφαιρέστε πραγματικά παλιά συσκευή ή ζητήστε έλεγχο του ορίου από διαχειριστή. Και οι εκκρεμείς συσκευές καταλαμβάνουν θέση.",
+          "Για να χρησιμοποιήσει την εγκατάσταση άλλο άτομο, αποσυνδεθείτε και επιλέξτε Σύνδεση ως άλλο άτομο. Η απλή αποσύνδεση θυμάται την εγκατάσταση του προηγούμενου ατόμου και δεν τη μεταφέρει σε άλλο Google account.",
+          "Για δοκιμή δύο συνομιλητών χρησιμοποιήστε διαφορετικούς εγκεκριμένους λογαριασμούς ατόμων. Η σύνδεση του ίδιου προφίλ σε δύο συσκευές δεν δημιουργεί άλλο άτομο στον κατάλογο."
+        ]
+      },
+      "result": {
+        "en": "The new device is attached to the intended person without duplicating profiles or inheriting somebody else’s approval.",
+        "el": "Η νέα συσκευή συνδέεται με το σωστό άτομο χωρίς διπλό προφίλ ή μεταφορά έγκρισης άλλου ατόμου."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "navigation",
+      "cat": "start",
+      "title": {
+        "en": "Find screens and understand availability",
+        "el": "Εύρεση οθονών και διαθεσιμότητα"
+      },
+      "intro": {
+        "en": "Windows uses a sidebar. Narrow screens use menus and focused panels. The available destinations follow the signed-in role and current permissions.",
+        "el": "Τα Windows χρησιμοποιούν πλευρικό μενού. Οι στενές οθόνες χρησιμοποιούν μενού και ξεχωριστά πλαίσια. Οι διαθέσιμες ενότητες ακολουθούν τον ρόλο και τα τρέχοντα δικαιώματα."
+      },
+      "steps": {
+        "en": [
+          "Use Radio/Home for contact selection and talk controls. People opens the full permitted directory; My teams shows your teammates, while Favourites shows pinned contacts or groups.",
+          "Teams groups people by team; Groups holds leadership and custom groups. Inbox, History and the operational panels show their respective messages and activity where supported.",
+          "Use Settings for appearance, audio-related preferences, privacy and account/device shortcuts. My account separates Profile, My devices and Sign-in & security.",
+          "Administrators use People & access for Requests, People and teams, Roles and permissions, Registrations and roster import. Administration contains Devices, Events, Clips, Audit, Versions and Data.",
+          "If a list is long, scroll within its content panel. Search or filter People rather than scrolling the Radio preview. Selecting a person alone never starts transmission."
+        ],
+        "el": [
+          "Χρησιμοποιήστε Radio/Αρχική για επιλογή επαφής και ομιλία. Τα Άτομα ανοίγουν ολόκληρο τον επιτρεπόμενο κατάλογο. Οι ομάδες μου εμφανίζουν συμπαίκτες και τα Αγαπημένα καρφιτσωμένες επαφές ή ομάδες.",
+          "Οι Ομάδες οργανώνουν τα άτομα ανά τμήμα και τα Γκρουπ περιλαμβάνουν την ηγεσία και προσαρμοσμένες ομάδες. Εισερχόμενα, Ιστορικό και λειτουργικά πλαίσια εμφανίζουν τα αντίστοιχα μηνύματα και δραστηριότητα όπου υποστηρίζονται.",
+          "Στις Ρυθμίσεις βρίσκονται εμφάνιση, προτιμήσεις ήχου, απόρρητο και συντομεύσεις λογαριασμού/συσκευών. Ο λογαριασμός μου χωρίζεται σε Προφίλ, Οι συσκευές μου και Σύνδεση και ασφάλεια.",
+          "Οι διαχειριστές χρησιμοποιούν Άτομα και πρόσβαση για Αιτήματα, Άτομα και ομάδες, Ρόλους και δικαιώματα, Εγγραφές και εισαγωγή καταλόγου. Η Διαχείριση περιλαμβάνει Συσκευές, Εκδηλώσεις, Κλιπ, Έλεγχο, Εκδόσεις και Δεδομένα.",
+          "Σε μακρύ κατάλογο κάντε κύλιση μέσα στο πλαίσιο περιεχομένου. Αναζητήστε ή φιλτράρετε τα Άτομα αντί να ψάχνετε μόνο στην προεπισκόπηση της Αρχικής. Η επιλογή επαφής δεν ξεκινά μετάδοση."
+        ]
+      },
+      "result": {
+        "en": "You can reach the correct task screen on both compact and wide layouts.",
+        "el": "Μπορείτε να φτάσετε στην κατάλληλη οθόνη τόσο σε μικρή όσο και σε μεγάλη διάταξη."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "duty-microphone",
+      "cat": "member",
+      "title": {
+        "en": "Go on duty and interpret “muted”",
+        "el": "Έναρξη υπηρεσίας και ένδειξη «σε σίγαση»"
+      },
+      "intro": {
+        "en": "Connection, duty, microphone capture and active transmission are different states. A ready microphone being muted while you are not talking is expected.",
+        "el": "Η σύνδεση, η υπηρεσία, το μικρόφωνο και η ενεργή μετάδοση είναι διαφορετικές καταστάσεις. Το έτοιμο μικρόφωνο σε σίγαση όταν δεν μιλάτε είναι φυσιολογικό."
+      },
+      "steps": {
+        "en": [
+          "Confirm that the app shows the correct approved person and a working server connection. On the browser choose Go on duty; on native apps use the available on-duty control.",
+          "Grant microphone access yourself when prompted for voice. Check the selected audio route and listening volume before an agreed voice test.",
+          "Select a permitted person/team, then hold the talk button. Watch the granted/talking state. Speak while the button is held and release to stop.",
+          "When not transmitting, expect the microphone to be muted. If nobody hears you while the app actually says you are talking, inspect permission, input device, headset mute and audio route; do not interpret an idle muted label as a fault.",
+          "Go off duty when leaving communication. On the browser, hiding or locking the page stops duty and cannot silently resume microphone capture."
+        ],
+        "el": [
+          "Επιβεβαιώστε ότι εμφανίζεται το σωστό εγκεκριμένο άτομο και λειτουργεί η σύνδεση με τον διακομιστή. Στον περιηγητή επιλέξτε Έναρξη υπηρεσίας και στις εγγενείς εφαρμογές χρησιμοποιήστε τον αντίστοιχο διακόπτη.",
+          "Δώστε εσείς άδεια μικροφώνου όταν ζητηθεί για φωνή. Ελέγξτε τη διαδρομή ήχου και την ένταση ακρόασης πριν από συμφωνημένη δοκιμή.",
+          "Επιλέξτε επιτρεπόμενο άτομο/ομάδα και κρατήστε πατημένο το κουμπί ομιλίας. Παρακολουθήστε την ένδειξη παραχώρησης/ομιλίας. Μιλήστε όσο το κρατάτε και αφήστε το για διακοπή.",
+          "Όταν δεν μεταδίδετε, αναμένεται σίγαση μικροφώνου. Αν δεν σας ακούνε ενώ η εφαρμογή δείχνει πραγματική ομιλία, ελέγξτε άδεια, συσκευή εισόδου, σίγαση ακουστικών και διαδρομή ήχου. Η σίγαση σε αδράνεια δεν αποτελεί από μόνη της βλάβη.",
+          "Βγείτε από την υπηρεσία όταν αποχωρείτε. Στον περιηγητή η απόκρυψη ή το κλείδωμα σταματά την υπηρεσία χωρίς σιωπηρή επανεκκίνηση μικροφώνου."
+        ]
+      },
+      "result": {
+        "en": "Only an intentional, permitted local talk action transmits your voice.",
+        "el": "Η φωνή μεταδίδεται μόνο μετά από δική σας σκόπιμη, επιτρεπόμενη ενέργεια ομιλίας."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "find-pin",
+      "cat": "member",
+      "title": {
+        "en": "Find, select and pin people",
+        "el": "Εύρεση, επιλογή και καρφίτσωμα ατόμων"
+      },
+      "intro": {
+        "en": "The full directory follows your permissions. Search works with names, radio labels, titles and team names.",
+        "el": "Ο πλήρης κατάλογος ακολουθεί τα δικαιώματά σας. Η αναζήτηση χρησιμοποιεί ονόματα, διακριτικά, τίτλους και ονόματα ομάδων."
+      },
+      "steps": {
+        "en": [
+          "Open People and type a name or other identifying text. Use the team filter to narrow the results. Clear the search/filter to return to the full permitted list.",
+          "Read the person’s role, availability and communication mode. Offline, do-not-disturb or unavailable contacts may not accept the requested action.",
+          "Use Details and controls for the person’s full panel. Pin a frequently used person when the Pin control is available.",
+          "Select contact to set the talk target. On a compact layout this can return you to Radio. Confirm the target name before pressing talk.",
+          "Reorder pinned items in the home controls or appearance settings. Remove a pin when it is no longer useful; this does not remove the person."
+        ],
+        "el": [
+          "Ανοίξτε Άτομα και πληκτρολογήστε όνομα ή άλλο αναγνωριστικό κείμενο. Χρησιμοποιήστε το φίλτρο ομάδας. Καθαρίστε αναζήτηση και φίλτρο για επιστροφή σε όλο τον επιτρεπόμενο κατάλογο.",
+          "Διαβάστε ρόλο, διαθεσιμότητα και τρόπο επικοινωνίας. Εκτός σύνδεσης, Μην ενοχλείτε ή μη διαθέσιμη επαφή μπορεί να μην δέχεται την ενέργεια.",
+          "Ανοίξτε Λεπτομέρειες και έλεγχοι για το πλήρες πλαίσιο ατόμου. Καρφιτσώστε συχνή επαφή όπου υπάρχει αντίστοιχο κουμπί.",
+          "Η Επιλογή επαφής ορίζει τον στόχο ομιλίας. Σε μικρή διάταξη μπορεί να σας επιστρέψει στο Radio. Επιβεβαιώστε το όνομα στόχου πριν μιλήσετε.",
+          "Αλλάξτε σειρά στα καρφιτσωμένα από την Αρχική ή τις ρυθμίσεις εμφάνισης. Η αφαίρεση καρφιτσώματος δεν αφαιρεί το άτομο."
+        ]
+      },
+      "result": {
+        "en": "The intended contact is selected without starting a microphone.",
+        "el": "Επιλέγεται η σωστή επαφή χωρίς να ξεκινήσει μικρόφωνο."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "talk-calls",
+      "cat": "member",
+      "title": {
+        "en": "Direct talk, ringing calls and open lines",
+        "el": "Άμεση ομιλία, κλήσεις και ανοιχτή γραμμή"
+      },
+      "intro": {
+        "en": "Direct walkie talk and a ringing request have different consent behavior. The configured mode can differ by caller, recipient, role or team.",
+        "el": "Η άμεση ομιλία walkie και η κλήση που ζητά αποδοχή λειτουργούν διαφορετικά. Ο τρόπος μπορεί να διαφέρει ανά καλούντα, παραλήπτη, ρόλο ή ομάδα."
+      },
+      "steps": {
+        "en": [
+          "For direct walkie access, select the contact/team, hold to talk and release to stop. Wait for the app to grant the route instead of speaking into an unavailable or busy channel.",
+          "When the permitted mode is a call request, send the request and wait for the other person to accept. Ringing is not permission to open their microphone.",
+          "For an incoming call, choose Accept or Decline locally. Your own acceptance is required for a conference or ringing connection.",
+          "If an open-line/lock control is available, use it only deliberately. On Desk, holding talk and pressing L can keep the line open. Use Mute my mic/Unmute or End as shown, and always end an unattended line.",
+          "On Windows, Space controls hold-to-talk when that screen owns the action. Any system-wide talk key is a separate configured desktop feature; do not assume browser or iOS parity."
+        ],
+        "el": [
+          "Για άμεση πρόσβαση walkie επιλέξτε επαφή/ομάδα, κρατήστε πατημένο για ομιλία και αφήστε για διακοπή. Περιμένετε την παραχώρηση διαδρομής αντί να μιλάτε σε μη διαθέσιμο ή κατειλημμένο κανάλι.",
+          "Όταν επιτρέπεται μόνο αίτημα κλήσης, στείλτε το και περιμένετε αποδοχή. Το κουδούνισμα δεν επιτρέπει άνοιγμα μικροφώνου άλλου ατόμου.",
+          "Σε εισερχόμενη κλήση επιλέξτε τοπικά Αποδοχή ή Απόρριψη. Η δική σας αποδοχή απαιτείται για σύσκεψη ή σύνδεση που κουδουνίζει.",
+          "Αν υπάρχει κλείδωμα/ανοιχτή γραμμή, χρησιμοποιήστε το σκόπιμα. Στο Desk, ενώ κρατάτε ομιλία, το L μπορεί να κρατήσει τη γραμμή ανοιχτή. Χρησιμοποιήστε Σίγαση μικροφώνου/Κατάργηση σίγασης ή Τέλος και κλείνετε πάντα αφύλακτη γραμμή.",
+          "Στα Windows το Space χειρίζεται την ομιλία όταν η οθόνη έχει τον σχετικό έλεγχο. Το καθολικό πλήκτρο είναι ξεχωριστή ρύθμιση desktop και δεν πρέπει να θεωρείται ίδιο σε περιηγητή ή iOS."
+        ]
+      },
+      "result": {
+        "en": "Release or End removes the active transmission. No action remotely opens another person’s microphone.",
+        "el": "Η αποδέσμευση ή το Τέλος αφαιρεί την ενεργή μετάδοση. Καμία ενέργεια δεν ανοίγει απομακρυσμένα μικρόφωνο άλλου ατόμου."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "messages",
+      "cat": "member",
+      "title": {
+        "en": "Send preset or free-text messages",
+        "el": "Αποστολή έτοιμου ή ελεύθερου μηνύματος"
+      },
+      "intro": {
+        "en": "Quick messages provide short coordination without a voice call. Free text is supported in addition to the presets.",
+        "el": "Τα σύντομα μηνύματα βοηθούν στον συντονισμό χωρίς φωνητική κλήση. Υποστηρίζεται ελεύθερο κείμενο μαζί με έτοιμες φράσεις."
+      },
+      "steps": {
+        "en": [
+          "Choose the intended person or permitted group and open Quick message/Write a message.",
+          "Select a preset or type your own text, then press Send. Check the selected target before submitting. Typed text is limited by the displayed field, up to 500 UTF-16 units.",
+          "The recipient reads the incoming notice and dismisses it when done. A received message does not grant a microphone route or change roles.",
+          "Both sides must be connected and have the feature permitted. An offline recipient is not an offline mailbox; do not use this as guaranteed later delivery.",
+          "Do not treat Inbox as a durable chat archive. Persistent offline messaging and full message history are not implemented."
+        ],
+        "el": [
+          "Επιλέξτε το σωστό άτομο ή επιτρεπόμενο γκρουπ και ανοίξτε Σύντομο μήνυμα/Γράψτε μήνυμα.",
+          "Επιλέξτε έτοιμη φράση ή γράψτε δικό σας κείμενο και πατήστε Αποστολή. Ελέγξτε τον στόχο πριν την υποβολή. Το πεδίο περιορίζει το κείμενο έως 500 μονάδες UTF-16.",
+          "Ο παραλήπτης διαβάζει και κλείνει την ειδοποίηση. Η λήψη μηνύματος δεν ανοίγει μικρόφωνο και δεν αλλάζει ρόλους.",
+          "Και οι δύο πλευρές πρέπει να είναι συνδεδεμένες και να επιτρέπεται η λειτουργία. Ο εκτός σύνδεσης παραλήπτης δεν διαθέτει θυρίδα για εγγυημένη μεταγενέστερη παράδοση.",
+          "Μη θεωρείτε τα Εισερχόμενα μόνιμο αρχείο συνομιλίας. Δεν υλοποιούνται μόνιμα μηνύματα εκτός σύνδεσης ή πλήρες ιστορικό μηνυμάτων."
+        ]
+      },
+      "result": {
+        "en": "The connected permitted recipient receives a short message or the sender sees a refusal.",
+        "el": "Ο συνδεδεμένος επιτρεπόμενος παραλήπτης λαμβάνει σύντομο μήνυμα ή ο αποστολέας βλέπει άρνηση."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "conference",
+      "cat": "member",
+      "title": {
+        "en": "Start, join and leave conferences",
+        "el": "Έναρξη, συμμετοχή και αποχώρηση από σύσκεψη"
+      },
+      "intro": {
+        "en": "Conferences support multiple accepted speakers. Independent team/private calls can coexist; this is not one compulsory organization-wide open microphone.",
+        "el": "Οι συσκέψεις υποστηρίζουν πολλούς ομιλητές που αποδέχονται τη συμμετοχή. Ανεξάρτητες ομαδικές/ιδιωτικές κλήσεις μπορούν να συνυπάρχουν. Δεν πρόκειται για υποχρεωτικό κοινό ανοιχτό μικρόφωνο."
+      },
+      "steps": {
+        "en": [
+          "Open Conference call or Start conference for an eligible group. Select the permitted participants and confirm the invitation.",
+          "Wait for each person’s local Accept action. People who decline, are unavailable or lack permission do not silently join.",
+          "Read the live participant list before sharing information. Use your own mute controls when needed.",
+          "Leave or End with the visible control when finished. Confirm the active-call indicator clears.",
+          "Respect the current participant limit shown by the app. A group can contain more people than one conference allows; choose a permitted subset rather than assuming every group member can join at once."
+        ],
+        "el": [
+          "Ανοίξτε Σύσκεψη ή Έναρξη σύσκεψης για κατάλληλο γκρουπ. Επιλέξτε επιτρεπόμενους συμμετέχοντες και επιβεβαιώστε την πρόσκληση.",
+          "Περιμένετε την τοπική Αποδοχή κάθε ατόμου. Όσοι απορρίπτουν, δεν είναι διαθέσιμοι ή δεν έχουν δικαίωμα δεν συμμετέχουν σιωπηρά.",
+          "Ελέγξτε τον ενεργό κατάλογο συμμετεχόντων πριν μοιραστείτε πληροφορίες. Χρησιμοποιήστε τη δική σας σίγαση όταν χρειάζεται.",
+          "Αποχωρήστε ή επιλέξτε Τέλος όταν ολοκληρώσετε. Επιβεβαιώστε ότι σβήνει η ένδειξη ενεργής κλήσης.",
+          "Σεβαστείτε το τρέχον όριο συμμετεχόντων της εφαρμογής. Ένα γκρουπ μπορεί να έχει περισσότερα άτομα από όσα χωρά μία σύσκεψη. Επιλέξτε επιτρεπόμενο υποσύνολο."
+        ]
+      },
+      "result": {
+        "en": "Only accepted participants exchange conference audio; leaving clears your participation.",
+        "el": "Ήχος σύσκεψης ανταλλάσσεται μόνο μεταξύ όσων αποδέχτηκαν. Η αποχώρηση τερματίζει τη συμμετοχή σας."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "availability-sos",
+      "cat": "member",
+      "title": {
+        "en": "Availability, roll call, diagnostics and SOS",
+        "el": "Διαθεσιμότητα, παρουσίες, διαγνωστικά και SOS"
+      },
+      "intro": {
+        "en": "Operational notices are separate from ordinary talking. Read the purpose before responding.",
+        "el": "Οι λειτουργικές ειδοποιήσεις διαφέρουν από τη συνηθισμένη ομιλία. Διαβάστε τον σκοπό πριν απαντήσετε."
+      },
+      "steps": {
+        "en": [
+          "Use Do not disturb when you should not receive routine interruptions. Check its indicator and clear it when you return.",
+          "For a roll call, read the request and choose I am here when you can confirm your own presence. Do not answer for another person.",
+          "For a diagnostics request, choose whether to send the supported diagnostic bundle or decline. Browser clients may report that native diagnostic bundles are unsupported.",
+          "Use the SOS control only intentionally: hold it for three seconds. A short press cancels. It alerts the organization’s operators/head inside this system.",
+          "Follow the organization’s agreed emergency procedure. The internal SOS does not dial 112 or any emergency service and is not proof that a responder has seen the notice."
+        ],
+        "el": [
+          "Χρησιμοποιήστε Μην ενοχλείτε όταν δεν πρέπει να δέχεστε συνηθισμένες διακοπές. Ελέγξτε την ένδειξη και απενεργοποιήστε το όταν επιστρέψετε.",
+          "Σε αίτημα παρουσίας διαβάστε το μήνυμα και επιλέξτε Είμαι εδώ μόνο για τη δική σας παρουσία. Μην απαντάτε εκ μέρους άλλου ατόμου.",
+          "Σε αίτημα διαγνωστικών επιλέξτε αν θα στείλετε το υποστηριζόμενο πακέτο ή θα αρνηθείτε. Ο περιηγητής μπορεί να δηλώνει ότι δεν υποστηρίζει εγγενές πακέτο.",
+          "Χρησιμοποιήστε το SOS μόνο σκόπιμα: κρατήστε το για τρία δευτερόλεπτα. Σύντομο πάτημα ακυρώνει. Ειδοποιούνται εσωτερικά οι χειριστές/ο υπεύθυνος της οργάνωσης.",
+          "Ακολουθήστε τη συμφωνημένη διαδικασία έκτακτης ανάγκης της οργάνωσης. Το εσωτερικό SOS δεν καλεί το 112 ή άλλη υπηρεσία και δεν αποδεικνύει ότι το είδε ανταποκριτής."
+        ]
+      },
+      "result": {
+        "en": "Your explicit response updates the operational request without opening someone else’s microphone.",
+        "el": "Η ρητή απάντησή σας ενημερώνει το αίτημα χωρίς να ανοίγει μικρόφωνο άλλου ατόμου."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "audio-preferences",
+      "cat": "member",
+      "title": {
+        "en": "Audio, volume and listening problems",
+        "el": "Ήχος, ένταση και προβλήματα ακρόασης"
+      },
+      "intro": {
+        "en": "Volume, physical headset controls and app permissions all affect what you hear. Test real audio only when the people involved are ready.",
+        "el": "Η ένταση, οι φυσικοί διακόπτες ακουστικών και οι άδειες επηρεάζουν την ακρόαση. Δοκιμάστε πραγματικό ήχο μόνο όταν οι συμμετέχοντες είναι έτοιμοι."
+      },
+      "steps": {
+        "en": [
+          "Open Settings → Talking and audio or the platform’s Microphone and speaker/Audio devices panel. Inspect available input/output and routing controls.",
+          "Adjust listening/call volume with the slider or supported device volume control. A listening-volume change does not give another person permission to transmit.",
+          "For a wired or Bluetooth headset, confirm the OS route and the headset’s physical mute switch. If the wrong route is selected, choose the intended device and repeat an agreed two-person test.",
+          "If you see connected but receive nothing, check whether you are off duty, the browser needs Enable sound, the recipient is muted/DND, or the call was never accepted.",
+          "Voice uses data while sending or receiving; on-duty signaling also uses some traffic. Actual usage depends on activity, codec, network and relay overhead. Use the OS data-usage display for measured consumption rather than a fixed hourly promise."
+        ],
+        "el": [
+          "Ανοίξτε Ρυθμίσεις → Ομιλία και ήχος ή το πλαίσιο Μικρόφωνο και ηχείο/Συσκευές ήχου της πλατφόρμας. Ελέγξτε εισόδους, εξόδους και διαδρομή.",
+          "Ρυθμίστε την ένταση ακρόασης/κλήσης με τον ολισθητήρα ή το πλήκτρο συσκευής. Η αλλαγή έντασης δεν δίνει δικαίωμα μετάδοσης σε άλλο άτομο.",
+          "Για ενσύρματα ή Bluetooth ακουστικά ελέγξτε τη διαδρομή του λειτουργικού και τον φυσικό διακόπτη σίγασης. Επιλέξτε τη σωστή συσκευή και επαναλάβετε συμφωνημένη δοκιμή δύο ατόμων.",
+          "Αν είστε συνδεδεμένοι αλλά δεν ακούτε, ελέγξτε υπηρεσία, κουμπί ενεργοποίησης ήχου στον περιηγητή, σίγαση/Μην ενοχλείτε και αποδοχή κλήσης.",
+          "Η αποστολή και λήψη φωνής καταναλώνουν δεδομένα, όπως και κάποια σηματοδοσία υπηρεσίας. Η χρήση εξαρτάται από δραστηριότητα, κωδικοποίηση, δίκτυο και αναμετάδοση. Για πραγματική μέτρηση χρησιμοποιήστε την ένδειξη δεδομένων του λειτουργικού."
+        ]
+      },
+      "result": {
+        "en": "You can distinguish a routing/listening problem from an idle microphone or a denied call.",
+        "el": "Μπορείτε να ξεχωρίσετε πρόβλημα ακρόασης/διαδρομής από μικρόφωνο σε αδράνεια ή άρνηση κλήσης."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "appearance",
+      "cat": "member",
+      "title": {
+        "en": "Customize appearance and home layout",
+        "el": "Προσαρμογή εμφάνισης και Αρχικής"
+      },
+      "intro": {
+        "en": "Personal layout preferences organize information without changing team membership or permissions.",
+        "el": "Οι προσωπικές προτιμήσεις οργανώνουν τις πληροφορίες χωρίς να αλλάζουν συμμετοχές ή δικαιώματα."
+      },
+      "steps": {
+        "en": [
+          "Open Settings → Appearance and layout. Choose Dark, Light or System and Comfortable or Compact density.",
+          "Move home sections up/down and hide optional sections if useful. Keep People reachable through the complete directory even when a home preview is hidden.",
+          "Pin frequent contacts/groups and move their order to fit your work. A pin is a shortcut, not a new group or permission grant.",
+          "Use Reset layout to return to the default arrangement. If the app reports conflicting preferences, refresh before saving again."
+        ],
+        "el": [
+          "Ανοίξτε Ρυθμίσεις → Εμφάνιση και διάταξη. Επιλέξτε Σκούρο, Ανοιχτό ή Σύστημα και άνετη ή συμπαγή πυκνότητα.",
+          "Μετακινήστε ενότητες πάνω/κάτω και αποκρύψτε προαιρετικές ενότητες. Τα Άτομα παραμένουν διαθέσιμα στον πλήρη κατάλογο ακόμη και αν κρύψετε προεπισκόπηση της Αρχικής.",
+          "Καρφιτσώστε συχνές επαφές/γκρουπ και αλλάξτε σειρά. Το καρφίτσωμα είναι συντόμευση, όχι νέο γκρουπ ή παραχώρηση δικαιώματος.",
+          "Η Επαναφορά διάταξης επιστρέφει στην αρχική οργάνωση. Αν εμφανιστεί σύγκρουση προτιμήσεων, ανανεώστε πριν αποθηκεύσετε ξανά."
+        ]
+      },
+      "result": {
+        "en": "The selected appearance and organization follow your profile’s supported preferences.",
+        "el": "Η επιλεγμένη εμφάνιση και οργάνωση ακολουθούν τις υποστηριζόμενες προτιμήσεις του προφίλ σας."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "account-profile",
+      "cat": "member",
+      "title": {
+        "en": "Edit your profile and device list",
+        "el": "Επεξεργασία προφίλ και συσκευών"
+      },
+      "intro": {
+        "en": "Your display name and call sign are separate from your login username and privileged role.",
+        "el": "Το εμφανιζόμενο όνομα και το διακριτικό διαφέρουν από το όνομα χρήστη σύνδεσης και τον προνομιακό ρόλο."
+      },
+      "steps": {
+        "en": [
+          "Open My account → Profile. Correct your display name and optional call sign, then Save.",
+          "A call sign is a short radio label, for example “HQ” or “IT Lead”. It is not your Google identity or UniAI login username.",
+          "Open My devices to see registered installations, approval/expiry and the current allowance. Rename a device with its Device label field and Save.",
+          "Remove an obsolete installation only after checking its name/model. Removing the current installation disconnects this device. Removing a sibling does not sign out your other approved installations.",
+          "Ask an administrator for role/team changes or allowance changes. Personal profile edits cannot promote you or override a locked permission."
+        ],
+        "el": [
+          "Ανοίξτε Ο λογαριασμός μου → Προφίλ, διορθώστε το εμφανιζόμενο όνομα και προαιρετικό διακριτικό και πατήστε Αποθήκευση.",
+          "Το διακριτικό είναι σύντομη ετικέτα ασυρμάτου, π.χ. «HQ» ή «IT Lead». Δεν είναι η ταυτότητα Google ή το όνομα χρήστη σύνδεσης UniAI.",
+          "Στις συσκευές σας βλέπετε εγκαταστάσεις, έγκριση/λήξη και όριο. Μετονομάστε συσκευή από την ετικέτα της και αποθηκεύστε.",
+          "Αφαιρέστε παλιά εγκατάσταση μόνο αφού ελέγξετε όνομα/μοντέλο. Η αφαίρεση της τρέχουσας αποσυνδέει αυτή τη συσκευή. Η αφαίρεση άλλης δεν αποσυνδέει τις υπόλοιπες εγκεκριμένες εγκαταστάσεις.",
+          "Για ρόλο, ομάδα ή όριο απευθυνθείτε στον διαχειριστή. Η προσωπική επεξεργασία δεν προάγει τον ρόλο σας και δεν παρακάμπτει κλειδωμένο δικαίωμα."
+        ]
+      },
+      "result": {
+        "en": "The profile remains one person with an understandable device inventory.",
+        "el": "Το προφίλ παραμένει ένα άτομο με κατανοητό κατάλογο συσκευών."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "account-security",
+      "cat": "member",
+      "title": {
+        "en": "Google, UniAI password and recovery",
+        "el": "Google, κωδικός UniAI και ανάκτηση"
+      },
+      "intro": {
+        "en": "Google sign-in and an independent UniAI username/password can belong to the same person. Do not create a second account just to add a password.",
+        "el": "Η σύνδεση Google και ανεξάρτητο όνομα χρήστη/κωδικός UniAI μπορούν να ανήκουν στο ίδιο άτομο. Μη δημιουργείτε δεύτερο λογαριασμό για να προσθέσετε κωδικό."
+      },
+      "steps": {
+        "en": [
+          "Open My account → Sign-in & security and inspect the connected sign-in methods.",
+          "For a Google-first account choose Add UniAI username and password. Continue in the browser, authenticate with your existing Google account, then set the separate UniAI username and password.",
+          "For a password-first account, use the Google-link control from that existing account and complete the required reauthentication. A matching email alone does not merge separate accounts.",
+          "Use Change password for an existing UniAI password, or Forgot password on the sign-in page. Follow the one-use email link and check spam if necessary. Password changes can require fresh sign-in on devices.",
+          "Save the correct credential in your password manager. Google handles the Google password; never enter it into a UniAI password field. Use Sign out or Sign out all devices intentionally."
+        ],
+        "el": [
+          "Ανοίξτε Ο λογαριασμός μου → Σύνδεση και ασφάλεια και ελέγξτε τους συνδεδεμένους τρόπους εισόδου.",
+          "Αν ξεκινήσατε με Google, επιλέξτε Προσθήκη ονόματος χρήστη και κωδικού UniAI. Συνεχίστε στον περιηγητή, επιβεβαιώστε τον υπάρχοντα Google λογαριασμό και ορίστε ξεχωριστά στοιχεία UniAI.",
+          "Αν ξεκινήσατε με κωδικό, χρησιμοποιήστε τη σύνδεση Google μέσα από αυτόν τον λογαριασμό και ολοκληρώστε την επανεπιβεβαίωση. Το ίδιο email δεν συγχωνεύει αυτόματα ξεχωριστούς λογαριασμούς.",
+          "Χρησιμοποιήστε Αλλαγή κωδικού για υπάρχοντα κωδικό UniAI ή Ξεχάσατε τον κωδικό στη σύνδεση. Ακολουθήστε τον σύνδεσμο μίας χρήσης του email και ελέγξτε ανεπιθύμητα. Μπορεί να απαιτηθεί νέα σύνδεση στις συσκευές.",
+          "Αποθηκεύστε το σωστό διαπιστευτήριο στον διαχειριστή κωδικών. Τον κωδικό Google τον χειρίζεται η Google, όχι πεδίο κωδικού UniAI. Χρησιμοποιήστε σκόπιμα Αποσύνδεση ή Αποσύνδεση όλων των συσκευών."
+        ]
+      },
+      "result": {
+        "en": "Either linked method can sign in to the same profile without duplicating its devices.",
+        "el": "Κάθε συνδεδεμένη μέθοδος οδηγεί στο ίδιο προφίλ χωρίς διπλασιασμό των συσκευών."
+      },
+      "note": {
+        "en": "UniAI does not currently enforce its own authenticator/TOTP or email-OTP second factor. Google may apply its own account verification. Legacy invitation-only admin PINs are not Google passwords.",
+        "el": "Το UniAI δεν επιβάλλει ακόμη δικό του δεύτερο παράγοντα authenticator/TOTP ή email-OTP. Η Google μπορεί να εφαρμόζει τη δική της επιβεβαίωση. Τα PIN παλαιών προσκλήσεων δεν είναι κωδικοί Google."
+      }
+    },
+    {
+      "id": "member-troubleshooting",
+      "cat": "member",
+      "title": {
+        "en": "Resolve common sign-in and communication problems",
+        "el": "Συνηθισμένα προβλήματα σύνδεσης και επικοινωνίας"
+      },
+      "intro": {
+        "en": "Start with the exact status and account; repeatedly reinstalling usually makes registration harder to diagnose.",
+        "el": "Ξεκινήστε από την ακριβή κατάσταση και τον λογαριασμό. Οι συνεχείς επανεγκαταστάσεις συνήθως δυσκολεύουν τη διάγνωση εγγραφής."
+      },
+      "steps": {
+        "en": [
+          "Waiting for approval: tell the administrator your account and device label; they use Requests. If the login challenge expired, start sign-in again.",
+          "Request could not be completed after choosing another Google account: return to the app, sign out if needed and use Sign in as a different person before that different account.",
+          "Device limit reached: review My devices from a working installation or ask the administrator to remove an obsolete/pending record or change the limit.",
+          "Server cannot be reached: check the official server address and actual connection status, refresh and report the time/error. A PIN error and a network failure are different; do not share passwords or PINs in a support description.",
+          "Missing person: clear directory search/team filters, open the full People list and verify the intended person is assigned, active and permitted. An offline person and an unknown profile are different cases.",
+          "No sound while actually talking: verify duty, granted route, local permission, input/output and headset mute. Agree on a real-device test with a different person account."
+        ],
+        "el": [
+          "Αναμονή έγκρισης: δώστε στον διαχειριστή λογαριασμό και ετικέτα συσκευής για έλεγχο στα Αιτήματα. Αν έληξε η σύνδεση, ξεκινήστε ξανά.",
+          "Αποτυχία αιτήματος μετά από επιλογή άλλου Google account: επιστρέψτε στην εφαρμογή, αποσυνδεθείτε αν χρειάζεται και επιλέξτε Σύνδεση ως άλλο άτομο πριν τον διαφορετικό λογαριασμό.",
+          "Συμπληρωμένο όριο συσκευών: ελέγξτε τις συσκευές σας από λειτουργική εγκατάσταση ή ζητήστε αφαίρεση παλιάς/εκκρεμούς εγγραφής ή αλλαγή ορίου.",
+          "Δεν προσεγγίζεται ο διακομιστής: ελέγξτε επίσημη διεύθυνση και κατάσταση σύνδεσης, ανανεώστε και αναφέρετε χρόνο/σφάλμα. Το λανθασμένο PIN διαφέρει από αποτυχία δικτύου. Μην κοινοποιείτε κωδικούς ή PIN στην περιγραφή υποστήριξης.",
+          "Λείπει άτομο: καθαρίστε αναζήτηση/φίλτρα, ανοίξτε ολόκληρα τα Άτομα και ελέγξτε ενεργό, αντιστοιχισμένο και επιτρεπόμενο προφίλ. Το εκτός σύνδεσης άτομο διαφέρει από άγνωστο προφίλ.",
+          "Δεν ακούγεται πραγματική ομιλία: ελέγξτε υπηρεσία, παραχώρηση διαδρομής, τοπική άδεια, είσοδο/έξοδο και σίγαση ακουστικών. Συμφωνήστε δοκιμή με διαφορετικό λογαριασμό ατόμου."
+        ]
+      },
+      "result": {
+        "en": "The report identifies the failing step without exposing credentials or creating duplicate accounts.",
+        "el": "Η αναφορά εντοπίζει το βήμα αποτυχίας χωρίς έκθεση διαπιστευτηρίων ή διπλούς λογαριασμούς."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "lead-team",
+      "cat": "lead",
+      "title": {
+        "en": "Manage your team within the granted scope",
+        "el": "Διαχείριση ομάδας στα επιτρεπόμενα όρια"
+      },
+      "intro": {
+        "en": "A lead coordinates their assigned team. Being a lead does not automatically make someone an organization administrator.",
+        "el": "Ο υπεύθυνος συντονίζει την ανατεθειμένη ομάδα. Ο ρόλος υπευθύνου δεν δίνει αυτόματα πλήρη διαχείριση οργάνωσης."
+      },
+      "steps": {
+        "en": [
+          "Confirm your team and co-lead membership with the administrator. Open My teams or filter People by your team.",
+          "Use direct team talk where the permitted mode is walkie. For people outside that scope, use the allowed ringing/request route rather than expecting immediate speech into their device.",
+          "Open a teammate’s Details and controls. Edit profile/settings or operational controls only when the UI actually grants them. Locked defaults and denials still apply.",
+          "For team naming and available feature controls, open Manage/People & access on the applicable layout. Leads see their permitted team controls, not administrator registrations or device inventory.",
+          "Ask an administrator for membership, role or device-admission changes that are outside your scope. Verify the result in the person’s account instead of sharing the lead’s credentials."
+        ],
+        "el": [
+          "Επιβεβαιώστε ομάδα και συμμετοχή συνυπευθύνων με τον διαχειριστή. Ανοίξτε Οι ομάδες μου ή φιλτράρετε τα Άτομα.",
+          "Χρησιμοποιήστε άμεση ομιλία ομάδας όπου επιτρέπεται walkie. Για άτομα εκτός αυτού του πεδίου χρησιμοποιήστε την επιτρεπόμενη κλήση/αίτημα αντί να αναμένετε άμεση ομιλία στη συσκευή τους.",
+          "Ανοίξτε Λεπτομέρειες και έλεγχοι συμπαίκτη. Επεξεργαστείτε προφίλ, ρυθμίσεις ή λειτουργικούς ελέγχους μόνο όπου επιτρέπονται. Κλειδωμένες προεπιλογές και αρνήσεις εξακολουθούν να ισχύουν.",
+          "Για όνομα ομάδας και διαθέσιμες λειτουργίες ανοίξτε Διαχείριση/Άτομα και πρόσβαση στην αντίστοιχη διάταξη. Οι υπεύθυνοι βλέπουν τα επιτρεπόμενα ομαδικά εργαλεία, όχι εγγραφές και κατάλογο συσκευών διαχειριστή.",
+          "Για συμμετοχές, ρόλους ή εγκρίσεις εκτός δικαιοδοσίας απευθυνθείτε σε διαχειριστή. Ελέγξτε το αποτέλεσμα στον λογαριασμό του ατόμου χωρίς κοινή χρήση στοιχείων υπευθύνου."
+        ]
+      },
+      "result": {
+        "en": "The lead can coordinate their team without acquiring unrelated organization-wide authority.",
+        "el": "Ο υπεύθυνος συντονίζει την ομάδα χωρίς άσχετες εξουσίες σε όλη την οργάνωση."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "leadership-groups",
+      "cat": "lead",
+      "title": {
+        "en": "Leadership and working groups",
+        "el": "Ηγεσία και ομάδες εργασίας"
+      },
+      "intro": {
+        "en": "The leadership group follows the organization head and active team leads. Custom groups serve a different, explicit purpose.",
+        "el": "Το γκρουπ ηγεσίας ακολουθεί τον επικεφαλής και τους ενεργούς υπευθύνους ομάδων. Τα προσαρμοσμένα γκρουπ έχουν διαφορετικό, συγκεκριμένο σκοπό."
+      },
+      "steps": {
+        "en": [
+          "Open Groups and inspect the leadership group membership. If a lead is missing, have an administrator check active team/co-lead assignments and organization-head designation.",
+          "To create an allowed working group, choose Create group, give it a recognizable name and select its members. Choose persistent or temporary and, when needed, an expiry.",
+          "Choose the group’s talk mode deliberately: walkie for the permitted direct group path or conference for accepted multi-person participation.",
+          "Edit a group you own or manage to change its name, members, talk mode or owner using the displayed controls. A leadership group is derived from assignments rather than an arbitrary duplicate roster.",
+          "Close a temporary group when the task ends. Confirm closure and remove obsolete pins. Group membership does not override communication or conference limits."
+        ],
+        "el": [
+          "Ανοίξτε Γκρουπ και ελέγξτε την ηγεσία. Αν λείπει υπεύθυνος, ζητήστε έλεγχο ενεργής ομάδας/συνυπευθύνων και ορισμού επικεφαλής.",
+          "Για επιτρεπόμενη ομάδα εργασίας επιλέξτε Δημιουργία γκρουπ, δώστε σαφές όνομα και επιλέξτε μέλη. Ορίστε μόνιμο ή προσωρινό και λήξη όπου χρειάζεται.",
+          "Επιλέξτε σκόπιμα τρόπο επικοινωνίας: walkie για επιτρεπόμενη άμεση διαδρομή ομάδας ή σύσκεψη για πολλαπλή συμμετοχή με αποδοχή.",
+          "Επεξεργαστείτε γκρουπ που σας ανήκει ή διαχειρίζεστε για όνομα, μέλη, τρόπο ή ιδιοκτήτη. Η ηγεσία προκύπτει από αναθέσεις και δεν είναι αυθαίρετο αντίγραφο καταλόγου.",
+          "Κλείστε προσωρινό γκρουπ όταν τελειώσει η εργασία, επιβεβαιώστε και αφαιρέστε παλιά καρφιτσώματα. Η συμμετοχή δεν παρακάμπτει δικαιώματα ή όρια σύσκεψης."
+        ]
+      },
+      "result": {
+        "en": "People see the intended leadership or working group with explicit, current membership.",
+        "el": "Τα άτομα βλέπουν την προβλεπόμενη ηγεσία ή ομάδα εργασίας με συγκεκριμένη, τρέχουσα συμμετοχή."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "lead-handover",
+      "cat": "lead",
+      "title": {
+        "en": "Begin and hand over a team shift",
+        "el": "Έναρξη και παράδοση βάρδιας ομάδας"
+      },
+      "intro": {
+        "en": "Use a short repeatable check for casual use and for events; the app is not tied to one venue.",
+        "el": "Χρησιμοποιήστε σύντομο επαναλαμβανόμενο έλεγχο στην καθημερινή χρήση και στις εκδηλώσεις. Η εφαρμογή δεν περιορίζεται σε έναν χώρο."
+      },
+      "steps": {
+        "en": [
+          "Confirm the active roster, lead/co-lead coverage, intended team channel and any temporary groups. Remove outdated assumptions from previous events.",
+          "Have each person use their own approved account/device. Agree on a short real-voice check only when they are ready to hear it.",
+          "Tell the operator who is on duty, who is unavailable and which unresolved requests need follow-up.",
+          "At handover, pass on open tasks and outstanding alerts, end unattended lines and close groups that are no longer needed. Do not pass an account password to the next lead."
+        ],
+        "el": [
+          "Επιβεβαιώστε ενεργό κατάλογο, κάλυψη υπευθύνων, κανάλι ομάδας και προσωρινά γκρουπ. Μη μεταφέρετε αβασάνιστα ρυθμίσεις προηγούμενης εκδήλωσης.",
+          "Κάθε άτομο χρησιμοποιεί δικό του εγκεκριμένο λογαριασμό/συσκευή. Συμφωνήστε σύντομη δοκιμή πραγματικής φωνής μόνο όταν είναι έτοιμοι να την ακούσουν.",
+          "Ενημερώστε τον χειριστή ποιοι είναι σε υπηρεσία, ποιοι δεν είναι διαθέσιμοι και ποια εκκρεμή αιτήματα χρειάζονται συνέχεια.",
+          "Στην παράδοση μεταφέρετε ανοικτές εργασίες και ειδοποιήσεις, κλείστε αφύλακτες γραμμές και περιττά γκρουπ. Μη δίνετε τον κωδικό λογαριασμού στον επόμενο υπεύθυνο."
+        ]
+      },
+      "result": {
+        "en": "The next lead inherits a clear operational picture, not somebody else’s login.",
+        "el": "Ο επόμενος υπεύθυνος λαμβάνει σαφή εικόνα λειτουργίας και όχι ξένο λογαριασμό."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "operator-start",
+      "cat": "operator",
+      "title": {
+        "en": "Start an operator session",
+        "el": "Έναρξη συνεδρίας χειριστή"
+      },
+      "intro": {
+        "en": "Operators can use Windows, the Android Desk tools or the permitted web layout. Operational access is distinct from changing people and permissions.",
+        "el": "Οι χειριστές χρησιμοποιούν Windows, εργαλεία Desk στο Android ή επιτρεπόμενη διαδικτυακή διάταξη. Η λειτουργική πρόσβαση διαφέρει από αλλαγή ατόμων και δικαιωμάτων."
+      },
+      "steps": {
+        "en": [
+          "Sign in using your own assigned operator/admin profile and confirm the current role. Open Operations or UniAI Desk from the platform’s navigation.",
+          "Inspect connection/audio readiness, pending attempts, unsettled SOS, current roll calls and health notices before taking a shift.",
+          "Choose the intended input/output and listening volume. Selecting contacts or browsing the desk does not require opening your microphone.",
+          "Confirm who the other operators are and how claims and handover are coordinated. Never share one operator account between different people."
+        ],
+        "el": [
+          "Συνδεθείτε με το δικό σας προφίλ χειριστή/διαχειριστή και επιβεβαιώστε ρόλο. Ανοίξτε Λειτουργία ή UniAI Desk από το μενού της πλατφόρμας.",
+          "Ελέγξτε σύνδεση/ετοιμότητα ήχου, εκκρεμείς προσπάθειες, ανοικτά SOS, παρουσίες και υγεία πριν παραλάβετε.",
+          "Επιλέξτε σωστή είσοδο/έξοδο και ένταση. Η περιήγηση ή η επιλογή επαφής δεν απαιτεί άνοιγμα μικροφώνου.",
+          "Επιβεβαιώστε τους άλλους χειριστές και τη διαδικασία ανάληψης/παράδοσης. Διαφορετικά άτομα δεν μοιράζονται έναν λογαριασμό χειριστή."
+        ]
+      },
+      "result": {
+        "en": "The operator starts with current queues and clear ownership.",
+        "el": "Ο χειριστής ξεκινά με ενημερωμένες ουρές και σαφή ανάληψη ευθύνης."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "attempts",
+      "cat": "operator",
+      "title": {
+        "en": "Claim and handle attempts to reach an operator",
+        "el": "Ανάληψη προσπαθειών επικοινωνίας με χειριστή"
+      },
+      "intro": {
+        "en": "The shared attempts queue helps operators avoid duplicate callbacks.",
+        "el": "Η κοινή ουρά προσπαθειών βοηθά να μη γίνονται διπλές επανακλήσεις."
+      },
+      "steps": {
+        "en": [
+          "Open Attempts to reach an operator in Operations. Read who tried, when and whether another operator has claimed the attempt.",
+          "Use Claim before responding. If another operator already owns it, coordinate rather than claiming success for the same task.",
+          "Select the person and use the permitted talk or ringing callback path. A claim is workflow metadata, not permission to listen to their calls.",
+          "After the callback, review the claim and remaining queue state. Pass unresolved claimed work explicitly at shift handover."
+        ],
+        "el": [
+          "Ανοίξτε Προσπάθειες επικοινωνίας με χειριστή στη Λειτουργία. Δείτε άτομο, χρόνο και τυχόν ανάληψη από άλλον χειριστή.",
+          "Πατήστε Ανάληψη πριν απαντήσετε. Αν έχει ήδη αναληφθεί, συντονιστείτε αντί να θεωρήσετε την ίδια εργασία δική σας.",
+          "Επιλέξτε το άτομο και χρησιμοποιήστε επιτρεπόμενη ομιλία ή επανάκληση με κουδούνισμα. Η ανάληψη είναι πληροφορία εργασίας, όχι δικαίωμα ακρόασης κλήσεων.",
+          "Μετά την επανάκληση ελέγξτε την ανάληψη και την υπόλοιπη ουρά. Παραδώστε ρητά εκκρεμή αναληφθείσα εργασία."
+        ]
+      },
+      "result": {
+        "en": "Other operators can see who is responding and which work remains.",
+        "el": "Οι υπόλοιποι χειριστές βλέπουν ποιος απαντά και τι εκκρεμεί."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "operator-safety",
+      "cat": "operator",
+      "title": {
+        "en": "Handle SOS and roll calls",
+        "el": "Χειρισμός SOS και παρουσιών"
+      },
+      "intro": {
+        "en": "Operational acknowledgement is separate from the real-world response.",
+        "el": "Η λειτουργική επιβεβαίωση διαφέρει από την πραγματική ανταπόκριση."
+      },
+      "steps": {
+        "en": [
+          "For an SOS, inspect the alert, claim it when appropriate and coordinate under the organization’s procedure. Do not settle it merely to clear the screen.",
+          "After confirming the response, use Resolve/Settle and verify the alert’s state. Hand over any unsettled alerts.",
+          "To request a roll call, enter the request text and choose the intended audience. Send and watch individual replies.",
+          "Review missing people, resend where the UI permits and follow up with the team lead. Close the roll call when the task is complete.",
+          "A roll-call reply confirms the person’s explicit response; it does not prove physical location or inspect a microphone."
+        ],
+        "el": [
+          "Σε SOS εξετάστε την ειδοποίηση, αναλάβετε όπου χρειάζεται και συντονίστε σύμφωνα με τη διαδικασία της οργάνωσης. Μην το διευθετείτε απλώς για να καθαρίσει η οθόνη.",
+          "Αφού επιβεβαιώσετε την ανταπόκριση, επιλέξτε Διευθέτηση/Επίλυση και ελέγξτε κατάσταση. Παραδώστε ανοικτές ειδοποιήσεις.",
+          "Για παρουσίες γράψτε το αίτημα και επιλέξτε κοινό. Στείλτε και παρακολουθήστε ατομικές απαντήσεις.",
+          "Ελέγξτε όσους λείπουν, επαναστείλετε όπου επιτρέπεται και συνεννοηθείτε με υπεύθυνο ομάδας. Κλείστε το αίτημα όταν ολοκληρωθεί.",
+          "Η απάντηση παρουσίας επιβεβαιώνει ρητή ανταπόκριση. Δεν αποδεικνύει φυσική τοποθεσία και δεν ελέγχει μικρόφωνο."
+        ]
+      },
+      "result": {
+        "en": "Alerts and attendance requests have a visible, accountable lifecycle.",
+        "el": "Ειδοποιήσεις και παρουσίες έχουν ορατό κύκλο ζωής με σαφή ευθύνη."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "announcements",
+      "cat": "operator",
+      "title": {
+        "en": "Prepare and send announcements",
+        "el": "Προετοιμασία και αποστολή ανακοινώσεων"
+      },
+      "intro": {
+        "en": "Announcements use intentionally uploaded clips. Conversations and microphones are never recorded for this feature.",
+        "el": "Οι ανακοινώσεις χρησιμοποιούν κλιπ που ανεβαίνουν σκόπιμα. Δεν καταγράφονται συνομιλίες ή μικρόφωνα για αυτή τη λειτουργία."
+      },
+      "steps": {
+        "en": [
+          "Ask an administrator to upload an approved prepared clip under Administration → Clips if it is not already available.",
+          "Open Announcements, choose the intended clip and audience and review scheduling/urgency controls that your permissions expose.",
+          "Confirm the target before sending or scheduling. Review pending scheduled items and cancel an obsolete announcement with its visible control.",
+          "Recipients use the offered playback controls; browser playback may require an explicit listening-unlock gesture. Check receipt/availability rather than assuming every device played it.",
+          "Test clips and routing silently in automation. A real audible announcement check must be agreed with the people who will hear it."
+        ],
+        "el": [
+          "Ζητήστε από διαχειριστή να ανεβάσει εγκεκριμένο έτοιμο κλιπ στη Διαχείριση → Κλιπ αν δεν υπάρχει ήδη.",
+          "Ανοίξτε Ανακοινώσεις, επιλέξτε κλιπ και κοινό και εξετάστε προγραμματισμό/επείγον σύμφωνα με τα δικαιώματα.",
+          "Επιβεβαιώστε στόχο πριν αποστείλετε ή προγραμματίσετε. Ελέγξτε εκκρεμή προγραμματισμένα στοιχεία και ακυρώστε παλιά ανακοίνωση από τον έλεγχό της.",
+          "Οι παραλήπτες χρησιμοποιούν τους προσφερόμενους ελέγχους αναπαραγωγής. Ο περιηγητής μπορεί να χρειάζεται ρητή ενεργοποίηση ακρόασης. Ελέγξτε διαθεσιμότητα αντί να θεωρήσετε ότι κάθε συσκευή άκουσε.",
+          "Στον αυτοματισμό τα κλιπ και οι διαδρομές ελέγχονται αθόρυβα. Πραγματική ακουστή δοκιμή πρέπει να συμφωνηθεί με όσους θα την ακούσουν."
+        ]
+      },
+      "result": {
+        "en": "An announcement is addressed and controlled independently from private calls.",
+        "el": "Η ανακοίνωση απευθύνεται και ελέγχεται ανεξάρτητα από ιδιωτικές κλήσεις."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "moderation",
+      "cat": "operator",
+      "title": {
+        "en": "Silence, disconnect and request diagnostics",
+        "el": "Σίγαση, αποσύνδεση και αίτημα διαγνωστικών"
+      },
+      "intro": {
+        "en": "Moderation controls stop or limit a problem; they do not let an operator secretly listen or activate a remote microphone.",
+        "el": "Οι έλεγχοι περιορίζουν ή σταματούν ένα πρόβλημα. Δεν επιτρέπουν κρυφή ακρόαση ή απομακρυσμένη ενεργοποίηση μικροφώνου."
+      },
+      "steps": {
+        "en": [
+          "Select the relevant person and inspect the target before using Control or Details and controls.",
+          "Use Silence for an inappropriate/stuck transmission and choose the shown duration. It ends the current transmission and prevents talking for that interval.",
+          "Use Disconnect/Kick to close the target connection. This is different from revoking the registered device: a disconnected valid device may reconnect.",
+          "Request diagnostics if needed. The recipient decides whether to send the supported bundle or decline. Note platform limits rather than forcing unsupported capture.",
+          "Record the operational reason in the agreed incident process and review audit/history metadata where your role permits. For a lost device, ask an administrator to revoke it."
+        ],
+        "el": [
+          "Επιλέξτε το σχετικό άτομο και ελέγξτε στόχο πριν χρησιμοποιήσετε Έλεγχο ή Λεπτομέρειες και έλεγχοι.",
+          "Χρησιμοποιήστε Σίγαση για προβληματική/κολλημένη μετάδοση με την εμφανιζόμενη διάρκεια. Τερματίζει την τρέχουσα μετάδοση και εμποδίζει ομιλία για αυτό το διάστημα.",
+          "Η Αποσύνδεση κλείνει τη σύνδεση του στόχου. Διαφέρει από ανάκληση εγγεγραμμένης συσκευής: έγκυρη συσκευή μπορεί να επανασυνδεθεί.",
+          "Ζητήστε διαγνωστικά όταν χρειάζεται. Ο παραλήπτης επιλέγει αποστολή υποστηριζόμενου πακέτου ή άρνηση. Σεβαστείτε περιορισμούς πλατφόρμας.",
+          "Καταγράψτε τον λόγο στη συμφωνημένη διαδικασία συμβάντων και ελέγξτε μεταδεδομένα όπου επιτρέπεται. Για χαμένη συσκευή ζητήστε ανάκληση από διαχειριστή."
+        ]
+      },
+      "result": {
+        "en": "The targeted restriction is visible and limited to the intended action.",
+        "el": "Ο στοχευμένος περιορισμός είναι ορατός και αφορά τη συγκεκριμένη ενέργεια."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "history-health",
+      "cat": "operator",
+      "title": {
+        "en": "History, health and shift handover",
+        "el": "Ιστορικό, υγεία και παράδοση βάρδιας"
+      },
+      "intro": {
+        "en": "The app shows call metadata and service/device health. It does not expose recordings or private-call audio.",
+        "el": "Η εφαρμογή δείχνει μεταδεδομένα κλήσεων και υγεία υπηρεσίας/συσκευών. Δεν διαθέτει ηχογραφήσεις ή ήχο ιδιωτικών κλήσεων."
+      },
+      "steps": {
+        "en": [
+          "Open History for the history your role permits. Use person/type/time filters and pagination where present. Export CSV only to appropriate organizer-controlled storage.",
+          "Read Health warnings for connection, battery, audio-service, disk, backup age and other measured conditions. A missing measurement is not a successful check.",
+          "When a failure appears, record the time, affected person/device label and visible error. Separate a client permission/route issue from server audio unavailability.",
+          "At handover, review outstanding attempts, unsettled SOS, open roll calls, scheduled announcements and unresolved health warnings. End your own active lines before leaving."
+        ],
+        "el": [
+          "Ανοίξτε Ιστορικό σύμφωνα με τα δικαιώματά σας. Χρησιμοποιήστε φίλτρα ατόμου/τύπου/χρόνου και σελιδοποίηση όπου υπάρχουν. Αποθηκεύστε CSV μόνο σε κατάλληλο χώρο της οργάνωσης.",
+          "Διαβάστε προειδοποιήσεις Υγείας για σύνδεση, μπαταρία, υπηρεσία ήχου, δίσκο, ηλικία αντιγράφου και μετρημένες συνθήκες. Η απουσία μέτρησης δεν είναι επιτυχημένος έλεγχος.",
+          "Σε αποτυχία καταγράψτε ώρα, άτομο/ετικέτα συσκευής και σφάλμα. Ξεχωρίστε τοπική άδεια/διαδρομή από μη διαθέσιμη υπηρεσία ήχου διακομιστή.",
+          "Στην παράδοση εξετάστε εκκρεμείς προσπάθειες, SOS, παρουσίες, προγραμματισμένες ανακοινώσεις και προειδοποιήσεις. Κλείστε τις δικές σας ενεργές γραμμές πριν αποχωρήσετε."
+        ]
+      },
+      "result": {
+        "en": "The incoming operator sees the remaining work and known service limitations.",
+        "el": "Ο επόμενος χειριστής γνωρίζει τις εκκρεμότητες και τους γνωστούς περιορισμούς υπηρεσίας."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "admin-entry",
+      "cat": "admin",
+      "title": {
+        "en": "Enter administration with your own account",
+        "el": "Είσοδος στη διαχείριση με δικό σας λογαριασμό"
+      },
+      "intro": {
+        "en": "A verified approved administrator account authorizes administration through the current session. A name or an installed Desk executable does not grant the role.",
+        "el": "Ο επιβεβαιωμένος εγκεκριμένος λογαριασμός διαχειριστή εξουσιοδοτεί μέσω της τρέχουσας συνεδρίας. Το όνομα ή η εγκατάσταση Desk δεν παραχωρεί τον ρόλο."
+      },
+      "steps": {
+        "en": [
+          "Sign in using the administrator profile assigned to you. Check the displayed name and Administrator access level.",
+          "Open People & access for account/person/permission work. Open Administration for Devices, Events, Clips, Audit, Versions and Data.",
+          "An account-authenticated administrator should not need a repeated personal PIN for these routine actions. Legacy invitation-only sessions retain their personal PIN gate.",
+          "If you see a PIN screen unexpectedly, check whether this installation is using a legacy invitation instead of the verified account, and whether the session/connection is valid. Do not ask someone to send their password or PIN.",
+          "Never share the owner’s account. Assign a separate verified person account to each administrator and keep enough trusted administrator coverage to avoid lockout."
+        ],
+        "el": [
+          "Συνδεθείτε με το προφίλ διαχειριστή που σας έχει ανατεθεί. Ελέγξτε εμφανιζόμενο όνομα και επίπεδο Διαχειριστής.",
+          "Ανοίξτε Άτομα και πρόσβαση για λογαριασμούς, άτομα και δικαιώματα. Ανοίξτε Διαχείριση για Συσκευές, Εκδηλώσεις, Κλιπ, Έλεγχο, Εκδόσεις και Δεδομένα.",
+          "Ο διαχειριστής με σύνδεση λογαριασμού δεν χρειάζεται επαναλαμβανόμενο προσωπικό PIN για συνήθεις ενέργειες. Οι παλιές συνεδρίες μόνο με πρόσκληση διατηρούν PIN.",
+          "Αν εμφανιστεί απροσδόκητα PIN, ελέγξτε αν χρησιμοποιείται παλιά πρόσκληση αντί επιβεβαιωμένου λογαριασμού και αν ισχύει συνεδρία/σύνδεση. Μη ζητάτε αποστολή κωδικών ή PIN.",
+          "Μη μοιράζεστε τον λογαριασμό υπευθύνου. Κάθε διαχειριστής έχει χωριστό επιβεβαιωμένο λογαριασμό και πρέπει να υπάρχει επαρκής αξιόπιστη κάλυψη για αποφυγή αποκλεισμού."
+        ]
+      },
+      "result": {
+        "en": "Administration is tied to the current authenticated person and server-authorized role.",
+        "el": "Η διαχείριση συνδέεται με το τρέχον ταυτοποιημένο άτομο και τον εξουσιοδοτημένο ρόλο του."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "approve-request",
+      "cat": "admin",
+      "title": {
+        "en": "Approve a new account and its device",
+        "el": "Έγκριση νέου λογαριασμού και συσκευής"
+      },
+      "intro": {
+        "en": "Requests combines the verified account and requesting installation. Routine admission does not require a developer, database edit or chat-session approval.",
+        "el": "Τα Αιτήματα συνδυάζουν επιβεβαιωμένο λογαριασμό και εγκατάσταση. Η συνήθης έγκριση δεν απαιτεί προγραμματιστή, αλλαγή βάσης ή έγκριση μέσα από συνομιλία."
+      },
+      "steps": {
+        "en": [
+          "Open People & access → Requests. Refresh if needed; the unlocked queue also refreshes automatically. Identify the person’s account, device name/model and description.",
+          "Confirm identity through your organization’s process. Do not assign a profile solely because the public display name looks similar.",
+          "Choose the correct existing active person, or Create a new person and set name, access level and initial team. Review the existing profile’s role/team before admission.",
+          "Choose Approve account and device and then Sure?. The verified account is linked and the exact installation is approved as one transaction.",
+          "Have the person return to the app to complete sign-in. If the request expired, ask them to start sign-in again. For a full allowance, review existing devices/limits before retrying.",
+          "Use Reject request for a sign-in you cannot approve. Rejecting that request is different from disabling the whole registered account."
+        ],
+        "el": [
+          "Ανοίξτε Άτομα και πρόσβαση → Αιτήματα. Ανανεώστε αν χρειάζεται. Η ξεκλειδωμένη ουρά ανανεώνεται και αυτόματα. Εντοπίστε λογαριασμό, όνομα/μοντέλο και περιγραφή συσκευής.",
+          "Επιβεβαιώστε ταυτότητα σύμφωνα με τη διαδικασία της οργάνωσης. Μην αντιστοιχίζετε προφίλ μόνο επειδή μοιάζει το δημόσιο όνομα.",
+          "Επιλέξτε σωστό ενεργό υπάρχον άτομο ή Δημιουργία ατόμου και ορίστε όνομα, επίπεδο και αρχική ομάδα. Ελέγξτε ρόλο/ομάδα υπάρχοντος προφίλ πριν εγκρίνετε.",
+          "Επιλέξτε Έγκριση λογαριασμού και συσκευής και μετά επιβεβαίωση. Η σύνδεση λογαριασμού και η έγκριση της συγκεκριμένης εγκατάστασης γίνονται ως μία συναλλαγή.",
+          "Το άτομο επιστρέφει στην εφαρμογή για ολοκλήρωση. Αν έληξε το αίτημα, ξεκινά ξανά σύνδεση. Σε πλήρες όριο ελέγξτε συσκευές/όριο πριν επαναλάβετε.",
+          "Απορρίψτε αίτημα που δεν μπορείτε να εγκρίνετε. Η απόρριψη ενός αιτήματος διαφέρει από απενεργοποίηση ολόκληρου λογαριασμού."
+        ]
+      },
+      "result": {
+        "en": "The account/profile/device association is explicit. Failure does not leave a partly approved new profile/device.",
+        "el": "Η αντιστοίχιση λογαριασμού/προφίλ/συσκευής είναι ρητή. Η αποτυχία δεν αφήνει μερικώς εγκεκριμένο νέο προφίλ/συσκευή."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "people-profiles",
+      "cat": "admin",
+      "title": {
+        "en": "Pre-create people, edit details and disable access",
+        "el": "Προδημιουργία ατόμων, στοιχεία και απενεργοποίηση"
+      },
+      "intro": {
+        "en": "A person can exist before registering. The ordinary pre-created profile is the place to assign the later verified account.",
+        "el": "Ένα άτομο μπορεί να υπάρχει πριν εγγραφεί. Το κανονικό προδημιουργημένο προφίλ είναι ο στόχος της μεταγενέστερης αντιστοίχισης λογαριασμού."
+      },
+      "steps": {
+        "en": [
+          "Open People & access → People and teams → Add person. Enter the display name and optional call sign/title, choose access level and memberships, then Save and confirm.",
+          "Use the Person selector to edit an existing person. Profile name/call sign and role/title/memberships are separate save operations; verify the result after each change.",
+          "Use the Placeholder flag only for an intentional inactive/non-login roster placeholder. Convert it to an ordinary active person before assigning a verified account.",
+          "Use Disable for a departing or temporarily suspended person and Enable when access is legitimately restored. Confirm the current status rather than deleting history to hide a record.",
+          "For permanent anonymization/data erasure, use Administration → Data only under the organization’s approved process. This is a separate irreversible action."
+        ],
+        "el": [
+          "Ανοίξτε Άτομα και πρόσβαση → Άτομα και ομάδες → Προσθήκη ατόμου. Συμπληρώστε όνομα, προαιρετικό διακριτικό/τίτλο, ρόλο και συμμετοχές, αποθηκεύστε και επιβεβαιώστε.",
+          "Από την επιλογή Ατόμου επεξεργαστείτε υπάρχον προφίλ. Όνομα/διακριτικό και ρόλος/τίτλος/συμμετοχές αποθηκεύονται χωριστά. Ελέγξτε κάθε αλλαγή.",
+          "Η ένδειξη Placeholder αφορά σκόπιμη ανενεργή θέση καταλόγου χωρίς σύνδεση. Μετατρέψτε τη σε κανονικό ενεργό άτομο πριν αντιστοιχίσετε επιβεβαιωμένο λογαριασμό.",
+          "Χρησιμοποιήστε Απενεργοποίηση για αποχωρούντα ή προσωρινά αποκλεισμένο άτομο και Ενεργοποίηση όταν αποκαθίσταται νόμιμα η πρόσβαση. Ελέγξτε κατάσταση αντί να σβήνετε ιστορικό για να κρύψετε εγγραφή.",
+          "Η οριστική ανωνυμοποίηση/διαγραφή γίνεται από Διαχείριση → Δεδομένα μόνο βάσει εγκεκριμένης διαδικασίας. Είναι διαφορετική, μη αναστρέψιμη ενέργεια."
+        ]
+      },
+      "result": {
+        "en": "The roster can be prepared and maintained entirely through visible app controls.",
+        "el": "Ο κατάλογος προετοιμάζεται και συντηρείται από ορατούς ελέγχους της εφαρμογής."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "teams-roles",
+      "cat": "admin",
+      "title": {
+        "en": "Teams, co-leads, head and administrator coverage",
+        "el": "Ομάδες, συνυπεύθυνοι, επικεφαλής και διαχειριστές"
+      },
+      "intro": {
+        "en": "Team membership, team lead status, access level and organization-head designation are separate choices.",
+        "el": "Η συμμετοχή σε ομάδα, ο ομαδικός υπεύθυνος, το επίπεδο πρόσβασης και ο επικεφαλής οργάνωσης είναι διαφορετικές επιλογές."
+      },
+      "steps": {
+        "en": [
+          "Create a team with Add team, or expand an existing team and save its name. Assign people from their membership editor; a person can belong to multiple teams.",
+          "For a lead, choose the appropriate access level and mark the lead/co-lead checkbox for the intended team membership. Verify the resulting leadership group.",
+          "Designate organization head through the selected active person’s explicit control. This designation does not automatically change their access level.",
+          "To give administrative authority, assign Admin to the intended verified person and confirm. Verify their own sign-in and useful permissions before removing another administrator.",
+          "The server protects the last usable administrator. If a demotion/disable is refused, establish another trusted active administrator first; do not try to bypass the guard.",
+          "Archive a team when no longer used. In People and teams expand Archived teams, expand the intended team and choose Restore team to bring it back. Review memberships and policies after restoration."
+        ],
+        "el": [
+          "Δημιουργήστε ομάδα ή ανοίξτε υπάρχουσα και αποθηκεύστε όνομα. Αναθέστε άτομα από την επεξεργασία συμμετοχών. Ένα άτομο μπορεί να ανήκει σε πολλές ομάδες.",
+          "Για υπεύθυνο επιλέξτε κατάλληλο επίπεδο πρόσβασης και σημειώστε υπεύθυνο/συνυπεύθυνο στη σωστή συμμετοχή. Ελέγξτε το γκρουπ ηγεσίας.",
+          "Ορίστε επικεφαλής από τον ρητό έλεγχο ενεργού ατόμου. Ο ορισμός δεν αλλάζει αυτόματα το επίπεδο πρόσβασής του.",
+          "Για διαχειριστική εξουσία αναθέστε Admin στο σωστό επιβεβαιωμένο άτομο και επιβεβαιώστε. Ελέγξτε τη δική του σύνδεση και χρήσιμα δικαιώματα πριν αφαιρέσετε άλλον διαχειριστή.",
+          "Ο διακομιστής προστατεύει τον τελευταίο χρησιμοποιήσιμο διαχειριστή. Αν αρνηθεί υποβιβασμό/απενεργοποίηση, δημιουργήστε πρώτα άλλον αξιόπιστο ενεργό διαχειριστή. Μην παρακάμπτετε τον έλεγχο.",
+          "Αρχειοθετήστε ομάδα που δεν χρησιμοποιείται. Στα Άτομα και ομάδες ανοίξτε Αρχειοθετημένες ομάδες, τη σωστή ομάδα και Επαναφορά ομάδας. Ελέγξτε συμμετοχές και πολιτικές μετά την επαναφορά."
+        ]
+      },
+      "result": {
+        "en": "Team organization and administrator continuity stay explicit and recoverable through the app.",
+        "el": "Η οργάνωση και η συνέχεια διαχείρισης παραμένουν ρητές και ανακτήσιμες από την εφαρμογή."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "permissions",
+      "cat": "admin",
+      "title": {
+        "en": "Set team and individual permissions",
+        "el": "Ορισμός ομαδικών και ατομικών δικαιωμάτων"
+      },
+      "intro": {
+        "en": "The server makes the final access decision. A visible client button alone is not authority, and grouping people does not override a denial.",
+        "el": "Ο διακομιστής αποφασίζει τελικά την πρόσβαση. Ένα ορατό κουμπί δεν αποτελεί μόνο του εξουσιοδότηση και η ομαδοποίηση δεν παρακάμπτει άρνηση."
+      },
+      "steps": {
+        "en": [
+          "Open People & access → Roles and permissions. Choose the exact action you intend to change, such as messaging or a management capability.",
+          "Choose who the rule applies to: everyone, a role, team or individual. Select its permitted target scope: all, own teams, a person, team or group as offered for that action.",
+          "Choose Allow or Deny. If using a locked denial, understand that it is intended to remain effective against more permissive overrides.",
+          "Add the rule and confirm. Test the affected person’s actual permitted action and an unrelated person, not only the administrator’s view.",
+          "Review the displayed rule list. Remove an obsolete rule using its own confirmed delete control; avoid piling contradictory rules on top of a mistaken rule.",
+          "Some capabilities are administrator-only and cannot be delegated by merely adding an allow rule. Remote microphone activation, private-call monitoring and conversation recording are not available permissions."
+        ],
+        "el": [
+          "Ανοίξτε Άτομα και πρόσβαση → Ρόλοι και δικαιώματα. Επιλέξτε ακριβώς την ενέργεια που θέλετε να αλλάξετε, όπως μηνύματα ή διαχειριστική δυνατότητα.",
+          "Επιλέξτε σε ποιους εφαρμόζεται: όλους, ρόλο, ομάδα ή άτομο. Ορίστε επιτρεπόμενο στόχο: όλους, δικές του ομάδες, άτομο, ομάδα ή γκρουπ, όπως προσφέρει η ενέργεια.",
+          "Επιλέξτε Αποδοχή ή Άρνηση. Η κλειδωμένη άρνηση προορίζεται να παραμένει αποτελεσματική απέναντι σε πιο επιτρεπτικές εξαιρέσεις.",
+          "Προσθέστε και επιβεβαιώστε τον κανόνα. Δοκιμάστε την πραγματική ενέργεια του επηρεαζόμενου και ενός άσχετου ατόμου, όχι μόνο την οθόνη διαχειριστή.",
+          "Ελέγξτε τον κατάλογο κανόνων. Αφαιρέστε παλιό κανόνα από τη δική του επιβεβαιωμένη διαγραφή αντί να συσσωρεύετε αντιφατικές εξαιρέσεις.",
+          "Ορισμένες δυνατότητες είναι μόνο διαχειριστή και δεν εκχωρούνται απλώς με κανόνα αποδοχής. Απομακρυσμένο άνοιγμα μικροφώνου, ακρόαση ιδιωτικών κλήσεων και ηχογράφηση συνομιλιών δεν αποτελούν διαθέσιμα δικαιώματα."
+        ]
+      },
+      "result": {
+        "en": "The intended permission changes while unrelated access remains constrained by current rules.",
+        "el": "Αλλάζει το προβλεπόμενο δικαίωμα ενώ η υπόλοιπη πρόσβαση περιορίζεται από τους τρέχοντες κανόνες."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "defaults",
+      "cat": "admin",
+      "title": {
+        "en": "Set call modes, feature defaults and locks",
+        "el": "Προεπιλογές κλήσεων, λειτουργιών και κλειδώματα"
+      },
+      "intro": {
+        "en": "A feature switch and a call-mode setting are different controls. Defaults can be scoped to everyone, a role, team or person.",
+        "el": "Ο διακόπτης λειτουργίας και η ρύθμιση τρόπου κλήσης είναι διαφορετικοί έλεγχοι. Οι προεπιλογές έχουν πεδίο όλους, ρόλο, ομάδα ή άτομο."
+      },
+      "steps": {
+        "en": [
+          "Open People & access → Defaults and feature controls. Choose the target scope before editing.",
+          "For call mode, select calls from members or operations, then choose ringing or walkie. Apply Lock setting only if the recipient should not override it.",
+          "For a feature, choose the intended feature and enable/disable it for the selected scope. Features include group talk, broadcast, call mode, conferences and text messages.",
+          "Save and verify the affected account. A more specific applicable rule or locked setting can explain why a local preference appears unavailable.",
+          "Remove default restores inheritance; it is different from saving an explicit opposite value. Review the resulting rule list after cleanup."
+        ],
+        "el": [
+          "Ανοίξτε Άτομα και πρόσβαση → Προεπιλογές και έλεγχοι λειτουργιών. Επιλέξτε πρώτα πεδίο στόχου.",
+          "Για τρόπο κλήσης επιλέξτε προέλευση μέλη ή λειτουργία και έπειτα κουδούνισμα ή walkie. Κλειδώστε μόνο αν ο παραλήπτης δεν πρέπει να αλλάζει τη ρύθμιση.",
+          "Για λειτουργία επιλέξτε τη σωστή δυνατότητα και ενεργοποιήστε/απενεργοποιήστε στο πεδίο στόχου. Περιλαμβάνονται ομαδική ομιλία, εκπομπή, τρόπος κλήσης, συσκέψεις και μηνύματα.",
+          "Αποθηκεύστε και ελέγξτε τον επηρεαζόμενο λογαριασμό. Ειδικότερος κανόνας ή κλειδωμένη ρύθμιση μπορεί να εξηγεί γιατί μια προσωπική προτίμηση δεν είναι διαθέσιμη.",
+          "Η Αφαίρεση προεπιλογής επαναφέρει κληρονομικότητα και διαφέρει από ρητή αποθήκευση αντίθετης τιμής. Ελέγξτε τη λίστα μετά τον καθαρισμό."
+        ]
+      },
+      "result": {
+        "en": "The chosen scope receives the intended defaults without pretending a client can bypass the server.",
+        "el": "Το επιλεγμένο πεδίο λαμβάνει τις προβλεπόμενες προεπιλογές χωρίς παράκαμψη του διακομιστή."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "registrations",
+      "cat": "admin",
+      "title": {
+        "en": "Inspect registered accounts and sign-in methods",
+        "el": "Έλεγχος εγγεγραμμένων λογαριασμών και μεθόδων"
+      },
+      "intro": {
+        "en": "Registrations is the persistent account directory. Requests is the live admission queue; the two views serve different purposes.",
+        "el": "Οι Εγγραφές είναι ο μόνιμος κατάλογος λογαριασμών. Τα Αιτήματα είναι η ενεργή ουρά έγκρισης και εξυπηρετούν διαφορετικό σκοπό."
+      },
+      "steps": {
+        "en": [
+          "Open People & access → Registrations. Inspect requested name, verified email, UniAI username, connected Google/password methods, account state and assigned person.",
+          "For an unassigned verified account, choose the intended active person and approve through the available review control. Prefer Requests when admitting its current device at the same time.",
+          "If a profile is already claimed, do not choose a different public name as a workaround. Resolve the identity with the person and use the intended existing account.",
+          "Reject/disable an account only intentionally, after confirming identity and administrator continuity. This affects the account beyond one expired login request.",
+          "You can inspect method status and usernames, not passwords, Google credentials or session tokens. Never ask a user to send those values for matching."
+        ],
+        "el": [
+          "Ανοίξτε Άτομα και πρόσβαση → Εγγραφές. Δείτε ζητούμενο όνομα, επιβεβαιωμένο email, όνομα χρήστη UniAI, συνδεδεμένα Google/κωδικό, κατάσταση και αντιστοιχισμένο άτομο.",
+          "Σε μη αντιστοιχισμένο επιβεβαιωμένο λογαριασμό επιλέξτε σωστό ενεργό άτομο και εγκρίνετε. Προτιμήστε Αιτήματα όταν εγκρίνετε ταυτόχρονα την τρέχουσα συσκευή.",
+          "Αν το προφίλ έχει ήδη δεσμευτεί, μη χρησιμοποιείτε άλλο δημόσιο όνομα ως παράκαμψη. Διευκρινίστε την ταυτότητα και χρησιμοποιήστε τον σωστό υπάρχοντα λογαριασμό.",
+          "Απορρίψτε/απενεργοποιήστε λογαριασμό μόνο σκόπιμα, ελέγχοντας ταυτότητα και συνέχεια διαχείρισης. Αυτό επηρεάζει τον λογαριασμό πέρα από ένα ληγμένο αίτημα.",
+          "Βλέπετε κατάσταση μεθόδων και ονόματα χρήστη, όχι κωδικούς, διαπιστευτήρια Google ή διακριτικά συνεδρίας. Μη ζητάτε τέτοιες τιμές για αντιστοίχιση."
+        ]
+      },
+      "result": {
+        "en": "The administrator can identify which account belongs to which person without seeing their secrets.",
+        "el": "Ο διαχειριστής γνωρίζει ποιος λογαριασμός αντιστοιχεί σε ποιο άτομο χωρίς να βλέπει τα μυστικά του."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "device-administration",
+      "cat": "admin",
+      "title": {
+        "en": "Device allowances, approvals and revocation",
+        "el": "Όρια, εγκρίσεις και ανακλήσεις συσκευών"
+      },
+      "intro": {
+        "en": "Device allowance belongs to the person. It is not a limit on how many separate people can exist in the roster.",
+        "el": "Το όριο συσκευών αφορά το άτομο, όχι τον αριθμό διαφορετικών ατόμων του καταλόγου."
+      },
+      "steps": {
+        "en": [
+          "Open Administration → Devices. Choose Organization default or an individual person under Device allowances.",
+          "Set the maximum number, or let an individual inherit the default, then Save. A lower limit blocks extra registrations; existing devices are not silently deleted.",
+          "Review each device’s person, platform/model, label, description, approval, validity and last-seen information. The ordinary view hides expired/revoked history; enable Show expired and removed devices to inspect it.",
+          "Use Requests for a new account plus device, or the device’s Approve control for an existing pending installation. A verified approved administrator can self-approve their own fresh account-authenticated installation within their cap.",
+          "For a lost/replaced installation choose Revoke on the exact record and confirm. It loses access; Disconnect/Kick alone is not revocation.",
+          "Do not remove the owner’s only working administrator installation before another trusted administrator is usable. Check the person’s device list afterward to confirm slot usage."
+        ],
+        "el": [
+          "Ανοίξτε Διαχείριση → Συσκευές. Στα όρια επιλέξτε προεπιλογή οργάνωσης ή συγκεκριμένο άτομο.",
+          "Ορίστε μέγιστο αριθμό ή κληρονομικότητα για άτομο και αποθηκεύστε. Μικρότερο όριο εμποδίζει επιπλέον εγγραφές χωρίς να διαγράφει σιωπηρά υπάρχουσες.",
+          "Ελέγξτε άτομο, πλατφόρμα/μοντέλο, ετικέτα, περιγραφή, έγκριση, ισχύ και τελευταία εμφάνιση. Η κανονική προβολή κρύβει ληγμένες/ανακληθείσες. Ενεργοποιήστε την εμφάνισή τους για ιστορικό.",
+          "Χρησιμοποιήστε Αιτήματα για νέο λογαριασμό μαζί με συσκευή ή την Έγκριση υπάρχουσας εκκρεμούς εγκατάστασης. Ήδη εγκεκριμένος επιβεβαιωμένος διαχειριστής εγκρίνει τη δική του νέα εγκατάσταση εντός ορίου.",
+          "Για χαμένη/αντικατασταθείσα εγκατάσταση ανακαλέστε τη συγκεκριμένη εγγραφή και επιβεβαιώστε. Η απλή Αποσύνδεση δεν είναι ανάκληση.",
+          "Μην αφαιρείτε τη μοναδική λειτουργική εγκατάσταση διαχειριστή πριν είναι χρησιμοποιήσιμος άλλος αξιόπιστος διαχειριστής. Ελέγξτε έπειτα θέσεις συσκευών του ατόμου."
+        ]
+      },
+      "result": {
+        "en": "The person has the intended number of usable installations and old records remain understandable.",
+        "el": "Το άτομο έχει τον προβλεπόμενο αριθμό λειτουργικών εγκαταστάσεων και κατανοητό ιστορικό."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "roster-import",
+      "cat": "admin",
+      "title": {
+        "en": "Import a roster with preview and confirmation",
+        "el": "Εισαγωγή καταλόγου με προεπισκόπηση και επιβεβαίωση"
+      },
+      "intro": {
+        "en": "Import is a bulk administration task, not a way to infer account identity from names.",
+        "el": "Η εισαγωγή είναι μαζική διαχείριση και όχι μέθοδος ταυτοποίησης λογαριασμών από ονόματα."
+      },
+      "steps": {
+        "en": [
+          "Open People & access → Import organization roster and read the accepted format/example provided by that screen.",
+          "Choose the intended file. Review previewed names, teams, roles and mapping decisions. Resolve duplicates and ambiguous name matches explicitly.",
+          "Do not apply a preview just because the row count looks right. Check leadership assignments and placeholders separately.",
+          "Confirm Apply only after review. Verify representative people, team counts and permissions afterward.",
+          "Imported person records do not automatically prove ownership of future Google/email accounts. Each person still follows verified sign-in and administrator assignment."
+        ],
+        "el": [
+          "Ανοίξτε Άτομα και πρόσβαση → Εισαγωγή καταλόγου και διαβάστε τη μορφή/παράδειγμα της οθόνης.",
+          "Επιλέξτε το σωστό αρχείο και εξετάστε ονόματα, ομάδες, ρόλους και αντιστοιχίσεις στην προεπισκόπηση. Επιλύστε διπλότυπα και αμφίβολες ομοιότητες ονομάτων ρητά.",
+          "Μην εφαρμόζετε προεπισκόπηση μόνο επειδή ταιριάζει ο αριθμός γραμμών. Ελέγξτε ηγεσία και placeholders χωριστά.",
+          "Επιβεβαιώστε Εφαρμογή μόνο μετά τον έλεγχο. Επαληθεύστε αντιπροσωπευτικά άτομα, πλήθη ομάδων και δικαιώματα.",
+          "Οι εισαγόμενες εγγραφές ατόμων δεν αποδεικνύουν ιδιοκτησία μελλοντικών λογαριασμών Google/email. Παραμένει η επιβεβαιωμένη σύνδεση και αντιστοίχιση διαχειριστή."
+        ]
+      },
+      "result": {
+        "en": "The reviewed roster is applied without creating unverified login authority.",
+        "el": "Εφαρμόζεται ο ελεγμένος κατάλογος χωρίς μη επιβεβαιωμένη εξουσιοδότηση σύνδεσης."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "events",
+      "cat": "admin",
+      "title": {
+        "en": "Create, start and close an event",
+        "el": "Δημιουργία, έναρξη και λήξη εκδήλωσης"
+      },
+      "intro": {
+        "en": "Events organize a period of operation. The application can also be used regularly between events.",
+        "el": "Οι εκδηλώσεις οργανώνουν περίοδο λειτουργίας. Η εφαρμογή χρησιμοποιείται και τακτικά μεταξύ εκδηλώσεων."
+      },
+      "steps": {
+        "en": [
+          "Open Administration → Events. Enter a recognizable name and valid start/end date and time, then Create.",
+          "Review the draft before selecting Start. Starting an event changes device-validity behavior according to the displayed event policy.",
+          "During the event, keep role/team/permission changes deliberate and communicate them to the operator. Do not recreate the whole roster for every venue.",
+          "At closure, select End and confirm. Review temporary groups, scheduled announcements, outstanding alerts and device access separately; ending an event is not a substitute for their explicit cleanup."
+        ],
+        "el": [
+          "Ανοίξτε Διαχείριση → Εκδηλώσεις. Συμπληρώστε σαφές όνομα και έγκυρη αρχή/τέλος με ώρα και επιλέξτε Δημιουργία.",
+          "Ελέγξτε το προσχέδιο πριν την Έναρξη. Η έναρξη επηρεάζει την ισχύ συσκευών σύμφωνα με την εμφανιζόμενη πολιτική.",
+          "Κατά την εκδήλωση κάντε σκόπιμες αλλαγές ρόλων, ομάδων και δικαιωμάτων και ενημερώστε τον χειριστή. Μην ξαναδημιουργείτε όλο τον κατάλογο για κάθε χώρο.",
+          "Στο κλείσιμο επιλέξτε Τέλος και επιβεβαιώστε. Ελέγξτε χωριστά προσωρινά γκρουπ, προγραμματισμένες ανακοινώσεις, ειδοποιήσεις και πρόσβαση συσκευών. Η λήξη δεν υποκαθιστά αυτόν τον καθαρισμό."
+        ]
+      },
+      "result": {
+        "en": "The event moves through draft, live and ended states with explicit controls.",
+        "el": "Η εκδήλωση περνά από προσχέδιο σε ενεργή και ολοκληρωμένη με ρητούς ελέγχους."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "clips",
+      "cat": "admin",
+      "title": {
+        "en": "Upload and delete prepared announcement clips",
+        "el": "Ανέβασμα και διαγραφή έτοιμων κλιπ"
+      },
+      "intro": {
+        "en": "Only deliberately supplied announcement clips are stored. No conversation or microphone recording is part of this feature.",
+        "el": "Αποθηκεύονται μόνο κλιπ ανακοινώσεων που παρέχονται σκόπιμα. Δεν καταγράφονται συνομιλίες ή μικρόφωνα."
+      },
+      "steps": {
+        "en": [
+          "Open Administration → Clips and confirm that clip storage is enabled.",
+          "Enter a clear clip name, choose the prepared supported audio file and wait for the upload result. Respect the file types and size limit shown by the app.",
+          "Inspect the uploaded item before scheduling an announcement. Do not play a test through other people’s speakers without their agreement.",
+          "Delete an obsolete clip with its confirmed control. If the server reports it is in use, review the related announcements before trying again."
+        ],
+        "el": [
+          "Ανοίξτε Διαχείριση → Κλιπ και επιβεβαιώστε ότι λειτουργεί η αποθήκευση.",
+          "Συμπληρώστε σαφές όνομα, επιλέξτε έτοιμο υποστηριζόμενο αρχείο και περιμένετε αποτέλεσμα. Σεβαστείτε τύπους και όριο μεγέθους της εφαρμογής.",
+          "Ελέγξτε το στοιχείο πριν προγραμματίσετε ανακοίνωση. Μην παίζετε δοκιμή από ηχεία άλλων χωρίς συμφωνία.",
+          "Διαγράψτε παλιό κλιπ με επιβεβαίωση. Αν αναφέρεται ότι χρησιμοποιείται, εξετάστε τις σχετικές ανακοινώσεις πριν επαναλάβετε."
+        ]
+      },
+      "result": {
+        "en": "An approved prepared clip is available for announcements or is explicitly removed.",
+        "el": "Το εγκεκριμένο έτοιμο κλιπ είναι διαθέσιμο για ανακοινώσεις ή αφαιρείται ρητά."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "audit-data",
+      "cat": "admin",
+      "title": {
+        "en": "Audit, exports, retention and erasure",
+        "el": "Έλεγχος, εξαγωγές, διατήρηση και διαγραφή"
+      },
+      "intro": {
+        "en": "Administrative records are sensitive operational information. The app provides controls; the organizer decides the authorized handling process.",
+        "el": "Οι διαχειριστικές εγγραφές είναι ευαίσθητες λειτουργικές πληροφορίες. Η εφαρμογή παρέχει ελέγχους και η οργάνωση ορίζει την εξουσιοδοτημένη διαδικασία."
+      },
+      "steps": {
+        "en": [
+          "Open Administration → Audit to review who performed an action and when. Filter by action, actor and time, load older results as needed and export the relevant CSV.",
+          "Open Administration → Data to read the current retention information. Delete older data now runs the configured cleanup; review its reported counts.",
+          "For a person-data request select the correct person and Show what is held. Inspect the export before saving or sharing it through an approved channel.",
+          "Erase this person anonymizes/removes the relevant records and devices. Confirm the target and your organizational authorization before the second confirmation; this is not a reversible disable switch.",
+          "Never publish audit exports, live roster data, personal account details or internal diagnostic bundles in the public documentation repository."
+        ],
+        "el": [
+          "Στη Διαχείριση → Έλεγχος εξετάστε ποιος έκανε τι και πότε. Φιλτράρετε ενέργεια, άτομο και χρόνο, φορτώστε παλαιότερα και εξαγάγετε σχετικό CSV.",
+          "Στη Διαχείριση → Δεδομένα διαβάστε την τρέχουσα διατήρηση. Η Διαγραφή παλαιότερων δεδομένων εκτελεί τον ρυθμισμένο καθαρισμό. Ελέγξτε τα αναφερόμενα πλήθη.",
+          "Για αίτημα δεδομένων επιλέξτε το σωστό άτομο και εμφάνιση όσων διατηρούνται. Εξετάστε την εξαγωγή πριν την αποθήκευση ή κοινοποίηση μέσω εγκεκριμένου καναλιού.",
+          "Η Διαγραφή ατόμου ανωνυμοποιεί/αφαιρεί σχετικές εγγραφές και συσκευές. Επιβεβαιώστε στόχο και οργανωτική εξουσιοδότηση πριν τη δεύτερη επιβεβαίωση. Δεν είναι αναστρέψιμη απενεργοποίηση.",
+          "Μη δημοσιεύετε εξαγωγές ελέγχου, ζωντανό κατάλογο, στοιχεία προσωπικών λογαριασμών ή εσωτερικά διαγνωστικά στο δημόσιο αποθετήριο οδηγιών."
+        ]
+      },
+      "result": {
+        "en": "The administrator can inspect and process the intended records while preserving the distinction between disable and irreversible erasure.",
+        "el": "Ο διαχειριστής χειρίζεται τις σωστές εγγραφές διακρίνοντας απενεργοποίηση και μη αναστρέψιμη διαγραφή."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "versions",
+      "cat": "admin",
+      "title": {
+        "en": "Inspect versions and enforce a minimum carefully",
+        "el": "Έλεγχος εκδόσεων και ελάχιστης απαίτησης"
+      },
+      "intro": {
+        "en": "Installed versions and minimum-version policy are separate from downloading an update.",
+        "el": "Η εγκατεστημένη έκδοση και η πολιτική ελάχιστης έκδοσης διαφέρουν από τη λήψη ενημέρωσης."
+      },
+      "steps": {
+        "en": [
+          "Open Administration → Versions to inspect version groups and devices behind the published/current requirement.",
+          "Before raising the minimum, ensure the correct installers are available and staff have an installation plan.",
+          "Enter the intended minimum and use Check/preview to inspect how many devices would be refused. Review the result before the confirmed Set action.",
+          "A new minimum affects subsequent connections according to the displayed policy; do not use it as an emergency microphone stop.",
+          "Windows and APK updates are manual installations from the official page. An in-app version listing is not an automatic updater."
+        ],
+        "el": [
+          "Ανοίξτε Διαχείριση → Εκδόσεις για ομάδες εκδόσεων και συσκευές που υπολείπονται.",
+          "Πριν αυξήσετε ελάχιστη έκδοση βεβαιωθείτε ότι υπάρχουν τα σωστά αρχεία και σχέδιο εγκατάστασης για το προσωπικό.",
+          "Συμπληρώστε την απαίτηση και χρησιμοποιήστε Έλεγχο/προεπισκόπηση για τον αριθμό συσκευών που θα απορρίπτονται. Ελέγξτε πριν την επιβεβαιωμένη εφαρμογή.",
+          "Η ελάχιστη έκδοση επηρεάζει επόμενες συνδέσεις σύμφωνα με την πολιτική. Δεν είναι διακόπτης επείγουσας σίγασης.",
+          "Οι ενημερώσεις Windows και APK εγκαθίστανται χειροκίνητα από την επίσημη σελίδα. Ο κατάλογος εκδόσεων δεν είναι αυτόματος updater."
+        ]
+      },
+      "result": {
+        "en": "Version enforcement is deliberate and preceded by a usable update path.",
+        "el": "Η επιβολή έκδοσης είναι σκόπιμη και προηγείται διαθέσιμη διαδρομή ενημέρωσης."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "owner-continuity",
+      "cat": "owner",
+      "title": {
+        "en": "Keep ownership independent of a chat session",
+        "el": "Ανεξάρτητη ιδιοκτησία και συνέχεια λειτουργίας"
+      },
+      "intro": {
+        "en": "Daily admission and app administration must be possible with the organization’s own accounts and documentation.",
+        "el": "Η καθημερινή έγκριση και διαχείριση πρέπει να γίνονται με λογαριασμούς και τεκμηρίωση της ίδιας της οργάνωσης."
+      },
+      "steps": {
+        "en": [
+          "Maintain separate named administrator accounts. Verify a second trusted administrator’s own login, device and useful access before removing the current administrator.",
+          "Keep an owner-controlled inventory of hosting, domain/DNS, Google OAuth project, mail sender, Android signing key, repository and recovery contacts. Store secrets in an appropriate password manager, never in the public manuals.",
+          "The public repository contains sanitized guides, links and documentation source. It is not a backup of private credentials or the live database.",
+          "Keep the Android signing key and password in two secure offline owner-controlled copies. Losing the signing identity can prevent normal APK updates.",
+          "Use the private operational handover for server paths, deployment and recovery responsibilities. Public app manuals explain actions without granting infrastructure access."
+        ],
+        "el": [
+          "Διατηρείτε χωριστούς ονομαστικούς λογαριασμούς διαχειριστών. Επαληθεύστε δική του σύνδεση, συσκευή και πρόσβαση δεύτερου αξιόπιστου διαχειριστή πριν αφαιρέσετε τον τρέχοντα.",
+          "Κρατήστε κατάλογο φιλοξενίας, domain/DNS, Google OAuth project, αποστολέα email, κλειδιού Android, αποθετηρίου και επαφών ανάκτησης υπό τον έλεγχο υπευθύνου. Τα μυστικά φυλάσσονται σε κατάλληλο διαχειριστή κωδικών, όχι στους δημόσιους οδηγούς.",
+          "Το δημόσιο αποθετήριο περιέχει καθαρισμένους οδηγούς, συνδέσμους και πηγαίο υλικό τεκμηρίωσης. Δεν είναι αντίγραφο διαπιστευτηρίων ή ζωντανής βάσης.",
+          "Κρατήστε κλειδί υπογραφής Android και κωδικό σε δύο ασφαλή offline αντίγραφα. Απώλεια ταυτότητας υπογραφής μπορεί να εμποδίσει κανονικές ενημερώσεις APK.",
+          "Χρησιμοποιήστε την ιδιωτική παράδοση λειτουργίας για διαδρομές, εγκαταστάσεις και ανάκτηση. Οι δημόσιοι οδηγοί εξηγούν ενέργειες χωρίς να παρέχουν πρόσβαση υποδομής."
+        ]
+      },
+      "result": {
+        "en": "Another authorized person can continue operations using owned accounts and current records, without needing the original assistant session.",
+        "el": "Άλλο εξουσιοδοτημένο άτομο συνεχίζει με ελεγχόμενους λογαριασμούς και ενημερωμένα αρχεία χωρίς την αρχική συνομιλία βοηθού."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "owner-release",
+      "cat": "owner",
+      "title": {
+        "en": "Release, update and rollback responsibilities",
+        "el": "Ευθύνες έκδοσης, ενημέρωσης και επαναφοράς"
+      },
+      "intro": {
+        "en": "Application rollout and data migration are controlled operational changes, not routine member tasks.",
+        "el": "Η διανομή εφαρμογής και η μεταφορά δεδομένων είναι ελεγχόμενες αλλαγές λειτουργίας, όχι καθημερινές εργασίες μέλους."
+      },
+      "steps": {
+        "en": [
+          "Use the current download/setup page as the single link shared with staff. Publish tested versioned APK/Windows artifacts, hashes and matching manuals together.",
+          "Keep the previous release and a checked database snapshot before changes. A database with a newer schema may not be accepted by an older server image.",
+          "Do not restore an old snapshot over new registrations or permission changes without a controlled recovery decision. Prefer a forward correction after live writes.",
+          "Plan a quiet change window and confirm there are no active calls before restarting the dispatch service. Keep the spare’s image/configuration compatible and its services stopped unless an actual failover is authorized.",
+          "After release verify public downloads, actual installed version, sign-in, approval and a planned device UAT. Publication does not by itself prove microphone/headset or venue-network behavior."
+        ],
+        "el": [
+          "Χρησιμοποιήστε την τρέχουσα σελίδα λήψης/εγκατάστασης ως κοινό σύνδεσμο προσωπικού. Δημοσιεύστε ελεγμένα APK/Windows, hashes και αντίστοιχους οδηγούς μαζί.",
+          "Κρατήστε προηγούμενη έκδοση και ελεγμένο στιγμιότυπο βάσης πριν τις αλλαγές. Νεότερο σχήμα βάσης μπορεί να μη γίνεται δεκτό από παλιό διακομιστή.",
+          "Μην επαναφέρετε παλιό στιγμιότυπο πάνω από νέες εγγραφές ή δικαιώματα χωρίς ελεγχόμενη απόφαση ανάκτησης. Προτιμάται διορθωτική αναβάθμιση μετά από ζωντανές εγγραφές.",
+          "Προγραμματίστε ήρεμο παράθυρο αλλαγής και επιβεβαιώστε μηδενικές ενεργές κλήσεις πριν επανεκκίνηση dispatch. Ο εφεδρικός διατηρεί συμβατή εικόνα/ρυθμίσεις και σταματημένες υπηρεσίες εκτός εξουσιοδοτημένης μετάπτωσης.",
+          "Μετά την έκδοση ελέγξτε δημόσια αρχεία, εγκατεστημένη έκδοση, σύνδεση, έγκριση και συμφωνημένο UAT συσκευών. Η δημοσίευση δεν αποδεικνύει από μόνη της μικρόφωνο, ακουστικά ή δίκτυο χώρου."
+        ]
+      },
+      "result": {
+        "en": "Release handover includes a known version and a realistic recovery plan.",
+        "el": "Η παράδοση έκδοσης περιλαμβάνει γνωστή έκδοση και ρεαλιστικό σχέδιο ανάκτησης."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "owner-backup",
+      "cat": "owner",
+      "title": {
+        "en": "Backup, recovery and incident ownership",
+        "el": "Αντίγραφα, ανάκτηση και ευθύνη συμβάντων"
+      },
+      "intro": {
+        "en": "A working cold spare is not the same as an independent backup against loss of the same hosting account.",
+        "el": "Ένας λειτουργικός εφεδρικός διακομιστής δεν ισοδυναμεί με ανεξάρτητο αντίγραφο έναντι απώλειας του ίδιου λογαριασμού φιλοξενίας."
+      },
+      "steps": {
+        "en": [
+          "Assign people responsible for service health, account admission, incident response and data handling. Record how staff reach them outside the walkie service during an outage.",
+          "Check backup age and service health in the app, then use the private infrastructure runbook for actual backup/recovery verification.",
+          "Arrange an independent encrypted off-box backup destination and a clean-environment recovery drill, including intentionally uploaded announcement clips. Do not mark this done from a successful replica check alone.",
+          "During an incident record the time, visible symptoms, affected platforms and changes made. Keep credential material out of tickets and public repository issues.",
+          "After recovery verify real staff access and planned voice routes, then review what changed and update the handover. Monitoring delivery to real responders must be verified separately."
+        ],
+        "el": [
+          "Ορίστε υπευθύνους υγείας υπηρεσίας, εγκρίσεων, συμβάντων και δεδομένων. Καταγράψτε πώς επικοινωνεί το προσωπικό μαζί τους εκτός walkie σε διακοπή.",
+          "Ελέγξτε ηλικία αντιγράφου και υγεία στην εφαρμογή και ακολουθήστε το ιδιωτικό runbook για πραγματική επαλήθευση αντιγράφων/ανάκτησης.",
+          "Οργανώστε ανεξάρτητο κρυπτογραφημένο off-box αντίγραφο και δοκιμή ανάκτησης σε καθαρό περιβάλλον, μαζί με τα σκόπιμα κλιπ. Μην το θεωρείτε ολοκληρωμένο από έναν έλεγχο αντιγράφου εφεδρικού.",
+          "Σε συμβάν καταγράψτε ώρα, συμπτώματα, πλατφόρμες και αλλαγές. Μην βάζετε διαπιστευτήρια σε αναφορές ή δημόσια issues.",
+          "Μετά την ανάκτηση ελέγξτε πραγματική πρόσβαση και συμφωνημένες φωνητικές διαδρομές, εξετάστε αλλαγές και ενημερώστε παράδοση. Η παράδοση ειδοποιήσεων σε πραγματικούς ανταποκριτές ελέγχεται χωριστά."
+        ]
+      },
+      "result": {
+        "en": "The organization knows who acts and what evidence constitutes successful recovery.",
+        "el": "Η οργάνωση γνωρίζει ποιος ενεργεί και τι αποδεικνύει επιτυχημένη ανάκτηση."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    },
+    {
+      "id": "owner-acceptance",
+      "cat": "owner",
+      "title": {
+        "en": "Acceptance checklist and known limits",
+        "el": "Έλεγχος αποδοχής και γνωστοί περιορισμοί"
+      },
+      "intro": {
+        "en": "Automated reachability and synthetic media checks reduce defects; they do not certify every physical device or operational scenario.",
+        "el": "Οι αυτοματοποιημένοι έλεγχοι πρόσβασης και συνθετικού ήχου μειώνουν σφάλματα, αλλά δεν πιστοποιούν κάθε συσκευή ή λειτουργικό σενάριο."
+      },
+      "steps": {
+        "en": [
+          "Confirm installation, new account review, profile assignment, device cap, role/team change, scoped denial, message, direct/ringing call and accepted conference with the intended roles.",
+          "Arrange real speech both directions among Android, Windows and Apple browser devices. Check wired/Bluetooth routes, physical mute, interruption, reconnect and poor-network transitions.",
+          "Check Android screen-off/battery behavior and actual Safari/Home Screen permissions. Browser duty intentionally stops on hiding/locking; native Apple background Push to Talk is not implemented.",
+          "Run real usability checks with scrolling, large text, screen readers and ordinary staff. A stable emulator viewport is not a live font/density/rotation certification.",
+          "Keep deferred field work visible: the large multi-phone exercise, long field soak, venue coverage/dress rehearsal and sustained production-equivalent media benchmark need separate acceptance.",
+          "Current non-features include automatic desktop updating, built-in UniAI OTP/TOTP, Windows code signing and a guaranteed independent recovery destination. The headset hardware-button feature was deferred. Do not describe them as delivered."
+        ],
+        "el": [
+          "Επιβεβαιώστε εγκατάσταση, νέο λογαριασμό, αντιστοίχιση, όριο συσκευών, ρόλο/ομάδα, στοχευμένη άρνηση, μήνυμα, άμεση/κουδουνιστή κλήση και αποδεκτή σύσκεψη με τους σωστούς ρόλους.",
+          "Συμφωνήστε πραγματική φωνή και προς τις δύο κατευθύνσεις μεταξύ Android, Windows και Apple περιηγητή. Ελέγξτε ακουστικά, φυσική σίγαση, διακοπές, επανασύνδεση και μετάβαση σε κακό δίκτυο.",
+          "Ελέγξτε σβηστή οθόνη/μπαταρία Android και πραγματικές άδειες Safari/οθόνης αφετηρίας. Η υπηρεσία περιηγητή σταματά σκόπιμα με απόκρυψη/κλείδωμα. Δεν υλοποιείται εγγενές Apple background Push to Talk.",
+          "Δοκιμάστε πραγματική χρηστικότητα με κύλιση, μεγάλο κείμενο, αναγνώστες οθόνης και συνηθισμένο προσωπικό. Η σταθερή προσομοιωμένη διάσταση δεν πιστοποιεί ζωντανή αλλαγή γραμματοσειράς/πυκνότητας/περιστροφής.",
+          "Διατηρήστε ορατές τις αναβληθείσες δοκιμές: πολλά πραγματικά τηλέφωνα, πολύωρη χρήση πεδίου, κάλυψη/πρόβα χώρου και συνεχές φορτίο πραγματικού ήχου απαιτούν ξεχωριστή αποδοχή.",
+          "Δεν παραδίδονται ακόμη αυτόματη ενημέρωση desktop, ενσωματωμένο UniAI OTP/TOTP, υπογραφή Windows και εγγυημένος ανεξάρτητος προορισμός ανάκτησης. Το πλήκτρο ακουστικών έχει αναβληθεί. Μην τα παρουσιάζετε ως έτοιμα."
+        ]
+      },
+      "result": {
+        "en": "The handover distinguishes tested software actions, required hardware checks and undelivered features.",
+        "el": "Η παράδοση διακρίνει ελεγμένες ενέργειες λογισμικού, απαιτούμενους ελέγχους υλικού και μη παραδοθείσες λειτουργίες."
+      },
+      "note": {
+        "en": "",
+        "el": ""
+      }
+    }
+  ]
+}
