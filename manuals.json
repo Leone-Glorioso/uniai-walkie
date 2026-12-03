@@ -1,5 +1,5 @@
 {
-  "version": "0.4.8",
+  "version": "0.4.9",
   "edition": "2026-12-03",
   "origin": "https://app.cineq-walkie-a.duckdns.org",
   "roles": {
@@ -304,14 +304,14 @@
       },
       "steps": {
         "en": [
-          "Use Radio/Home for contact selection and talk controls. People opens the full permitted directory; My teams shows your teammates, while Favourites shows pinned contacts or groups.",
+          "Use Radio/Home for contact selection and talk controls. My teams includes your departments and Leadership when you are a lead/co-lead, organization head or appointed Makeathon Director. Administrators instead see All teams, with every active department and Leadership as direct targets. Selection never starts transmission.",
           "Teams groups people by team; Groups holds leadership and custom groups. Inbox, History and the operational panels show their respective messages and activity where supported.",
           "Use Settings for appearance, audio-related preferences, privacy and account/device shortcuts. My account separates Profile, My devices and Sign-in & security.",
           "Administrators use People & access for Requests, People and teams, Roles and permissions, Registrations and roster import. Administration contains Devices, Events, Clips, Audit, Versions and Data.",
           "If a list is long, scroll within its content panel. Search or filter People rather than scrolling the Radio preview. Selecting a person alone never starts transmission."
         ],
         "el": [
-          "Χρησιμοποιήστε Radio/Αρχική για επιλογή επαφής και ομιλία. Τα Άτομα ανοίγουν ολόκληρο τον επιτρεπόμενο κατάλογο. Οι ομάδες μου εμφανίζουν συμπαίκτες και τα Αγαπημένα καρφιτσωμένες επαφές ή ομάδες.",
+          "Στο Radio/Αρχική επιλέγετε επαφή και ομιλία. Οι ομάδες μου περιλαμβάνουν τα τμήματά σας και την Ηγεσία όταν είστε υπεύθυνος/συνυπεύθυνος, κεφαλή ή ορισμένος διευθυντής Makeathon. Οι διαχειριστές βλέπουν Όλες οι ομάδες, με κάθε ενεργό τμήμα και την Ηγεσία ως στόχους. Η επιλογή δεν ξεκινά μετάδοση.",
           "Οι Ομάδες οργανώνουν τα άτομα ανά τμήμα και τα Γκρουπ περιλαμβάνουν την ηγεσία και προσαρμοσμένες ομάδες. Εισερχόμενα, Ιστορικό και λειτουργικά πλαίσια εμφανίζουν τα αντίστοιχα μηνύματα και δραστηριότητα όπου υποστηρίζονται.",
           "Στις Ρυθμίσεις βρίσκονται εμφάνιση, προτιμήσεις ήχου, απόρρητο και συντομεύσεις λογαριασμού/συσκευών. Ο λογαριασμός μου χωρίζεται σε Προφίλ, Οι συσκευές μου και Σύνδεση και ασφάλεια.",
           "Οι διαχειριστές χρησιμοποιούν Άτομα και πρόσβαση για Αιτήματα, Άτομα και ομάδες, Ρόλους και δικαιώματα, Εγγραφές και εισαγωγή καταλόγου. Η Διαχείριση περιλαμβάνει Συσκευές, Εκδηλώσεις, Κλιπ, Έλεγχο, Εκδόσεις και Δεδομένα.",
@@ -767,19 +767,19 @@
         "el": "Ηγεσία και ομάδες εργασίας"
       },
       "intro": {
-        "en": "The leadership group follows the organization head and active team leads. Custom groups serve a different, explicit purpose.",
-        "el": "Το γκρουπ ηγεσίας ακολουθεί τον επικεφαλής και τους ενεργούς υπευθύνους ομάδων. Τα προσαρμοσμένα γκρουπ έχουν διαφορετικό, συγκεκριμένο σκοπό."
+        "en": "Leadership contains the designated organization head, active department leads/co-leads and the explicitly appointed Makeathon Director, without duplicates. Membership does not grant administrator access.",
+        "el": "Η Ηγεσία περιλαμβάνει την ορισμένη κεφαλή, ενεργούς υπευθύνους/συνυπευθύνους τμημάτων και τον ρητά ορισμένο διευθυντή Makeathon, χωρίς διπλοεγγραφές. Η συμμετοχή δεν δίνει δικαιώματα διαχειριστή."
       },
       "steps": {
         "en": [
-          "Open Groups and inspect the leadership group membership. If a lead is missing, have an administrator check active team/co-lead assignments and organization-head designation.",
+          "Open Radio → My teams: a department lead sees their department and Leadership. A head/director with no department membership sees Leadership only. Open Groups for the full leadership membership; administrators can address it from All teams without being added as members. Explicit permission denials still apply.",
           "To create an allowed working group, choose Create group, give it a recognizable name and select its members. Choose persistent or temporary and, when needed, an expiry.",
           "Choose the group’s talk mode deliberately: walkie for the permitted direct group path or conference for accepted multi-person participation.",
           "Edit a group you own or manage to change its name, members, talk mode or owner using the displayed controls. A leadership group is derived from assignments rather than an arbitrary duplicate roster.",
           "Close a temporary group when the task ends. Confirm closure and remove obsolete pins. Group membership does not override communication or conference limits."
         ],
         "el": [
-          "Ανοίξτε Γκρουπ και ελέγξτε την ηγεσία. Αν λείπει υπεύθυνος, ζητήστε έλεγχο ενεργής ομάδας/συνυπευθύνων και ορισμού επικεφαλής.",
+          "Ανοίξτε Radio → Οι ομάδες μου: ο υπεύθυνος βλέπει το τμήμα του και την Ηγεσία. Κεφαλή/διευθυντής χωρίς συμμετοχή σε τμήμα βλέπει μόνο Ηγεσία. Στα Γκρουπ φαίνεται η πλήρης σύνθεση. Ο διαχειριστής επικοινωνεί από Όλες οι ομάδες χωρίς να προστίθεται ως μέλος. Ισχύουν οι ρητές αρνήσεις δικαιωμάτων.",
           "Για επιτρεπόμενη ομάδα εργασίας επιλέξτε Δημιουργία γκρουπ, δώστε σαφές όνομα και επιλέξτε μέλη. Ορίστε μόνιμο ή προσωρινό και λήξη όπου χρειάζεται.",
           "Επιλέξτε σκόπιμα τρόπο επικοινωνίας: walkie για επιτρεπόμενη άμεση διαδρομή ομάδας ή σύσκεψη για πολλαπλή συμμετοχή με αποδοχή.",
           "Επεξεργαστείτε γκρουπ που σας ανήκει ή διαχειρίζεστε για όνομα, μέλη, τρόπο ή ιδιοκτήτη. Η ηγεσία προκύπτει από αναθέσεις και δεν είναι αυθαίρετο αντίγραφο καταλόγου.",
@@ -1164,7 +1164,7 @@
         "en": [
           "Create a team with Add team, or expand an existing team and save its name. Assign people from their membership editor; a person can belong to multiple teams.",
           "For a lead, choose the appropriate access level and mark the lead/co-lead checkbox for the intended team membership. Verify the resulting leadership group.",
-          "Designate organization head through the selected active person’s explicit control. This designation does not automatically change their access level.",
+          "Designate the organization head through the selected active person’s explicit control. Use Set as Makeathon Director on the intended person to assign that leadership position; Remove Makeathon Director assignment clears it, and assigning another person replaces it. These appointments do not change access level or department memberships. A matching title alone does not appoint anyone.",
           "To give administrative authority, assign Admin to the intended verified person and confirm. Verify their own sign-in and useful permissions before removing another administrator.",
           "The server protects the last usable administrator. If a demotion/disable is refused, establish another trusted active administrator first; do not try to bypass the guard.",
           "Archive a team when no longer used. In People and teams expand Archived teams, expand the intended team and choose Restore team to bring it back. Review memberships and policies after restoration."
@@ -1172,7 +1172,7 @@
         "el": [
           "Δημιουργήστε ομάδα ή ανοίξτε υπάρχουσα και αποθηκεύστε όνομα. Αναθέστε άτομα από την επεξεργασία συμμετοχών. Ένα άτομο μπορεί να ανήκει σε πολλές ομάδες.",
           "Για υπεύθυνο επιλέξτε κατάλληλο επίπεδο πρόσβασης και σημειώστε υπεύθυνο/συνυπεύθυνο στη σωστή συμμετοχή. Ελέγξτε το γκρουπ ηγεσίας.",
-          "Ορίστε επικεφαλής από τον ρητό έλεγχο ενεργού ατόμου. Ο ορισμός δεν αλλάζει αυτόματα το επίπεδο πρόσβασής του.",
+          "Ορίστε κεφαλή μέσω του επιλεγμένου ενεργού ατόμου. Με Ορισμός ως διευθυντή Makeathon αναθέτετε τη θέση, με Αφαίρεση ορισμού διευθυντή Makeathon την αφαιρείτε και με ορισμό άλλου ατόμου την αντικαθιστάτε. Οι θέσεις δεν αλλάζουν επίπεδο πρόσβασης ή συμμετοχές τμημάτων. Ένας ίδιος τίτλος μόνος του δεν αποτελεί ορισμό.",
           "Για διαχειριστική εξουσία αναθέστε Admin στο σωστό επιβεβαιωμένο άτομο και επιβεβαιώστε. Ελέγξτε τη δική του σύνδεση και χρήσιμα δικαιώματα πριν αφαιρέσετε άλλον διαχειριστή.",
           "Ο διακομιστής προστατεύει τον τελευταίο χρησιμοποιήσιμο διαχειριστή. Αν αρνηθεί υποβιβασμό/απενεργοποίηση, δημιουργήστε πρώτα άλλον αξιόπιστο ενεργό διαχειριστή. Μην παρακάμπτετε τον έλεγχο.",
           "Αρχειοθετήστε ομάδα που δεν χρησιμοποιείται. Στα Άτομα και ομάδες ανοίξτε Αρχειοθετημένες ομάδες, τη σωστή ομάδα και Επαναφορά ομάδας. Ελέγξτε συμμετοχές και πολιτικές μετά την επαναφορά."

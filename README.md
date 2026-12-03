@@ -8,7 +8,7 @@ The application’s private source, user roster, credentials, signing key and in
 
 ## Current edition
 
-App 0.4.8, guide edition 2026-12-03. See the manuals for supported behavior and hardware/operational acceptance limits. Browser voice is foreground only.
+App 0.4.9, guide edition 2026-12-03. See the manuals for supported behavior and hardware/operational acceptance limits. Browser voice is foreground only.
 
 ## Documentation source
 
