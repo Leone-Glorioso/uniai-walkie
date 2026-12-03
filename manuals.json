@@ -1,5 +1,5 @@
 {
-  "version": "0.4.9",
+  "version": "0.4.10",
   "edition": "2026-12-03",
   "origin": "https://app.cineq-walkie-a.duckdns.org",
   "roles": {
@@ -645,8 +645,8 @@
         "el": "Το προφίλ παραμένει ένα άτομο με κατανοητό κατάλογο συσκευών."
       },
       "note": {
-        "en": "",
-        "el": ""
+        "en": "Administrators and leads/co-leads have unlimited devices. Their inventory shows Unlimited; every installation is still registered and can be revoked. Members and operators retain the configured allowance. A role change applies immediately without removing existing devices.",
+        "el": "Διαχειριστές και υπεύθυνοι/συνυπεύθυνοι έχουν απεριόριστες συσκευές και ένδειξη Χωρίς όριο. Κάθε εγκατάσταση καταγράφεται και ανακαλείται. Μέλη και χειριστές διατηρούν το καθορισμένο όριο. Αλλαγή ρόλου εφαρμόζεται άμεσα χωρίς αφαίρεση υπαρχουσών συσκευών."
       }
     },
     {
@@ -1305,23 +1305,23 @@
         "el": "Όρια, εγκρίσεις και ανακλήσεις συσκευών"
       },
       "intro": {
-        "en": "Device allowance belongs to the person. It is not a limit on how many separate people can exist in the roster.",
-        "el": "Το όριο συσκευών αφορά το άτομο, όχι τον αριθμό διαφορετικών ατόμων του καταλόγου."
+        "en": "Administrators and leads/co-leads have no device cap. Limits apply to members and operators, per person. Unlimited registration does not bypass identity review, device approval where required or revocation.",
+        "el": "Διαχειριστές και υπεύθυνοι/συνυπεύθυνοι δεν έχουν όριο συσκευών. Τα όρια αφορούν μέλη και χειριστές ανά άτομο. Οι απεριόριστες συσκευές δεν παρακάμπτουν έλεγχο ταυτότητας, απαιτούμενη έγκριση ή ανάκληση."
       },
       "steps": {
         "en": [
           "Open Administration → Devices. Choose Organization default or an individual person under Device allowances.",
-          "Set the maximum number, or let an individual inherit the default, then Save. A lower limit blocks extra registrations; existing devices are not silently deleted.",
+          "For a capped member/operator, set a maximum or inherit the default, then Save. Admin/lead/co-lead profiles show unlimited and do not enforce numeric limits. Demotion restores the applicable cap without deleting existing devices.",
           "Review each device’s person, platform/model, label, description, approval, validity and last-seen information. The ordinary view hides expired/revoked history; enable Show expired and removed devices to inspect it.",
-          "Use Requests for a new account plus device, or the device’s Approve control for an existing pending installation. A verified approved administrator can self-approve their own fresh account-authenticated installation within their cap.",
+          "Use Requests for a new account plus device, or the device’s Approve control for an existing pending installation. A verified approved administrator can self-approve their own fresh account-authenticated installation.",
           "For a lost/replaced installation choose Revoke on the exact record and confirm. It loses access; Disconnect/Kick alone is not revocation.",
           "Do not remove the owner’s only working administrator installation before another trusted administrator is usable. Check the person’s device list afterward to confirm slot usage."
         ],
         "el": [
           "Ανοίξτε Διαχείριση → Συσκευές. Στα όρια επιλέξτε προεπιλογή οργάνωσης ή συγκεκριμένο άτομο.",
-          "Ορίστε μέγιστο αριθμό ή κληρονομικότητα για άτομο και αποθηκεύστε. Μικρότερο όριο εμποδίζει επιπλέον εγγραφές χωρίς να διαγράφει σιωπηρά υπάρχουσες.",
+          "Για μέλος/χειριστή ορίστε μέγιστο αριθμό ή κληρονομικότητα και αποθηκεύστε. Διαχειριστές και υπεύθυνοι/συνυπεύθυνοι έχουν απεριόριστες συσκευές χωρίς αριθμητικό όριο. Υποβιβασμός επαναφέρει το όριο χωρίς διαγραφή υπαρχουσών συσκευών.",
           "Ελέγξτε άτομο, πλατφόρμα/μοντέλο, ετικέτα, περιγραφή, έγκριση, ισχύ και τελευταία εμφάνιση. Η κανονική προβολή κρύβει ληγμένες/ανακληθείσες. Ενεργοποιήστε την εμφάνισή τους για ιστορικό.",
-          "Χρησιμοποιήστε Αιτήματα για νέο λογαριασμό μαζί με συσκευή ή την Έγκριση υπάρχουσας εκκρεμούς εγκατάστασης. Ήδη εγκεκριμένος επιβεβαιωμένος διαχειριστής εγκρίνει τη δική του νέα εγκατάσταση εντός ορίου.",
+          "Χρησιμοποιήστε Αιτήματα για νέο λογαριασμό μαζί με συσκευή ή την Έγκριση υπάρχουσας εκκρεμούς εγκατάστασης. Ήδη εγκεκριμένος επιβεβαιωμένος διαχειριστής εγκρίνει τη δική του νέα εγκατάσταση.",
           "Για χαμένη/αντικατασταθείσα εγκατάσταση ανακαλέστε τη συγκεκριμένη εγγραφή και επιβεβαιώστε. Η απλή Αποσύνδεση δεν είναι ανάκληση.",
           "Μην αφαιρείτε τη μοναδική λειτουργική εγκατάσταση διαχειριστή πριν είναι χρησιμοποιήσιμος άλλος αξιόπιστος διαχειριστής. Ελέγξτε έπειτα θέσεις συσκευών του ατόμου."
         ]
