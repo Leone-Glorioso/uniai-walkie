@@ -1,6 +1,6 @@
 {
-  "version": "0.4.10",
-  "edition": "2026-12-03",
+  "version": "0.4.11",
+  "edition": "2026-12-13",
   "origin": "https://app.cineq-walkie-a.duckdns.org",
   "roles": {
     "member": {
@@ -197,14 +197,14 @@
       "steps": {
         "en": [
           "Open the official web-app link. On iPhone/iPad use Safari. If you want an icon, choose Share → Add to Home Screen; opening the icon still uses the browser implementation.",
-          "Sign in with your existing account, provide the device description when registering this installation, and wait for approval if required.",
+          "Sign in with your existing account and give this browser installation a device description. An approved account is in at once.",
           "Keep the page visible. Choose Go on duty yourself when ready to communicate. Allow the microphone only for the app’s trusted HTTPS address.",
           "If the browser blocks incoming playback, use its explicit Enable sound/listening control. That control permits playback; it does not remotely open anyone’s microphone.",
           "Before switching apps or locking the screen, expect browser duty and media to stop. Return and explicitly go on duty again. Do not rely on an iPhone browser for native background walkie behavior."
         ],
         "el": [
           "Ανοίξτε τον επίσημο σύνδεσμο της διαδικτυακής εφαρμογής. Σε iPhone/iPad χρησιμοποιήστε Safari. Για εικονίδιο επιλέξτε Κοινή χρήση → Προσθήκη στην οθόνη αφετηρίας. Το εικονίδιο εξακολουθεί να χρησιμοποιεί τη διαδικτυακή υλοποίηση.",
-          "Συνδεθείτε με τον υπάρχοντα λογαριασμό σας, περιγράψτε τη νέα εγκατάσταση και περιμένετε έγκριση όπου απαιτείται.",
+          "Συνδεθείτε με τον υπάρχοντα λογαριασμό σας και δώστε περιγραφή συσκευής για αυτόν τον browser. Ένας εγκεκριμένος λογαριασμός μπαίνει αμέσως.",
           "Κρατήστε τη σελίδα ορατή. Επιλέξτε εσείς Έναρξη υπηρεσίας όταν είστε έτοιμοι. Επιτρέψτε το μικρόφωνο μόνο για την έμπιστη διεύθυνση HTTPS της εφαρμογής.",
           "Αν ο περιηγητής μπλοκάρει την ακρόαση, χρησιμοποιήστε το ρητό κουμπί ενεργοποίησης ήχου. Επιτρέπει αναπαραγωγή και δεν ανοίγει απομακρυσμένα μικρόφωνο.",
           "Με αλλαγή εφαρμογής ή κλείδωμα αναμένεται να σταματήσουν η υπηρεσία και η φωνή του περιηγητή. Επιστρέψτε και ξεκινήστε ξανά ρητά την υπηρεσία. Μη βασίζεστε στον περιηγητή iPhone για εγγενή λειτουργία walkie στο παρασκήνιο."
@@ -227,28 +227,30 @@
         "el": "Εγγραφή ατόμου και αίτημα συσκευής"
       },
       "intro": {
-        "en": "The account identifies you; the person profile carries your role and team; each installation occupies its own device slot. A matching name is not automatic approval.",
-        "el": "Ο λογαριασμός σας ταυτοποιεί, το προφίλ ατόμου κρατά ρόλο και ομάδα και κάθε εγκατάσταση καταλαμβάνει δική της θέση συσκευής. Το ίδιο όνομα δεν σημαίνει αυτόματη έγκριση."
+        "en": "The account identifies you; the person profile carries your role and team; each installation is registered on its own. A matching name is not automatic approval.",
+        "el": "Ο λογαριασμός σάς ταυτοποιεί· το προφίλ ατόμου έχει ρόλο και ομάδα· κάθε εγκατάσταση καταχωρίζεται χωριστά. Ένα ίδιο όνομα δεν σημαίνει αυτόματη έγκριση."
       },
       "steps": {
         "en": [
           "Choose account sign-in. For a first Google registration select Continue with Google. For independent UniAI credentials choose Create account, enter your name, username, email and a strong password, then complete email verification.",
           "Before continuing, give the installation a useful name, such as “Personal phone” or “Welcome-desk tablet”. Add a description explaining ownership or purpose. Do not put passwords, invitation codes or private information in that description.",
-          "Return to UniAI Walkie and keep it open. Tell the administrator the name/account you used and which device request is yours.",
-          "The administrator uses People & access → Requests, assigns the correct existing profile or creates one, then approves the account and device together. The app completes the original sign-in and shows your assigned profile.",
+          "Return to UniAI Walkie and keep it open. Tell the administrator the name/account you used.",
+          "The administrator uses People & access → Requests, assigns the correct existing profile or creates one, then approves the account (Approve account and device). The app completes the original sign-in and shows your assigned profile.",
+          "Only the account needs approval, once. After that every device you sign in on with the same account is in at once; there is no separate device approval.",
           "Login requests expire after 10 minutes. If approval was not completed in time, start sign-in again; do not create a duplicate account. The verified account can still be found by the administrator under Registrations."
         ],
         "el": [
-          "Επιλέξτε σύνδεση λογαριασμού. Για πρώτη εγγραφή Google επιλέξτε Συνέχεια με Google. Για ανεξάρτητα στοιχεία UniAI επιλέξτε Δημιουργία λογαριασμού, συμπληρώστε όνομα, όνομα χρήστη, email και ισχυρό κωδικό και ολοκληρώστε την επιβεβαίωση email.",
-          "Πριν συνεχίσετε, δώστε χρήσιμο όνομα στην εγκατάσταση, όπως «Προσωπικό τηλέφωνο» ή «Tablet υποδοχής». Περιγράψτε σε ποιον ανήκει ή τη χρήση της. Μην γράφετε κωδικούς, προσκλήσεις ή ιδιωτικά στοιχεία στην περιγραφή.",
-          "Επιστρέψτε στο UniAI Walkie και κρατήστε το ανοιχτό. Ενημερώστε τον διαχειριστή ποιο όνομα/λογαριασμό χρησιμοποιήσατε και ποιο αίτημα συσκευής είναι δικό σας.",
-          "Ο διαχειριστής ανοίγει Άτομα και πρόσβαση → Αιτήματα, επιλέγει το σωστό υπάρχον προφίλ ή δημιουργεί νέο και εγκρίνει λογαριασμό και συσκευή μαζί. Η εφαρμογή ολοκληρώνει την αρχική σύνδεση και εμφανίζει το προφίλ σας.",
-          "Τα αιτήματα σύνδεσης λήγουν μετά από 10 λεπτά. Αν δεν ολοκληρωθεί η έγκριση, ξεκινήστε ξανά σύνδεση χωρίς να δημιουργήσετε δεύτερο λογαριασμό. Ο επιβεβαιωμένος λογαριασμός παραμένει στις Εγγραφές του διαχειριστή."
+          "Επιλέξτε σύνδεση με λογαριασμό. Για πρώτη εγγραφή με Google επιλέξτε Συνέχεια με Google. Για ανεξάρτητα στοιχεία UniAI επιλέξτε Δημιουργία λογαριασμού, συμπληρώστε όνομα, όνομα χρήστη, email και ισχυρό κωδικό και ολοκληρώστε την επαλήθευση email.",
+          "Πριν συνεχίσετε, δώστε στην εγκατάσταση χρήσιμο όνομα, π.χ. «Προσωπικό κινητό» ή «Tablet υποδοχής». Προσθέστε περιγραφή για τον κάτοχο ή τη χρήση. Μη γράφετε κωδικούς, κωδικούς πρόσκλησης ή ιδιωτικές πληροφορίες.",
+          "Επιστρέψτε στο UniAI Walkie και κρατήστε το ανοιχτό. Πείτε στον διαχειριστή το όνομα/λογαριασμό που χρησιμοποιήσατε.",
+          "Ο διαχειριστής ανοίγει Άτομα και πρόσβαση → Αιτήματα, αντιστοιχίζει το σωστό υπάρχον προφίλ ή δημιουργεί νέο και εγκρίνει τον λογαριασμό (Έγκριση λογαριασμού και συσκευής). Η εφαρμογή ολοκληρώνει τη σύνδεση και δείχνει το προφίλ σας.",
+          "Εγκρίνεται μόνο ο λογαριασμός, μία φορά. Μετά, κάθε συσκευή όπου συνδέεστε με τον ίδιο λογαριασμό μπαίνει αμέσως· δεν υπάρχει χωριστή έγκριση συσκευής.",
+          "Τα αιτήματα σύνδεσης λήγουν σε 10 λεπτά. Αν η έγκριση δεν ολοκληρώθηκε εγκαίρως, ξεκινήστε πάλι τη σύνδεση· μη δημιουργήσετε δεύτερο λογαριασμό. Ο διαχειριστής βρίσκει τον επαληθευμένο λογαριασμό και στις Εγγραφές."
         ]
       },
       "result": {
-        "en": "You enter under one assigned person profile and the exact device approved by the administrator.",
-        "el": "Εισέρχεστε με ένα αντιστοιχισμένο προφίλ και τη συγκεκριμένη συσκευή που ενέκρινε ο διαχειριστής."
+        "en": "You enter under one assigned person profile, and your later devices join without waiting.",
+        "el": "Μπαίνετε με ένα αντιστοιχισμένο προφίλ ατόμου και οι επόμενες συσκευές σας μπαίνουν χωρίς αναμονή."
       },
       "note": {
         "en": "",
@@ -268,23 +270,25 @@
       },
       "steps": {
         "en": [
-          "On your existing installation, sign in with the same Google or UniAI account. Its remembered registration can be reused while it remains approved and valid.",
-          "On an additional phone, tablet, PC or browser installation, sign in with that same account. Describe the new device and wait for its own approval when required.",
-          "If the allowance is full, open My account → My devices from an existing permitted installation and remove a genuinely obsolete device, or ask the administrator to review your allowance. Pending devices also use slots.",
+          "On your existing installation, sign in with the same Google or UniAI account. Its remembered registration is reused.",
+          "On an additional phone, tablet, PC or browser, sign in with that same account and describe the new device. It is in at once; no approval is needed for an approved account.",
+          "If the allowance is full, open My account → My devices from an existing installation and remove a genuinely obsolete device, or ask the administrator to review your allowance. Removing your own device does not block it: you can sign in on it again later.",
+          "If the app says an administrator has blocked this device, that installation cannot sign in again. Ask an administrator, or use another device.",
           "To let a different person use this installation, sign out, then choose Sign in as a different person. Ordinary sign-out remembers the previous person’s installation; it does not transfer it to another Google account.",
-          "Use different approved person accounts for a two-participant voice test. Signing into the same profile on both devices does not create another selectable person in the directory."
+          "Use different person accounts for a two-participant voice test. Signing into the same profile on both devices does not create another selectable person in the directory."
         ],
         "el": [
-          "Στην υπάρχουσα εγκατάσταση συνδεθείτε με τον ίδιο λογαριασμό Google ή UniAI. Η αποθηκευμένη εγγραφή επαναχρησιμοποιείται όσο παραμένει εγκεκριμένη και έγκυρη.",
-          "Σε επιπλέον τηλέφωνο, tablet, PC ή περιηγητή συνδεθείτε με τον ίδιο λογαριασμό. Περιγράψτε τη νέα συσκευή και περιμένετε τη δική της έγκριση όπου απαιτείται.",
-          "Αν συμπληρώθηκε το όριο, από υπάρχουσα επιτρεπόμενη εγκατάσταση ανοίξτε Ο λογαριασμός μου → Οι συσκευές μου και αφαιρέστε πραγματικά παλιά συσκευή ή ζητήστε έλεγχο του ορίου από διαχειριστή. Και οι εκκρεμείς συσκευές καταλαμβάνουν θέση.",
-          "Για να χρησιμοποιήσει την εγκατάσταση άλλο άτομο, αποσυνδεθείτε και επιλέξτε Σύνδεση ως άλλο άτομο. Η απλή αποσύνδεση θυμάται την εγκατάσταση του προηγούμενου ατόμου και δεν τη μεταφέρει σε άλλο Google account.",
-          "Για δοκιμή δύο συνομιλητών χρησιμοποιήστε διαφορετικούς εγκεκριμένους λογαριασμούς ατόμων. Η σύνδεση του ίδιου προφίλ σε δύο συσκευές δεν δημιουργεί άλλο άτομο στον κατάλογο."
+          "Στην υπάρχουσα εγκατάσταση συνδεθείτε με τον ίδιο λογαριασμό Google ή UniAI. Η αποθηκευμένη καταχώριση ξαναχρησιμοποιείται.",
+          "Σε επιπλέον κινητό, tablet, υπολογιστή ή browser συνδεθείτε με τον ίδιο λογαριασμό και περιγράψτε τη νέα συσκευή. Μπαίνει αμέσως· για εγκεκριμένο λογαριασμό δεν χρειάζεται έγκριση.",
+          "Αν το όριο συσκευών γέμισε, ανοίξτε Ο λογαριασμός μου → Οι συσκευές μου από υπάρχουσα εγκατάσταση και αφαιρέστε μια πραγματικά παλιά συσκευή ή ζητήστε από τον διαχειριστή να δει το όριό σας. Η αφαίρεση της δικής σας συσκευής δεν τη μπλοκάρει: μπορείτε να ξανασυνδεθείτε σε αυτή αργότερα.",
+          "Αν η εφαρμογή λέει ότι διαχειριστής μπλόκαρε αυτή τη συσκευή, η εγκατάσταση δεν μπορεί να ξανασυνδεθεί. Ρωτήστε διαχειριστή ή χρησιμοποιήστε άλλη συσκευή.",
+          "Για να χρησιμοποιήσει άλλο άτομο αυτή την εγκατάσταση, αποσυνδεθείτε και επιλέξτε Σύνδεση ως διαφορετικό άτομο. Η απλή αποσύνδεση θυμάται την εγκατάσταση του προηγούμενου ατόμου· δεν τη μεταφέρει σε άλλο λογαριασμό Google.",
+          "Για δοκιμή φωνής με δύο συμμετέχοντες χρησιμοποιήστε διαφορετικούς λογαριασμούς ατόμων. Το ίδιο προφίλ σε δύο συσκευές δεν δημιουργεί δεύτερο επιλέξιμο άτομο."
         ]
       },
       "result": {
-        "en": "The new device is attached to the intended person without duplicating profiles or inheriting somebody else’s approval.",
-        "el": "Η νέα συσκευή συνδέεται με το σωστό άτομο χωρίς διπλό προφίλ ή μεταφορά έγκρισης άλλου ατόμου."
+        "en": "The new device is attached to the intended person without duplicating profiles.",
+        "el": "Η νέα συσκευή συνδέεται στο σωστό άτομο χωρίς διπλά προφίλ."
       },
       "note": {
         "en": "",
@@ -299,23 +303,25 @@
         "el": "Εύρεση οθονών και διαθεσιμότητα"
       },
       "intro": {
-        "en": "Windows uses a sidebar. Narrow screens use menus and focused panels. The available destinations follow the signed-in role and current permissions.",
-        "el": "Τα Windows χρησιμοποιούν πλευρικό μενού. Οι στενές οθόνες χρησιμοποιούν μενού και ξεχωριστά πλαίσια. Οι διαθέσιμες ενότητες ακολουθούν τον ρόλο και τα τρέχοντα δικαιώματα."
+        "en": "Members and team leads get the Simple layout by default: Talk, People, Recent and Messages in front, everything else one step lower. Operators and administrators get the full layout. The destinations follow your role and permissions.",
+        "el": "Μέλη και υπεύθυνοι ομάδων έχουν από προεπιλογή την Απλή διάταξη: Ομιλία, Άτομα, Πρόσφατα και Μηνύματα μπροστά, όλα τα άλλα ένα βήμα πιο κάτω. Χειριστές και διαχειριστές έχουν την πλήρη διάταξη. Οι προορισμοί ακολουθούν ρόλο και δικαιώματα."
       },
       "steps": {
         "en": [
-          "Use Radio/Home for contact selection and talk controls. My teams includes your departments and Leadership when you are a lead/co-lead, organization head or appointed Makeathon Director. Administrators instead see All teams, with every active department and Leadership as direct targets. Selection never starts transmission.",
-          "Teams groups people by team; Groups holds leadership and custom groups. Inbox, History and the operational panels show their respective messages and activity where supported.",
-          "Use Settings for appearance, audio-related preferences, privacy and account/device shortcuts. My account separates Profile, My devices and Sign-in & security.",
-          "Administrators use People & access for Requests, People and teams, Roles and permissions, Registrations and roster import. Administration contains Devices, Events, Clips, Audit, Versions and Data.",
-          "If a list is long, scroll within its content panel. Search or filter People rather than scrolling the Radio preview. Selecting a person alone never starts transmission."
+          "Simple layout: Talk holds the hold-to-talk button; People lists who you may reach; Recent shows your calls with Talk again and Call again; Messages holds quick and typed messages. Teams, Groups, Settings and My account are under More. Turn it on or off for this device in Settings → Appearance and layout → Simple layout.",
+          "Full layout: Radio for contacts and talk controls; People; Teams and Groups; Inbox; History; Operations; People & access and Administration when your role allows. On a wide window a sidebar holds them; it can be resized or narrowed to icons. At 760 px or less a single Menu button replaces it.",
+          "The Talk panel stays on the right on every page of the full layout. On a wide window drag its edge to make it wider or narrower; double-click the edge to reset. The width is kept on that computer.",
+          "Anyone in a team opens on My teams: your team lead first, then who is online, then by name. Every person card says which team they are in and whether they lead it. Team cards name the lead with a direct call button.",
+          "Pop-ups such as More close when you click or tap elsewhere. Back on a phone or in the browser returns to the previous screen.",
+          "Selecting a person never starts transmission. Long lists scroll inside their own panel."
         ],
         "el": [
-          "Στο Radio/Αρχική επιλέγετε επαφή και ομιλία. Οι ομάδες μου περιλαμβάνουν τα τμήματά σας και την Ηγεσία όταν είστε υπεύθυνος/συνυπεύθυνος, κεφαλή ή ορισμένος διευθυντής Makeathon. Οι διαχειριστές βλέπουν Όλες οι ομάδες, με κάθε ενεργό τμήμα και την Ηγεσία ως στόχους. Η επιλογή δεν ξεκινά μετάδοση.",
-          "Οι Ομάδες οργανώνουν τα άτομα ανά τμήμα και τα Γκρουπ περιλαμβάνουν την ηγεσία και προσαρμοσμένες ομάδες. Εισερχόμενα, Ιστορικό και λειτουργικά πλαίσια εμφανίζουν τα αντίστοιχα μηνύματα και δραστηριότητα όπου υποστηρίζονται.",
-          "Στις Ρυθμίσεις βρίσκονται εμφάνιση, προτιμήσεις ήχου, απόρρητο και συντομεύσεις λογαριασμού/συσκευών. Ο λογαριασμός μου χωρίζεται σε Προφίλ, Οι συσκευές μου και Σύνδεση και ασφάλεια.",
-          "Οι διαχειριστές χρησιμοποιούν Άτομα και πρόσβαση για Αιτήματα, Άτομα και ομάδες, Ρόλους και δικαιώματα, Εγγραφές και εισαγωγή καταλόγου. Η Διαχείριση περιλαμβάνει Συσκευές, Εκδηλώσεις, Κλιπ, Έλεγχο, Εκδόσεις και Δεδομένα.",
-          "Σε μακρύ κατάλογο κάντε κύλιση μέσα στο πλαίσιο περιεχομένου. Αναζητήστε ή φιλτράρετε τα Άτομα αντί να ψάχνετε μόνο στην προεπισκόπηση της Αρχικής. Η επιλογή επαφής δεν ξεκινά μετάδοση."
+          "Απλή διάταξη: η Ομιλία έχει το κουμπί πατήστε-και-μιλήστε· τα Άτομα δείχνουν ποιους μπορείτε να φτάσετε· τα Πρόσφατα δείχνουν τις κλήσεις σας με Μίλα ξανά και Κάλεσε ξανά· τα Μηνύματα έχουν γρήγορα και γραπτά μηνύματα. Ομάδες, Ομάδες επικοινωνίας, Ρυθμίσεις και Ο λογαριασμός μου είναι στο Περισσότερα. Ενεργοποιήστε ή απενεργοποιήστε την για αυτή τη συσκευή από Ρυθμίσεις → Εμφάνιση και διάταξη → Απλή διάταξη.",
+          "Πλήρης διάταξη: Ασύρματος για επαφές και ομιλία· Άτομα· Ομάδες· Μηνύματα· Ιστορικό· Λειτουργίες· Άτομα και πρόσβαση και Διαχειριστικά εργαλεία όπου το επιτρέπει ο ρόλος. Σε φαρδύ παράθυρο υπάρχει πλευρική στήλη που αλλάζει πλάτος ή μικραίνει σε εικονίδια. Στα 760 px ή λιγότερο ένα κουμπί Μενού την αντικαθιστά.",
+          "Το πλαίσιο Ομιλίας μένει δεξιά σε κάθε σελίδα της πλήρους διάταξης. Σε φαρδύ παράθυρο σύρετε την άκρη του για να το φαρδύνετε ή να το στενέψετε· διπλό κλικ την επαναφέρει. Το πλάτος κρατιέται σε εκείνον τον υπολογιστή.",
+          "Όποιος ανήκει σε ομάδα ανοίγει στις Ομάδες μου: πρώτα ο υπεύθυνος, μετά όσοι είναι σε σύνδεση, μετά αλφαβητικά. Κάθε κάρτα ατόμου γράφει την ομάδα και αν είναι υπεύθυνος. Οι κάρτες ομάδων δείχνουν τον υπεύθυνο με κουμπί άμεσης κλήσης.",
+          "Αναδυόμενα όπως το Περισσότερα κλείνουν όταν πατήσετε αλλού. Το Πίσω σε κινητό ή browser γυρίζει στην προηγούμενη οθόνη.",
+          "Η επιλογή ατόμου δεν ξεκινά ποτέ εκπομπή. Οι μεγάλες λίστες κυλούν μέσα στο δικό τους πλαίσιο."
         ]
       },
       "result": {
@@ -371,28 +377,30 @@
         "el": "Εύρεση, επιλογή και καρφίτσωμα ατόμων"
       },
       "intro": {
-        "en": "The full directory follows your permissions. Search works with names, radio labels, titles and team names.",
-        "el": "Ο πλήρης κατάλογος ακολουθεί τα δικαιώματά σας. Η αναζήτηση χρησιμοποιεί ονόματα, διακριτικά, τίτλους και ονόματα ομάδων."
+        "en": "People shows who you may reach. Members and team leads see only registered people they are allowed to contact; operators and administrators can see everyone.",
+        "el": "Τα Άτομα δείχνουν ποιους μπορείτε να φτάσετε. Μέλη και υπεύθυνοι βλέπουν μόνο εγγεγραμμένα άτομα με τα οποία επιτρέπεται να επικοινωνήσουν· χειριστές και διαχειριστές βλέπουν όλους."
       },
       "steps": {
         "en": [
-          "Open People and type a name or other identifying text. Use the team filter to narrow the results. Clear the search/filter to return to the full permitted list.",
-          "Read the person’s role, availability and communication mode. Offline, do-not-disturb or unavailable contacts may not accept the requested action.",
-          "Use Details and controls for the person’s full panel. Pin a frequently used person when the Pin control is available.",
-          "Select contact to set the talk target. On a compact layout this can return you to Radio. Confirm the target name before pressing talk.",
-          "Reorder pinned items in the home controls or appearance settings. Remove a pin when it is no longer useful; this does not remove the person."
+          "Open People and type a name, call sign, title or team. Use the Show filter (Online, can talk / Registered / Everyone) and the Team or group filter. The filters stay on the People page and are remembered on this device.",
+          "Offline people are shown faded. Tapping one leaves a missed call that they see when they come back (go on duty first). Refresh updates the list and shows when it was last updated.",
+          "Use Details and controls for the person’s full panel, with their teams and groups. Pin a frequent contact with Pin.",
+          "Select contact sets the talk target. Confirm the target name before pressing talk.",
+          "Choose Arrange to move people up or down; your order is kept on all your devices. Choose Done when finished.",
+          "Choose Select (or long-press a person) to tick several people, then Talk to N, Conference call (N), Message N people or New group with these people."
         ],
         "el": [
-          "Ανοίξτε Άτομα και πληκτρολογήστε όνομα ή άλλο αναγνωριστικό κείμενο. Χρησιμοποιήστε το φίλτρο ομάδας. Καθαρίστε αναζήτηση και φίλτρο για επιστροφή σε όλο τον επιτρεπόμενο κατάλογο.",
-          "Διαβάστε ρόλο, διαθεσιμότητα και τρόπο επικοινωνίας. Εκτός σύνδεσης, Μην ενοχλείτε ή μη διαθέσιμη επαφή μπορεί να μην δέχεται την ενέργεια.",
-          "Ανοίξτε Λεπτομέρειες και έλεγχοι για το πλήρες πλαίσιο ατόμου. Καρφιτσώστε συχνή επαφή όπου υπάρχει αντίστοιχο κουμπί.",
-          "Η Επιλογή επαφής ορίζει τον στόχο ομιλίας. Σε μικρή διάταξη μπορεί να σας επιστρέψει στο Radio. Επιβεβαιώστε το όνομα στόχου πριν μιλήσετε.",
-          "Αλλάξτε σειρά στα καρφιτσωμένα από την Αρχική ή τις ρυθμίσεις εμφάνισης. Η αφαίρεση καρφιτσώματος δεν αφαιρεί το άτομο."
+          "Ανοίξτε Άτομα και πληκτρολογήστε όνομα, διακριτικό, τίτλο ή ομάδα. Χρησιμοποιήστε το φίλτρο εμφάνισης (Σε σύνδεση, διαθέσιμοι / Εγγεγραμμένοι / Όλοι) και το φίλτρο ομάδας. Τα φίλτρα μένουν στη σελίδα Άτομα και θυμούνται σε αυτή τη συσκευή.",
+          "Τα άτομα εκτός σύνδεσης εμφανίζονται αχνά. Πατώντας ένα αφήνετε αναπάντητη κλήση που θα δει όταν επιστρέψει (πρώτα μπείτε σε υπηρεσία). Η Ανανέωση ενημερώνει τη λίστα και δείχνει πότε ενημερώθηκε.",
+          "Ανοίξτε Στοιχεία και χειρισμοί για το πλήρες πλαίσιο ατόμου, με τις ομάδες του. Καρφιτσώστε συχνή επαφή.",
+          "Η Επιλογή επαφής ορίζει τον στόχο ομιλίας. Επιβεβαιώστε το όνομα στόχου πριν μιλήσετε.",
+          "Επιλέξτε Τακτοποίηση για να μετακινήσετε άτομα πάνω ή κάτω· η σειρά κρατιέται σε όλες τις συσκευές σας. Πατήστε Τέλος όταν τελειώσετε.",
+          "Επιλέξτε Επιλογή (ή πατήστε παρατεταμένα ένα άτομο) για να σημειώσετε πολλά άτομα, μετά Μίλα σε N, Διάσκεψη (N), Μήνυμα σε N άτομα ή Νέα ομάδα επικοινωνίας με αυτά τα άτομα."
         ]
       },
       "result": {
-        "en": "The intended contact is selected without starting a microphone.",
-        "el": "Επιλέγεται η σωστή επαφή χωρίς να ξεκινήσει μικρόφωνο."
+        "en": "The intended contacts are found and selected without starting a microphone.",
+        "el": "Οι σωστές επαφές βρίσκονται και επιλέγονται χωρίς να ανοίξει μικρόφωνο."
       },
       "note": {
         "en": "",
@@ -413,17 +421,19 @@
       "steps": {
         "en": [
           "For direct walkie access, select the contact/team, hold to talk and release to stop. Wait for the app to grant the route instead of speaking into an unavailable or busy channel.",
+          "To talk to several people at once, tick them in People (Select) and choose Talk to N. The app makes a temporary walkie group with you and them and selects it.",
           "When the permitted mode is a call request, send the request and wait for the other person to accept. Ringing is not permission to open their microphone.",
-          "For an incoming call, choose Accept or Decline locally. Your own acceptance is required for a conference or ringing connection.",
+          "For an incoming call, choose Accept or Decline locally. If your connection drops while you are being rung, the call rings again when you reconnect.",
           "If an open-line/lock control is available, use it only deliberately. On Desk, holding talk and pressing L can keep the line open. Use Mute my mic/Unmute or End as shown, and always end an unattended line.",
-          "On Windows, Space controls hold-to-talk when that screen owns the action. Any system-wide talk key is a separate configured desktop feature; do not assume browser or iOS parity."
+          "Recent lists your calls: choose Talk again or Call again to repeat one. On Windows, Space controls hold-to-talk when that screen owns the action."
         ],
         "el": [
-          "Για άμεση πρόσβαση walkie επιλέξτε επαφή/ομάδα, κρατήστε πατημένο για ομιλία και αφήστε για διακοπή. Περιμένετε την παραχώρηση διαδρομής αντί να μιλάτε σε μη διαθέσιμο ή κατειλημμένο κανάλι.",
-          "Όταν επιτρέπεται μόνο αίτημα κλήσης, στείλτε το και περιμένετε αποδοχή. Το κουδούνισμα δεν επιτρέπει άνοιγμα μικροφώνου άλλου ατόμου.",
-          "Σε εισερχόμενη κλήση επιλέξτε τοπικά Αποδοχή ή Απόρριψη. Η δική σας αποδοχή απαιτείται για σύσκεψη ή σύνδεση που κουδουνίζει.",
-          "Αν υπάρχει κλείδωμα/ανοιχτή γραμμή, χρησιμοποιήστε το σκόπιμα. Στο Desk, ενώ κρατάτε ομιλία, το L μπορεί να κρατήσει τη γραμμή ανοιχτή. Χρησιμοποιήστε Σίγαση μικροφώνου/Κατάργηση σίγασης ή Τέλος και κλείνετε πάντα αφύλακτη γραμμή.",
-          "Στα Windows το Space χειρίζεται την ομιλία όταν η οθόνη έχει τον σχετικό έλεγχο. Το καθολικό πλήκτρο είναι ξεχωριστή ρύθμιση desktop και δεν πρέπει να θεωρείται ίδιο σε περιηγητή ή iOS."
+          "Για άμεσο walkie επιλέξτε επαφή/ομάδα, κρατήστε πατημένο για να μιλήσετε και αφήστε για να σταματήσετε. Περιμένετε να δοθεί η γραμμή αντί να μιλάτε σε μη διαθέσιμο ή κατειλημμένο κανάλι.",
+          "Για να μιλήσετε σε πολλούς μαζί, σημειώστε τους στα Άτομα (Επιλογή) και επιλέξτε Μίλα σε N. Η εφαρμογή φτιάχνει προσωρινή ομάδα walkie με εσάς και αυτούς και την επιλέγει.",
+          "Όταν ο επιτρεπόμενος τρόπος είναι αίτημα κλήσης, στείλτε το και περιμένετε αποδοχή. Το κουδούνισμα δεν επιτρέπει άνοιγμα του μικροφώνου του άλλου.",
+          "Σε εισερχόμενη κλήση επιλέξτε Αποδοχή ή Απόρριψη τοπικά. Αν η σύνδεσή σας πέσει ενώ χτυπά, η κλήση ξαναχτυπά όταν επανασυνδεθείτε.",
+          "Αν υπάρχει ανοιχτή γραμμή/κλείδωμα, χρησιμοποιήστε την μόνο σκόπιμα. Στο Desk, κρατώντας ομιλία και πατώντας L η γραμμή μένει ανοιχτή. Χρησιμοποιήστε Σίγαση/Κατάργηση σίγασης ή Τέλος και κλείνετε πάντα γραμμή χωρίς επίβλεψη.",
+          "Τα Πρόσφατα δείχνουν τις κλήσεις σας: επιλέξτε Μίλα ξανά ή Κάλεσε ξανά για επανάληψη. Στα Windows το Space ελέγχει την ομιλία όταν η οθόνη έχει την ενέργεια."
         ]
       },
       "result": {
@@ -484,18 +494,20 @@
       },
       "steps": {
         "en": [
-          "Open Conference call or Start conference for an eligible group. Select the permitted participants and confirm the invitation.",
-          "Wait for each person’s local Accept action. People who decline, are unavailable or lack permission do not silently join.",
-          "Read the live participant list before sharing information. Use your own mute controls when needed.",
-          "Leave or End with the visible control when finished. Confirm the active-call indicator clears.",
-          "Respect the current participant limit shown by the app. A group can contain more people than one conference allows; choose a permitted subset rather than assuming every group member can join at once."
+          "Open the conference menu (Start conference, or Conference call on the Talk screen). It shows your team, team chips, Everyone, Recent calls and People.",
+          "Tap a team to pick everyone in it you may call; tap again to clear. Or pick people one by one, or tick people in People and choose Conference call (N). Confirm the invitation.",
+          "Wait for each person’s own Accept. People who decline, are unavailable or lack permission do not join. If someone’s connection drops while they are being rung, they are rung again when they reconnect.",
+          "Read the live participant list before sharing information. Use your own mute controls when needed. Headphones avoid echo when two microphones are in one room.",
+          "Leave or End with the visible control when finished. If your own connection drops, you leave the conference; the others continue.",
+          "Respect the participant limit shown by the app; choose a permitted subset rather than assuming every group member can join at once."
         ],
         "el": [
-          "Ανοίξτε Σύσκεψη ή Έναρξη σύσκεψης για κατάλληλο γκρουπ. Επιλέξτε επιτρεπόμενους συμμετέχοντες και επιβεβαιώστε την πρόσκληση.",
-          "Περιμένετε την τοπική Αποδοχή κάθε ατόμου. Όσοι απορρίπτουν, δεν είναι διαθέσιμοι ή δεν έχουν δικαίωμα δεν συμμετέχουν σιωπηρά.",
-          "Ελέγξτε τον ενεργό κατάλογο συμμετεχόντων πριν μοιραστείτε πληροφορίες. Χρησιμοποιήστε τη δική σας σίγαση όταν χρειάζεται.",
-          "Αποχωρήστε ή επιλέξτε Τέλος όταν ολοκληρώσετε. Επιβεβαιώστε ότι σβήνει η ένδειξη ενεργής κλήσης.",
-          "Σεβαστείτε το τρέχον όριο συμμετεχόντων της εφαρμογής. Ένα γκρουπ μπορεί να έχει περισσότερα άτομα από όσα χωρά μία σύσκεψη. Επιλέξτε επιτρεπόμενο υποσύνολο."
+          "Ανοίξτε το μενού διάσκεψης (Έναρξη διάσκεψης ή Διάσκεψη στην οθόνη Ομιλίας). Δείχνει την ομάδα σας, κουμπιά ομάδων, Όλοι, Πρόσφατες κλήσεις και Άτομα.",
+          "Πατήστε μια ομάδα για να επιλέξετε όλους όσους μπορείτε να καλέσετε· πατήστε ξανά για καθαρισμό. Ή επιλέξτε άτομα ένα-ένα, ή σημειώστε άτομα στα Άτομα και επιλέξτε Διάσκεψη (N). Επιβεβαιώστε την πρόσκληση.",
+          "Περιμένετε την Αποδοχή του καθενός. Όσοι αρνούνται, δεν είναι διαθέσιμοι ή δεν έχουν δικαίωμα δεν μπαίνουν. Αν η σύνδεση κάποιου πέσει ενώ χτυπά, ξαναχτυπά όταν επανασυνδεθεί.",
+          "Διαβάστε τη λίστα συμμετεχόντων πριν μοιραστείτε πληροφορίες. Χρησιμοποιήστε τη δική σας σίγαση όταν χρειάζεται. Ακουστικά αποφεύγουν την ηχώ όταν δύο μικρόφωνα είναι στον ίδιο χώρο.",
+          "Αποχωρήστε ή Τερματίστε με το εμφανές κουμπί. Αν πέσει η δική σας σύνδεση, βγαίνετε από τη διάσκεψη· οι άλλοι συνεχίζουν.",
+          "Τηρήστε το όριο συμμετεχόντων της εφαρμογής· επιλέξτε επιτρεπόμενο υποσύνολο αντί να θεωρείτε ότι όλη η ομάδα χωρά μαζί."
         ]
       },
       "result": {
@@ -556,18 +568,20 @@
       },
       "steps": {
         "en": [
-          "Open Settings → Talking and audio or the platform’s Microphone and speaker/Audio devices panel. Inspect available input/output and routing controls.",
-          "Adjust listening/call volume with the slider or supported device volume control. A listening-volume change does not give another person permission to transmit.",
-          "For a wired or Bluetooth headset, confirm the OS route and the headset’s physical mute switch. If the wrong route is selected, choose the intended device and repeat an agreed two-person test.",
+          "Windows and browser: open Settings → Talking and audio → Microphone and speaker. Choose the Microphone and the Speaker (or headset). The choice is remembered on that device. Choosing a microphone never turns it on.",
+          "Android: open the Walkie settings. Where you hear picks earpiece, loudspeaker or a headset; Talk into picks the microphone (Automatic, phone, wired headset, Bluetooth or USB). A Bluetooth microphone works only while you also hear on that Bluetooth device.",
+          "Adjust listening/call volume with the slider or the device volume. A listening-volume change does not give another person permission to transmit.",
+          "For a wired or Bluetooth headset, check its physical mute switch. If the wrong device is used, pick the intended one and repeat an agreed two-person test.",
           "If you see connected but receive nothing, check whether you are off duty, the browser needs Enable sound, the recipient is muted/DND, or the call was never accepted.",
-          "Voice uses data while sending or receiving; on-duty signaling also uses some traffic. Actual usage depends on activity, codec, network and relay overhead. Use the OS data-usage display for measured consumption rather than a fixed hourly promise."
+          "Voice uses data while sending or receiving; on-duty signaling also uses some traffic. Use the OS data-usage display for measured consumption."
         ],
         "el": [
-          "Ανοίξτε Ρυθμίσεις → Ομιλία και ήχος ή το πλαίσιο Μικρόφωνο και ηχείο/Συσκευές ήχου της πλατφόρμας. Ελέγξτε εισόδους, εξόδους και διαδρομή.",
-          "Ρυθμίστε την ένταση ακρόασης/κλήσης με τον ολισθητήρα ή το πλήκτρο συσκευής. Η αλλαγή έντασης δεν δίνει δικαίωμα μετάδοσης σε άλλο άτομο.",
-          "Για ενσύρματα ή Bluetooth ακουστικά ελέγξτε τη διαδρομή του λειτουργικού και τον φυσικό διακόπτη σίγασης. Επιλέξτε τη σωστή συσκευή και επαναλάβετε συμφωνημένη δοκιμή δύο ατόμων.",
-          "Αν είστε συνδεδεμένοι αλλά δεν ακούτε, ελέγξτε υπηρεσία, κουμπί ενεργοποίησης ήχου στον περιηγητή, σίγαση/Μην ενοχλείτε και αποδοχή κλήσης.",
-          "Η αποστολή και λήψη φωνής καταναλώνουν δεδομένα, όπως και κάποια σηματοδοσία υπηρεσίας. Η χρήση εξαρτάται από δραστηριότητα, κωδικοποίηση, δίκτυο και αναμετάδοση. Για πραγματική μέτρηση χρησιμοποιήστε την ένδειξη δεδομένων του λειτουργικού."
+          "Windows και browser: ανοίξτε Ρυθμίσεις → Ομιλία και ήχος → Μικρόφωνο και ηχείο. Επιλέξτε Μικρόφωνο και Ηχείο (ή ακουστικά). Η επιλογή θυμάται σε εκείνη τη συσκευή. Η επιλογή μικροφώνου δεν το ανοίγει ποτέ.",
+          "Android: ανοίξτε τις ρυθμίσεις του Walkie. Το Πού ακούτε επιλέγει ακουστικό τηλεφώνου, μεγάφωνο ή ακουστικά· το Μιλάτε στο επιλέγει μικρόφωνο (Αυτόματο, τηλεφώνου, ενσύρματων ακουστικών, Bluetooth ή USB). Μικρόφωνο Bluetooth λειτουργεί μόνο όταν ακούτε και από την ίδια συσκευή Bluetooth.",
+          "Ρυθμίστε την ένταση ακρόασης/κλήσης με το ρυθμιστικό ή την ένταση της συσκευής. Η αλλαγή έντασης δεν δίνει σε άλλον δικαίωμα εκπομπής.",
+          "Σε ενσύρματα ή Bluetooth ακουστικά ελέγξτε τον διακόπτη σίγασης. Αν χρησιμοποιείται λάθος συσκευή, επιλέξτε τη σωστή και επαναλάβετε συμφωνημένη δοκιμή δύο ατόμων.",
+          "Αν φαίνεται συνδεδεμένο αλλά δεν ακούτε τίποτα, ελέγξτε αν είστε εκτός υπηρεσίας, αν ο browser θέλει Ενεργοποίηση ήχου, αν ο παραλήπτης είναι σε σίγαση/Μην ενοχλείτε ή αν η κλήση δεν έγινε αποδεκτή.",
+          "Η φωνή καταναλώνει δεδομένα κατά την αποστολή/λήψη· η υπηρεσία καταναλώνει και λίγη κίνηση. Δείτε τη μέτρηση δεδομένων του λειτουργικού συστήματος."
         ]
       },
       "result": {
@@ -592,16 +606,18 @@
       },
       "steps": {
         "en": [
-          "Open Settings → Appearance and layout. Choose Dark, Light or System and Comfortable or Compact density.",
-          "Move home sections up/down and hide optional sections if useful. Keep People reachable through the complete directory even when a home preview is hidden.",
-          "Pin frequent contacts/groups and move their order to fit your work. A pin is a shortcut, not a new group or permission grant.",
-          "Use Reset layout to return to the default arrangement. If the app reports conflicting preferences, refresh before saving again."
+          "Open Settings → Appearance and layout. Choose Dark, Light or Use device setting and Comfortable or Compact density.",
+          "Turn Simple layout on or off for this device. It is on by default for members and team leads.",
+          "Open My account → Profile → Picture and emoji. Choose a picture (JPEG, PNG or WebP); it is made small on your device first. Pick an emoji if you like. People who can see you see them next to your name.",
+          "Move home sections up/down and hide optional sections. Pin frequent contacts/groups; a pin is a shortcut, not a permission.",
+          "Use Reset layout to return to the default arrangement. If the app reports that your preferences changed on another device, refresh before saving again."
         ],
         "el": [
-          "Ανοίξτε Ρυθμίσεις → Εμφάνιση και διάταξη. Επιλέξτε Σκούρο, Ανοιχτό ή Σύστημα και άνετη ή συμπαγή πυκνότητα.",
-          "Μετακινήστε ενότητες πάνω/κάτω και αποκρύψτε προαιρετικές ενότητες. Τα Άτομα παραμένουν διαθέσιμα στον πλήρη κατάλογο ακόμη και αν κρύψετε προεπισκόπηση της Αρχικής.",
-          "Καρφιτσώστε συχνές επαφές/γκρουπ και αλλάξτε σειρά. Το καρφίτσωμα είναι συντόμευση, όχι νέο γκρουπ ή παραχώρηση δικαιώματος.",
-          "Η Επαναφορά διάταξης επιστρέφει στην αρχική οργάνωση. Αν εμφανιστεί σύγκρουση προτιμήσεων, ανανεώστε πριν αποθηκεύσετε ξανά."
+          "Ανοίξτε Ρυθμίσεις → Εμφάνιση και διάταξη. Επιλέξτε Σκούρο, Ανοιχτό ή Ρύθμιση συσκευής και Άνετη ή Συμπαγή πυκνότητα.",
+          "Ενεργοποιήστε ή απενεργοποιήστε την Απλή διάταξη για αυτή τη συσκευή. Είναι ενεργή από προεπιλογή για μέλη και υπεύθυνους ομάδων.",
+          "Ανοίξτε Ο λογαριασμός μου → Προφίλ → Εικόνα και emoji. Επιλέξτε εικόνα (JPEG, PNG ή WebP)· μικραίνει πρώτα στη συσκευή σας. Διαλέξτε emoji αν θέλετε. Όσοι σας βλέπουν τα βλέπουν δίπλα στο όνομά σας.",
+          "Μετακινήστε ενότητες της Αρχικής ή κρύψτε προαιρετικές. Καρφιτσώστε συχνές επαφές/ομάδες· το καρφίτσωμα είναι συντόμευση, όχι δικαίωμα.",
+          "Με Επαναφορά διάταξης επιστρέφετε στην προεπιλογή. Αν η εφαρμογή πει ότι οι προτιμήσεις άλλαξαν σε άλλη συσκευή, κάντε ανανέωση πριν αποθηκεύσετε."
         ]
       },
       "result": {
@@ -628,15 +644,15 @@
         "en": [
           "Open My account → Profile. Correct your display name and optional call sign, then Save.",
           "A call sign is a short radio label, for example “HQ” or “IT Lead”. It is not your Google identity or UniAI login username.",
-          "Open My devices to see registered installations, approval/expiry and the current allowance. Rename a device with its Device label field and Save.",
-          "Remove an obsolete installation only after checking its name/model. Removing the current installation disconnects this device. Removing a sibling does not sign out your other approved installations.",
+          "Open My devices to see registered installations and the current allowance. Rename a device with its Device label field and Save. Change your picture and emoji under Profile → Picture and emoji.",
+          "Remove an obsolete installation only after checking its name/model. Removing the current installation disconnects this device. Removing your own device does not block it; only an administrator can block a device.",
           "Ask an administrator for role/team changes or allowance changes. Personal profile edits cannot promote you or override a locked permission."
         ],
         "el": [
           "Ανοίξτε Ο λογαριασμός μου → Προφίλ, διορθώστε το εμφανιζόμενο όνομα και προαιρετικό διακριτικό και πατήστε Αποθήκευση.",
           "Το διακριτικό είναι σύντομη ετικέτα ασυρμάτου, π.χ. «HQ» ή «IT Lead». Δεν είναι η ταυτότητα Google ή το όνομα χρήστη σύνδεσης UniAI.",
-          "Στις συσκευές σας βλέπετε εγκαταστάσεις, έγκριση/λήξη και όριο. Μετονομάστε συσκευή από την ετικέτα της και αποθηκεύστε.",
-          "Αφαιρέστε παλιά εγκατάσταση μόνο αφού ελέγξετε όνομα/μοντέλο. Η αφαίρεση της τρέχουσας αποσυνδέει αυτή τη συσκευή. Η αφαίρεση άλλης δεν αποσυνδέει τις υπόλοιπες εγκεκριμένες εγκαταστάσεις.",
+          "Ανοίξτε Οι συσκευές μου για τις καταχωρισμένες εγκαταστάσεις και το τρέχον όριο. Μετονομάστε συσκευή από το πεδίο ετικέτας και Αποθήκευση. Αλλάξτε εικόνα και emoji στο Προφίλ → Εικόνα και emoji.",
+          "Αφαιρέστε παλιά εγκατάσταση μόνο αφού ελέγξετε όνομα/μοντέλο. Η αφαίρεση της τρέχουσας εγκατάστασης την αποσυνδέει. Η αφαίρεση δικής σας συσκευής δεν τη μπλοκάρει· μόνο διαχειριστής μπλοκάρει συσκευή.",
           "Για ρόλο, ομάδα ή όριο απευθυνθείτε στον διαχειριστή. Η προσωπική επεξεργασία δεν προάγει τον ρόλο σας και δεν παρακάμπτει κλειδωμένο δικαίωμα."
         ]
       },
@@ -698,20 +714,22 @@
       },
       "steps": {
         "en": [
-          "Waiting for approval: tell the administrator your account and device label; they use Requests. If the login challenge expired, start sign-in again.",
+          "Waiting for approval: only a new account waits. Tell the administrator your account; they use Requests. If the login challenge expired, start sign-in again.",
           "Request could not be completed after choosing another Google account: return to the app, sign out if needed and use Sign in as a different person before that different account.",
           "Device limit reached: review My devices from a working installation or ask the administrator to remove an obsolete/pending record or change the limit.",
           "Server cannot be reached: check the official server address and actual connection status, refresh and report the time/error. A PIN error and a network failure are different; do not share passwords or PINs in a support description.",
-          "Missing person: clear directory search/team filters, open the full People list and verify the intended person is assigned, active and permitted. An offline person and an unknown profile are different cases.",
-          "No sound while actually talking: verify duty, granted route, local permission, input/output and headset mute. Agree on a real-device test with a different person account."
+          "Missing person: check the Show filter (Online, can talk hides offline people) and the team filter. Members and leads see only registered people they may contact; ask an administrator if someone should be reachable.",
+          "No sound while actually talking: verify duty, granted route, local permission, input/output and headset mute. Agree on a real-device test with a different person account.",
+          "Device blocked: an administrator blocked this installation. Use another device or ask the administrator."
         ],
         "el": [
-          "Αναμονή έγκρισης: δώστε στον διαχειριστή λογαριασμό και ετικέτα συσκευής για έλεγχο στα Αιτήματα. Αν έληξε η σύνδεση, ξεκινήστε ξανά.",
+          "Αναμονή έγκρισης: περιμένει μόνο νέος λογαριασμός. Πείτε στον διαχειριστή τον λογαριασμό σας· χρησιμοποιεί τα Αιτήματα. Αν έληξε η πρόκληση σύνδεσης, ξεκινήστε πάλι.",
           "Αποτυχία αιτήματος μετά από επιλογή άλλου Google account: επιστρέψτε στην εφαρμογή, αποσυνδεθείτε αν χρειάζεται και επιλέξτε Σύνδεση ως άλλο άτομο πριν τον διαφορετικό λογαριασμό.",
           "Συμπληρωμένο όριο συσκευών: ελέγξτε τις συσκευές σας από λειτουργική εγκατάσταση ή ζητήστε αφαίρεση παλιάς/εκκρεμούς εγγραφής ή αλλαγή ορίου.",
           "Δεν προσεγγίζεται ο διακομιστής: ελέγξτε επίσημη διεύθυνση και κατάσταση σύνδεσης, ανανεώστε και αναφέρετε χρόνο/σφάλμα. Το λανθασμένο PIN διαφέρει από αποτυχία δικτύου. Μην κοινοποιείτε κωδικούς ή PIN στην περιγραφή υποστήριξης.",
-          "Λείπει άτομο: καθαρίστε αναζήτηση/φίλτρα, ανοίξτε ολόκληρα τα Άτομα και ελέγξτε ενεργό, αντιστοιχισμένο και επιτρεπόμενο προφίλ. Το εκτός σύνδεσης άτομο διαφέρει από άγνωστο προφίλ.",
-          "Δεν ακούγεται πραγματική ομιλία: ελέγξτε υπηρεσία, παραχώρηση διαδρομής, τοπική άδεια, είσοδο/έξοδο και σίγαση ακουστικών. Συμφωνήστε δοκιμή με διαφορετικό λογαριασμό ατόμου."
+          "Λείπει άτομο: ελέγξτε το φίλτρο εμφάνισης (το Σε σύνδεση, διαθέσιμοι κρύβει όσους είναι εκτός σύνδεσης) και το φίλτρο ομάδας. Μέλη και υπεύθυνοι βλέπουν μόνο εγγεγραμμένα άτομα που επιτρέπεται να καλέσουν· ρωτήστε διαχειριστή αν κάποιος πρέπει να φαίνεται.",
+          "Δεν ακούγεται πραγματική ομιλία: ελέγξτε υπηρεσία, παραχώρηση διαδρομής, τοπική άδεια, είσοδο/έξοδο και σίγαση ακουστικών. Συμφωνήστε δοκιμή με διαφορετικό λογαριασμό ατόμου.",
+          "Μπλοκαρισμένη συσκευή: διαχειριστής μπλόκαρε αυτή την εγκατάσταση. Χρησιμοποιήστε άλλη συσκευή ή ρωτήστε τον διαχειριστή."
         ]
       },
       "result": {
@@ -736,18 +754,20 @@
       },
       "steps": {
         "en": [
-          "Confirm your team and co-lead membership with the administrator. Open My teams or filter People by your team.",
-          "Use direct team talk where the permitted mode is walkie. For people outside that scope, use the allowed ringing/request route rather than expecting immediate speech into their device.",
-          "Open a teammate’s Details and controls. Edit profile/settings or operational controls only when the UI actually grants them. Locked defaults and denials still apply.",
-          "For team naming and available feature controls, open Manage/People & access on the applicable layout. Leads see their permitted team controls, not administrator registrations or device inventory.",
-          "Ask an administrator for membership, role or device-admission changes that are outside your scope. Verify the result in the person’s account instead of sharing the lead’s credentials."
+          "You open on My teams: your teams and Leadership. Team cards show Whole team and the lead; filter People by your team.",
+          "Use direct team talk where the permitted mode is walkie. For people outside that scope, use the allowed ringing/request route.",
+          "Open People & access → your team → Team rules. What you may change depends on what an administrator allowed you: rules and defaults, defaults only, or nothing. You can set How the team receives calls, the allowed switches and Who may talk to whom inside your team.",
+          "Anything marked set by an administrator stays; you cannot change or remove it. Your team rules never reach outside your own team.",
+          "Open a teammate’s Details and controls. Edit profile/settings or operational controls only when the UI actually grants them.",
+          "Ask an administrator for membership, role or device changes outside your scope."
         ],
         "el": [
-          "Επιβεβαιώστε ομάδα και συμμετοχή συνυπευθύνων με τον διαχειριστή. Ανοίξτε Οι ομάδες μου ή φιλτράρετε τα Άτομα.",
-          "Χρησιμοποιήστε άμεση ομιλία ομάδας όπου επιτρέπεται walkie. Για άτομα εκτός αυτού του πεδίου χρησιμοποιήστε την επιτρεπόμενη κλήση/αίτημα αντί να αναμένετε άμεση ομιλία στη συσκευή τους.",
-          "Ανοίξτε Λεπτομέρειες και έλεγχοι συμπαίκτη. Επεξεργαστείτε προφίλ, ρυθμίσεις ή λειτουργικούς ελέγχους μόνο όπου επιτρέπονται. Κλειδωμένες προεπιλογές και αρνήσεις εξακολουθούν να ισχύουν.",
-          "Για όνομα ομάδας και διαθέσιμες λειτουργίες ανοίξτε Διαχείριση/Άτομα και πρόσβαση στην αντίστοιχη διάταξη. Οι υπεύθυνοι βλέπουν τα επιτρεπόμενα ομαδικά εργαλεία, όχι εγγραφές και κατάλογο συσκευών διαχειριστή.",
-          "Για συμμετοχές, ρόλους ή εγκρίσεις εκτός δικαιοδοσίας απευθυνθείτε σε διαχειριστή. Ελέγξτε το αποτέλεσμα στον λογαριασμό του ατόμου χωρίς κοινή χρήση στοιχείων υπευθύνου."
+          "Ανοίγετε στις Ομάδες μου: τις ομάδες σας και την Ηγεσία. Οι κάρτες ομάδων δείχνουν Όλη η ομάδα και τον υπεύθυνο· φιλτράρετε τα Άτομα κατά ομάδα.",
+          "Χρησιμοποιήστε άμεση ομιλία ομάδας όπου ο τρόπος είναι walkie. Για άτομα εκτός πεδίου χρησιμοποιήστε την επιτρεπόμενη κλήση/αίτημα.",
+          "Ανοίξτε Άτομα και πρόσβαση → η ομάδα σας → Κανόνες ομάδας. Τι αλλάζετε εξαρτάται από όσα σας επέτρεψε διαχειριστής: κανόνες και προεπιλογές, μόνο προεπιλογές ή τίποτα. Μπορείτε να ορίσετε πώς δέχεται κλήσεις η ομάδα, τους επιτρεπόμενους διακόπτες και Ποιος μιλά με ποιον μέσα στην ομάδα σας.",
+          "Ό,τι έχει ορίσει διαχειριστής μένει· δεν το αλλάζετε ούτε το αφαιρείτε. Οι κανόνες σας δεν βγαίνουν έξω από τη δική σας ομάδα.",
+          "Ανοίξτε Στοιχεία και χειρισμοί ενός μέλους. Αλλάξτε προφίλ/ρυθμίσεις μόνο όταν η εφαρμογή το επιτρέπει.",
+          "Ζητήστε από διαχειριστή αλλαγές μελών, ρόλων ή συσκευών εκτός του πεδίου σας."
         ]
       },
       "result": {
@@ -1083,24 +1103,24 @@
         "el": "Έγκριση νέου λογαριασμού και συσκευής"
       },
       "intro": {
-        "en": "Requests combines the verified account and requesting installation. Routine admission does not require a developer, database edit or chat-session approval.",
-        "el": "Τα Αιτήματα συνδυάζουν επιβεβαιωμένο λογαριασμό και εγκατάσταση. Η συνήθης έγκριση δεν απαιτεί προγραμματιστή, αλλαγή βάσης ή έγκριση μέσα από συνομιλία."
+        "en": "Requests shows new accounts waiting for review. Approving the account once is enough: every device that account signs in on afterwards is in at once.",
+        "el": "Τα Αιτήματα δείχνουν νέους λογαριασμούς που περιμένουν έλεγχο. Αρκεί μία έγκριση λογαριασμού: κάθε συσκευή όπου συνδέεται μετά μπαίνει αμέσως."
       },
       "steps": {
         "en": [
           "Open People & access → Requests. Refresh if needed; the unlocked queue also refreshes automatically. Identify the person’s account, device name/model and description.",
           "Confirm identity through your organization’s process. Do not assign a profile solely because the public display name looks similar.",
           "Choose the correct existing active person, or Create a new person and set name, access level and initial team. Review the existing profile’s role/team before admission.",
-          "Choose Approve account and device and then Sure?. The verified account is linked and the exact installation is approved as one transaction.",
-          "Have the person return to the app to complete sign-in. If the request expired, ask them to start sign-in again. For a full allowance, review existing devices/limits before retrying.",
+          "Choose Approve account and device and then Sure?. The verified account is linked to the person and the requesting installation is admitted.",
+          "Have the person return to the app to complete sign-in. If the request expired, ask them to start sign-in again. To keep a device out later, block it under Administration → Devices (Revoke).",
           "Use Reject request for a sign-in you cannot approve. Rejecting that request is different from disabling the whole registered account."
         ],
         "el": [
           "Ανοίξτε Άτομα και πρόσβαση → Αιτήματα. Ανανεώστε αν χρειάζεται. Η ξεκλειδωμένη ουρά ανανεώνεται και αυτόματα. Εντοπίστε λογαριασμό, όνομα/μοντέλο και περιγραφή συσκευής.",
           "Επιβεβαιώστε ταυτότητα σύμφωνα με τη διαδικασία της οργάνωσης. Μην αντιστοιχίζετε προφίλ μόνο επειδή μοιάζει το δημόσιο όνομα.",
           "Επιλέξτε σωστό ενεργό υπάρχον άτομο ή Δημιουργία ατόμου και ορίστε όνομα, επίπεδο και αρχική ομάδα. Ελέγξτε ρόλο/ομάδα υπάρχοντος προφίλ πριν εγκρίνετε.",
-          "Επιλέξτε Έγκριση λογαριασμού και συσκευής και μετά επιβεβαίωση. Η σύνδεση λογαριασμού και η έγκριση της συγκεκριμένης εγκατάστασης γίνονται ως μία συναλλαγή.",
-          "Το άτομο επιστρέφει στην εφαρμογή για ολοκλήρωση. Αν έληξε το αίτημα, ξεκινά ξανά σύνδεση. Σε πλήρες όριο ελέγξτε συσκευές/όριο πριν επαναλάβετε.",
+          "Επιλέξτε Έγκριση λογαριασμού και συσκευής και μετά Σίγουρα;. Ο επαληθευμένος λογαριασμός συνδέεται με το άτομο και η εγκατάσταση γίνεται δεκτή.",
+          "Ζητήστε από το άτομο να επιστρέψει στην εφαρμογή για ολοκλήρωση. Αν έληξε το αίτημα, να ξεκινήσει πάλι. Για να κρατήσετε αργότερα μια συσκευή έξω, μπλοκάρετέ την στα Διαχειριστικά εργαλεία → Συσκευές (Ανάκληση).",
           "Απορρίψτε αίτημα που δεν μπορείτε να εγκρίνετε. Η απόρριψη ενός αιτήματος διαφέρει από απενεργοποίηση ολόκληρου λογαριασμού."
         ]
       },
@@ -1167,7 +1187,8 @@
           "Designate the organization head through the selected active person’s explicit control. Use Set as Makeathon Director on the intended person to assign that leadership position; Remove Makeathon Director assignment clears it, and assigning another person replaces it. These appointments do not change access level or department memberships. A matching title alone does not appoint anyone.",
           "To give administrative authority, assign Admin to the intended verified person and confirm. Verify their own sign-in and useful permissions before removing another administrator.",
           "The server protects the last usable administrator. If a demotion/disable is refused, establish another trusted active administrator first; do not try to bypass the guard.",
-          "Archive a team when no longer used. In People and teams expand Archived teams, expand the intended team and choose Restore team to bring it back. Review memberships and policies after restoration."
+          "Archive a team when no longer used. In People and teams expand Archived teams, expand the intended team and choose Restore team to bring it back. Review memberships and policies after restoration.",
+          "For each team lead, set Team rules by this lead: Rules and defaults, Defaults only (people can change them), or None. This decides what the lead may set for their own team; administrators’ rules always stay."
         ],
         "el": [
           "Δημιουργήστε ομάδα ή ανοίξτε υπάρχουσα και αποθηκεύστε όνομα. Αναθέστε άτομα από την επεξεργασία συμμετοχών. Ένα άτομο μπορεί να ανήκει σε πολλές ομάδες.",
@@ -1175,7 +1196,8 @@
           "Ορίστε κεφαλή μέσω του επιλεγμένου ενεργού ατόμου. Με Ορισμός ως διευθυντή Makeathon αναθέτετε τη θέση, με Αφαίρεση ορισμού διευθυντή Makeathon την αφαιρείτε και με ορισμό άλλου ατόμου την αντικαθιστάτε. Οι θέσεις δεν αλλάζουν επίπεδο πρόσβασης ή συμμετοχές τμημάτων. Ένας ίδιος τίτλος μόνος του δεν αποτελεί ορισμό.",
           "Για διαχειριστική εξουσία αναθέστε Admin στο σωστό επιβεβαιωμένο άτομο και επιβεβαιώστε. Ελέγξτε τη δική του σύνδεση και χρήσιμα δικαιώματα πριν αφαιρέσετε άλλον διαχειριστή.",
           "Ο διακομιστής προστατεύει τον τελευταίο χρησιμοποιήσιμο διαχειριστή. Αν αρνηθεί υποβιβασμό/απενεργοποίηση, δημιουργήστε πρώτα άλλον αξιόπιστο ενεργό διαχειριστή. Μην παρακάμπτετε τον έλεγχο.",
-          "Αρχειοθετήστε ομάδα που δεν χρησιμοποιείται. Στα Άτομα και ομάδες ανοίξτε Αρχειοθετημένες ομάδες, τη σωστή ομάδα και Επαναφορά ομάδας. Ελέγξτε συμμετοχές και πολιτικές μετά την επαναφορά."
+          "Αρχειοθετήστε ομάδα που δεν χρησιμοποιείται. Στα Άτομα και ομάδες ανοίξτε Αρχειοθετημένες ομάδες, τη σωστή ομάδα και Επαναφορά ομάδας. Ελέγξτε συμμετοχές και πολιτικές μετά την επαναφορά.",
+          "Για κάθε υπεύθυνο ορίστε Κανόνες ομάδας από αυτόν τον υπεύθυνο: Κανόνες και προεπιλογές, Μόνο προεπιλογές (τα άτομα μπορούν να τις αλλάξουν) ή Κανένα. Αυτό ορίζει τι μπορεί να ρυθμίσει για τη δική του ομάδα· οι κανόνες των διαχειριστών μένουν πάντα."
         ]
       },
       "result": {
@@ -1201,7 +1223,7 @@
       "steps": {
         "en": [
           "Open People & access → Roles and permissions. Choose the exact action you intend to change, such as messaging or a management capability.",
-          "Choose who the rule applies to: everyone, a role, team or individual. Select its permitted target scope: all, own teams, a person, team or group as offered for that action.",
+          "Choose who the rule applies to: everyone, a role, team, group or individual. Select its target scope: all, teams they lead, a person, a team, Members of a team (not its leads), Leads of a team, or a group, as offered for that action. Members and leads then see only people they may reach.",
           "Choose Allow or Deny. If using a locked denial, understand that it is intended to remain effective against more permissive overrides.",
           "Add the rule and confirm. Test the affected person’s actual permitted action and an unrelated person, not only the administrator’s view.",
           "Review the displayed rule list. Remove an obsolete rule using its own confirmed delete control; avoid piling contradictory rules on top of a mistaken rule.",
@@ -1209,7 +1231,7 @@
         ],
         "el": [
           "Ανοίξτε Άτομα και πρόσβαση → Ρόλοι και δικαιώματα. Επιλέξτε ακριβώς την ενέργεια που θέλετε να αλλάξετε, όπως μηνύματα ή διαχειριστική δυνατότητα.",
-          "Επιλέξτε σε ποιους εφαρμόζεται: όλους, ρόλο, ομάδα ή άτομο. Ορίστε επιτρεπόμενο στόχο: όλους, δικές του ομάδες, άτομο, ομάδα ή γκρουπ, όπως προσφέρει η ενέργεια.",
+          "Επιλέξτε σε ποιους ισχύει ο κανόνας: όλους, ρόλο, ομάδα, ομάδα επικοινωνίας ή άτομο. Επιλέξτε το πεδίο στόχου: όλοι, ομάδες που διοικούν, άτομο, ομάδα, Μέλη ομάδας (χωρίς τους υπεύθυνους), Υπεύθυνοι ομάδας ή ομάδα επικοινωνίας, όπως προσφέρεται. Μέλη και υπεύθυνοι βλέπουν τότε μόνο όσους μπορούν να φτάσουν.",
           "Επιλέξτε Αποδοχή ή Άρνηση. Η κλειδωμένη άρνηση προορίζεται να παραμένει αποτελεσματική απέναντι σε πιο επιτρεπτικές εξαιρέσεις.",
           "Προσθέστε και επιβεβαιώστε τον κανόνα. Δοκιμάστε την πραγματική ενέργεια του επηρεαζόμενου και ενός άσχετου ατόμου, όχι μόνο την οθόνη διαχειριστή.",
           "Ελέγξτε τον κατάλογο κανόνων. Αφαιρέστε παλιό κανόνα από τη δική του επιβεβαιωμένη διαγραφή αντί να συσσωρεύετε αντιφατικές εξαιρέσεις.",
@@ -1301,34 +1323,34 @@
       "id": "device-administration",
       "cat": "admin",
       "title": {
-        "en": "Device allowances, approvals and revocation",
-        "el": "Όρια, εγκρίσεις και ανακλήσεις συσκευών"
+        "en": "Device allowances and blocking",
+        "el": "Όρια συσκευών και μπλοκάρισμα"
       },
       "intro": {
-        "en": "Administrators and leads/co-leads have no device cap. Limits apply to members and operators, per person. Unlimited registration does not bypass identity review, device approval where required or revocation.",
-        "el": "Διαχειριστές και υπεύθυνοι/συνυπεύθυνοι δεν έχουν όριο συσκευών. Τα όρια αφορούν μέλη και χειριστές ανά άτομο. Οι απεριόριστες συσκευές δεν παρακάμπτουν έλεγχο ταυτότητας, απαιτούμενη έγκριση ή ανάκληση."
+        "en": "There is no device approval: an approved account’s devices are in at once. Administrators block a device when needed. Administrators and leads/co-leads have no device cap; limits apply to members and operators.",
+        "el": "Δεν υπάρχει έγκριση συσκευών: οι συσκευές εγκεκριμένου λογαριασμού μπαίνουν αμέσως. Οι διαχειριστές μπλοκάρουν συσκευή όταν χρειάζεται. Διαχειριστές και υπεύθυνοι/συνυπεύθυνοι δεν έχουν όριο· τα όρια ισχύουν για μέλη και χειριστές."
       },
       "steps": {
         "en": [
           "Open Administration → Devices. Choose Organization default or an individual person under Device allowances.",
-          "For a capped member/operator, set a maximum or inherit the default, then Save. Admin/lead/co-lead profiles show unlimited and do not enforce numeric limits. Demotion restores the applicable cap without deleting existing devices.",
-          "Review each device’s person, platform/model, label, description, approval, validity and last-seen information. The ordinary view hides expired/revoked history; enable Show expired and removed devices to inspect it.",
-          "Use Requests for a new account plus device, or the device’s Approve control for an existing pending installation. A verified approved administrator can self-approve their own fresh account-authenticated installation.",
-          "For a lost/replaced installation choose Revoke on the exact record and confirm. It loses access; Disconnect/Kick alone is not revocation.",
-          "Do not remove the owner’s only working administrator installation before another trusted administrator is usable. Check the person’s device list afterward to confirm slot usage."
+          "For a capped member/operator, set a maximum or Use organization default, then Save. Lead/co-lead and administrator profiles show no device cap. Demotion restores the cap without deleting existing devices.",
+          "Review each device’s person, platform/model, label, description, validity and last-seen information. Enable Show expired and removed devices to inspect history.",
+          "To keep a lost, replaced or unwanted installation out, choose Revoke on the exact record and confirm. A revoked (blocked) installation cannot sign in again. Disconnect alone is not blocking.",
+          "When a person removes their own device, it is not blocked; they can sign in on it again.",
+          "Do not block the owner’s only working administrator installation before another trusted administrator is usable."
         ],
         "el": [
-          "Ανοίξτε Διαχείριση → Συσκευές. Στα όρια επιλέξτε προεπιλογή οργάνωσης ή συγκεκριμένο άτομο.",
-          "Για μέλος/χειριστή ορίστε μέγιστο αριθμό ή κληρονομικότητα και αποθηκεύστε. Διαχειριστές και υπεύθυνοι/συνυπεύθυνοι έχουν απεριόριστες συσκευές χωρίς αριθμητικό όριο. Υποβιβασμός επαναφέρει το όριο χωρίς διαγραφή υπαρχουσών συσκευών.",
-          "Ελέγξτε άτομο, πλατφόρμα/μοντέλο, ετικέτα, περιγραφή, έγκριση, ισχύ και τελευταία εμφάνιση. Η κανονική προβολή κρύβει ληγμένες/ανακληθείσες. Ενεργοποιήστε την εμφάνισή τους για ιστορικό.",
-          "Χρησιμοποιήστε Αιτήματα για νέο λογαριασμό μαζί με συσκευή ή την Έγκριση υπάρχουσας εκκρεμούς εγκατάστασης. Ήδη εγκεκριμένος επιβεβαιωμένος διαχειριστής εγκρίνει τη δική του νέα εγκατάσταση.",
-          "Για χαμένη/αντικατασταθείσα εγκατάσταση ανακαλέστε τη συγκεκριμένη εγγραφή και επιβεβαιώστε. Η απλή Αποσύνδεση δεν είναι ανάκληση.",
-          "Μην αφαιρείτε τη μοναδική λειτουργική εγκατάσταση διαχειριστή πριν είναι χρησιμοποιήσιμος άλλος αξιόπιστος διαχειριστής. Ελέγξτε έπειτα θέσεις συσκευών του ατόμου."
+          "Ανοίξτε Διαχειριστικά εργαλεία → Συσκευές. Επιλέξτε Προεπιλογή οργανισμού ή συγκεκριμένο άτομο στα Όρια συσκευών.",
+          "Για μέλος/χειριστή με όριο ορίστε μέγιστο ή Χρήση προεπιλογής οργανισμού και Αποθήκευση. Υπεύθυνοι/συνυπεύθυνοι και διαχειριστές δεν έχουν όριο. Ο υποβιβασμός επαναφέρει το όριο χωρίς να σβήνει συσκευές.",
+          "Ελέγξτε για κάθε συσκευή άτομο, πλατφόρμα/μοντέλο, ετικέτα, περιγραφή, ισχύ και τελευταία εμφάνιση. Ενεργοποιήστε την εμφάνιση ληγμένων και αφαιρεμένων για ιστορικό.",
+          "Για να κρατήσετε έξω χαμένη, αντικατεστημένη ή ανεπιθύμητη εγκατάσταση, επιλέξτε Ανάκληση στη σωστή εγγραφή και επιβεβαιώστε. Μια ανακλημένη (μπλοκαρισμένη) εγκατάσταση δεν μπορεί να ξανασυνδεθεί. Η απλή αποσύνδεση δεν είναι μπλοκάρισμα.",
+          "Όταν ένα άτομο αφαιρεί δική του συσκευή, αυτή δεν μπλοκάρεται· μπορεί να ξανασυνδεθεί.",
+          "Μην μπλοκάρετε τη μόνη λειτουργική εγκατάσταση διαχειριστή του υπευθύνου πριν υπάρξει άλλος αξιόπιστος διαχειριστής."
         ]
       },
       "result": {
-        "en": "The person has the intended number of usable installations and old records remain understandable.",
-        "el": "Το άτομο έχει τον προβλεπόμενο αριθμό λειτουργικών εγκαταστάσεων και κατανοητό ιστορικό."
+        "en": "Approved people use their devices without waiting, and unwanted installations stay out.",
+        "el": "Τα εγκεκριμένα άτομα χρησιμοποιούν τις συσκευές τους χωρίς αναμονή και οι ανεπιθύμητες εγκαταστάσεις μένουν έξω."
       },
       "note": {
         "en": "",
