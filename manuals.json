@@ -1,6 +1,6 @@
 {
-  "version": "0.4.11",
-  "edition": "2026-12-13",
+  "version": "0.4.13",
+  "edition": "2026-12-14",
   "origin": "https://app.cineq-walkie-a.duckdns.org",
   "roles": {
     "member": {
@@ -479,6 +479,44 @@
       "note": {
         "en": "",
         "el": ""
+      }
+    },
+    {
+      "id": "notifications",
+      "cat": "member",
+      "title": {
+        "en": "Notifications, red counts and new versions",
+        "el": "Ειδοποιήσεις, κόκκινοι αριθμοί και νέες εκδόσεις"
+      },
+      "intro": {
+        "en": "The app tells you when something waits for you: a message, a missed call, a call, an SOS or roll call, a diagnostics request, or a new version. Administrators also see registrations waiting for review. Notifications are always on and make no sound of their own.",
+        "el": "Η εφαρμογή σας ενημερώνει όταν κάτι σας περιμένει: μήνυμα, αναπάντητη κλήση, κλήση, SOS ή προσκλητήριο, αίτημα διαγνωστικών ή νέα έκδοση. Οι διαχειριστές βλέπουν επίσης τις εγγραφές που περιμένουν έλεγχο. Οι ειδοποιήσεις είναι πάντα ενεργές και δεν έχουν δικό τους ήχο."
+      },
+      "steps": {
+        "en": [
+          "Look for the red number next to a menu item. Inbox (Messages on a phone) counts new messages, History or Recent counts missed calls, and, for administrators, People & access and its Requests tab count registrations waiting for review. Menu shows the total when the menu is closed.",
+          "Open Messages or Recent to clear its number. Opening Recent also marks those missed calls as seen. The registrations number drops only when a request is approved or rejected.",
+          "While the app is in front, a short pop-up appears for a new registration or a missed call. Choose Open to go there, or Close.",
+          "When the app is not in front, Windows, Android or the browser shows a quiet notification. Select it to return to the app. A notification shows who sent a message and its type, never the text of a typed message.",
+          "When a newer version is published, the app shows New version available once, and an Update available button stays at the top. On Windows and Android it opens the download page; in a browser it reloads the page. Nothing installs by itself.",
+          "In a browser, allow notifications when the browser asks after you choose Go on duty. Browser notifications work only while the page is open; there is no background push."
+        ],
+        "el": [
+          "Κοιτάξτε τον κόκκινο αριθμό δίπλα σε ένα στοιχείο του μενού. Τα Μηνύματα μετρούν τα νέα μηνύματα, το Ιστορικό ή τα Πρόσφατα τις αναπάντητες κλήσεις και, για τους διαχειριστές, τα Άτομα και πρόσβαση και η καρτέλα Αιτήματα τις εγγραφές που περιμένουν έλεγχο. Το Μενού δείχνει το σύνολο όταν το μενού είναι κλειστό.",
+          "Ανοίξτε τα Μηνύματα ή τα Πρόσφατα για να μηδενιστεί ο αριθμός τους. Όταν ανοίγετε τα Πρόσφατα, οι αναπάντητες κλήσεις σημειώνονται και ως ειδωμένες. Ο αριθμός των εγγραφών μειώνεται μόνο όταν ένα αίτημα εγκριθεί ή απορριφθεί.",
+          "Όσο η εφαρμογή είναι μπροστά σας, εμφανίζεται ένα σύντομο αναδυόμενο μήνυμα για νέα εγγραφή ή αναπάντητη κλήση. Επιλέξτε Άνοιγμα για να πάτε εκεί ή Κλείσιμο.",
+          "Όταν η εφαρμογή δεν είναι μπροστά σας, τα Windows, το Android ή ο περιηγητής δείχνουν μια αθόρυβη ειδοποίηση. Επιλέξτε την για να επιστρέψετε στην εφαρμογή. Η ειδοποίηση δείχνει ποιος έστειλε μήνυμα και τι είδους, ποτέ το κείμενο ενός γραπτού μηνύματος.",
+          "Όταν δημοσιευθεί νεότερη έκδοση, η εφαρμογή δείχνει μία φορά το Νέα έκδοση διαθέσιμη και ένα κουμπί Διαθέσιμη ενημέρωση μένει στο επάνω μέρος. Στα Windows και στο Android ανοίγει τη σελίδα λήψης· στον περιηγητή φορτώνει ξανά τη σελίδα. Τίποτα δεν εγκαθίσταται μόνο του.",
+          "Στον περιηγητή, επιτρέψτε τις ειδοποιήσεις όταν το ζητήσει μετά την Έναρξη υπηρεσίας. Οι ειδοποιήσεις του περιηγητή λειτουργούν μόνο όσο η σελίδα είναι ανοιχτή· δεν υπάρχει ειδοποίηση στο παρασκήνιο."
+        ]
+      },
+      "result": {
+        "en": "You see at a glance what waits for you, and you are told about it when the app is in the background.",
+        "el": "Βλέπετε με μια ματιά τι σας περιμένει και ενημερώνεστε γι’ αυτό όταν η εφαρμογή είναι στο παρασκήνιο."
+      },
+      "note": {
+        "en": "Notifications cannot be switched off in the app. If none appear, check that the system allows notifications for UniAI Walkie (Android settings, Windows Notifications settings, or the browser’s site permissions). On Android they arrive while you are on duty.",
+        "el": "Οι ειδοποιήσεις δεν απενεργοποιούνται μέσα από την εφαρμογή. Αν δεν εμφανίζονται, ελέγξτε ότι το σύστημα επιτρέπει ειδοποιήσεις για το UniAI Walkie (ρυθμίσεις Android, ρυθμίσεις Ειδοποιήσεων των Windows ή δικαιώματα ιστότοπου στον περιηγητή). Στο Android φτάνουν όσο είστε σε υπηρεσία."
       }
     },
     {
@@ -1108,6 +1146,7 @@
       },
       "steps": {
         "en": [
+          "A red number on People & access and on its Requests tab shows how many requests wait. Administrators who review requests also get a notification when a new one arrives.",
           "Open People & access → Requests. Refresh if needed; the unlocked queue also refreshes automatically. Identify the person’s account, device name/model and description.",
           "Confirm identity through your organization’s process. Do not assign a profile solely because the public display name looks similar.",
           "Choose the correct existing active person, or Create a new person and set name, access level and initial team. Review the existing profile’s role/team before admission.",
@@ -1116,6 +1155,7 @@
           "Use Reject request for a sign-in you cannot approve. Rejecting that request is different from disabling the whole registered account."
         ],
         "el": [
+          "Ένας κόκκινος αριθμός στα Άτομα και πρόσβαση και στην καρτέλα Αιτήματα δείχνει πόσα αιτήματα περιμένουν. Οι διαχειριστές που ελέγχουν αιτήματα λαμβάνουν επίσης ειδοποίηση όταν φτάνει νέο.",
           "Ανοίξτε Άτομα και πρόσβαση → Αιτήματα. Ανανεώστε αν χρειάζεται. Η ξεκλειδωμένη ουρά ανανεώνεται και αυτόματα. Εντοπίστε λογαριασμό, όνομα/μοντέλο και περιγραφή συσκευής.",
           "Επιβεβαιώστε ταυτότητα σύμφωνα με τη διαδικασία της οργάνωσης. Μην αντιστοιχίζετε προφίλ μόνο επειδή μοιάζει το δημόσιο όνομα.",
           "Επιλέξτε σωστό ενεργό υπάρχον άτομο ή Δημιουργία ατόμου και ορίστε όνομα, επίπεδο και αρχική ομάδα. Ελέγξτε ρόλο/ομάδα υπάρχοντος προφίλ πριν εγκρίνετε.",
