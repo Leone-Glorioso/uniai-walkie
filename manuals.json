@@ -1,6 +1,7 @@
 {
-  "version": "0.4.13",
-  "edition": "2026-12-14",
+  "version": "0.4.14",
+  "desk_version": "0.4.13",
+  "edition": "2026-12-15",
   "origin": "https://app.cineq-walkie-a.duckdns.org",
   "roles": {
     "member": {
@@ -200,14 +201,14 @@
           "Sign in with your existing account and give this browser installation a device description. An approved account is in at once.",
           "Keep the page visible. Choose Go on duty yourself when ready to communicate. Allow the microphone only for the app’s trusted HTTPS address.",
           "If the browser blocks incoming playback, use its explicit Enable sound/listening control. That control permits playback; it does not remotely open anyone’s microphone.",
-          "Before switching apps or locking the screen, expect browser duty and media to stop. Return and explicitly go on duty again. Do not rely on an iPhone browser for native background walkie behavior."
+          "Switching apps or locking the screen keeps you on duty. Talking stops while the page is hidden. iPhone may pause the connection in the background; when you return, the page reconnects by itself. Do not rely on an iPhone browser for native background walkie behavior."
         ],
         "el": [
           "Ανοίξτε τον επίσημο σύνδεσμο της διαδικτυακής εφαρμογής. Σε iPhone/iPad χρησιμοποιήστε Safari. Για εικονίδιο επιλέξτε Κοινή χρήση → Προσθήκη στην οθόνη αφετηρίας. Το εικονίδιο εξακολουθεί να χρησιμοποιεί τη διαδικτυακή υλοποίηση.",
           "Συνδεθείτε με τον υπάρχοντα λογαριασμό σας και δώστε περιγραφή συσκευής για αυτόν τον browser. Ένας εγκεκριμένος λογαριασμός μπαίνει αμέσως.",
           "Κρατήστε τη σελίδα ορατή. Επιλέξτε εσείς Έναρξη υπηρεσίας όταν είστε έτοιμοι. Επιτρέψτε το μικρόφωνο μόνο για την έμπιστη διεύθυνση HTTPS της εφαρμογής.",
           "Αν ο περιηγητής μπλοκάρει την ακρόαση, χρησιμοποιήστε το ρητό κουμπί ενεργοποίησης ήχου. Επιτρέπει αναπαραγωγή και δεν ανοίγει απομακρυσμένα μικρόφωνο.",
-          "Με αλλαγή εφαρμογής ή κλείδωμα αναμένεται να σταματήσουν η υπηρεσία και η φωνή του περιηγητή. Επιστρέψτε και ξεκινήστε ξανά ρητά την υπηρεσία. Μη βασίζεστε στον περιηγητή iPhone για εγγενή λειτουργία walkie στο παρασκήνιο."
+          "Η αλλαγή εφαρμογής ή το κλείδωμα της οθόνης σας κρατά σε υπηρεσία. Η ομιλία σταματά όσο η σελίδα είναι κρυφή. Το iPhone μπορεί να διακόψει τη σύνδεση στο παρασκήνιο· όταν επιστρέψετε, η σελίδα συνδέεται ξανά μόνη της. Μη βασίζεστε στον περιηγητή iPhone για εγγενή λειτουργία walkie στο παρασκήνιο."
         ]
       },
       "result": {
@@ -350,14 +351,14 @@
           "Grant microphone access yourself when prompted for voice. Check the selected audio route and listening volume before an agreed voice test.",
           "Select a permitted person/team, then hold the talk button. Watch the granted/talking state. Speak while the button is held and release to stop.",
           "When not transmitting, expect the microphone to be muted. If nobody hears you while the app actually says you are talking, inspect permission, input device, headset mute and audio route; do not interpret an idle muted label as a fault.",
-          "Go off duty when leaving communication. On the browser, hiding or locking the page stops duty and cannot silently resume microphone capture."
+          "Go off duty when leaving communication. On the browser, hiding or locking the page keeps you on duty but stops talking; the microphone opens again only when you press talk with the page in front."
         ],
         "el": [
           "Επιβεβαιώστε ότι εμφανίζεται το σωστό εγκεκριμένο άτομο και λειτουργεί η σύνδεση με τον διακομιστή. Στον περιηγητή επιλέξτε Έναρξη υπηρεσίας και στις εγγενείς εφαρμογές χρησιμοποιήστε τον αντίστοιχο διακόπτη.",
           "Δώστε εσείς άδεια μικροφώνου όταν ζητηθεί για φωνή. Ελέγξτε τη διαδρομή ήχου και την ένταση ακρόασης πριν από συμφωνημένη δοκιμή.",
           "Επιλέξτε επιτρεπόμενο άτομο/ομάδα και κρατήστε πατημένο το κουμπί ομιλίας. Παρακολουθήστε την ένδειξη παραχώρησης/ομιλίας. Μιλήστε όσο το κρατάτε και αφήστε το για διακοπή.",
           "Όταν δεν μεταδίδετε, αναμένεται σίγαση μικροφώνου. Αν δεν σας ακούνε ενώ η εφαρμογή δείχνει πραγματική ομιλία, ελέγξτε άδεια, συσκευή εισόδου, σίγαση ακουστικών και διαδρομή ήχου. Η σίγαση σε αδράνεια δεν αποτελεί από μόνη της βλάβη.",
-          "Βγείτε από την υπηρεσία όταν αποχωρείτε. Στον περιηγητή η απόκρυψη ή το κλείδωμα σταματά την υπηρεσία χωρίς σιωπηρή επανεκκίνηση μικροφώνου."
+          "Τερματίστε την υπηρεσία όταν αποχωρείτε από την επικοινωνία. Στον περιηγητή, η απόκρυψη ή το κλείδωμα της σελίδας σας κρατά σε υπηρεσία αλλά σταματά την ομιλία· το μικρόφωνο ανοίγει ξανά μόνο όταν πατήσετε ομιλία με τη σελίδα μπροστά σας."
         ]
       },
       "result": {
